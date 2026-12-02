@@ -44,5 +44,13 @@ class TestObservatoryDatasets(unittest.TestCase):
             rows = list(csv.DictReader(f))
         self.assertGreaterEqual(len(rows), 7)
 
+
+    def test_514_regencies_complete(self):
+        path = os.path.join(BASE, "data", "indonesia-514-kabupaten-kota-registry-2026.csv")
+        with open(path, encoding="utf-8") as f:
+            rows = list(csv.DictReader(f))
+        self.assertEqual(len(rows), 514)
+        self.assertEqual(len({r["province"] for r in rows}), 38)
+
 if __name__ == "__main__":
     unittest.main()
