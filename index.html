@@ -191,6 +191,12 @@
         <div id="map-container" class="relative w-full h-80 bg-slate-50 rounded-lg border border-slate-200 overflow-hidden flex items-center justify-center">
           <span class="text-xs text-slate-500">Loading 38-province spatial map...</span>
         </div>
+        <div class="mt-2 flex items-center justify-between text-[11px] text-slate-500">
+          <span id="map-legend-min">Low</span>
+          <div id="map-legend-bar" class="h-2 flex-1 mx-3 rounded-full bg-gradient-to-r from-amber-100 via-orange-400 to-rose-700"></div>
+          <span id="map-legend-max">High (Click any province to load in Comparator)</span>
+        </div>
+        <div id="map-toast" class="hidden mt-2 text-xs font-medium text-teal-800 bg-teal-50 border border-teal-200 rounded-lg px-3 py-1.5"></div>
         <div id="map-tooltip" class="hidden fixed z-50 pointer-events-none bg-slate-900 text-white text-xs rounded-lg px-3 py-2 shadow-lg max-w-xs"></div>
       </div>
     </section>
@@ -1071,7 +1077,29 @@
             <div>UMP Capacity: <strong>${p.capKg.toFixed(1)} kg/mo</strong></div>
           `;
         })
-        .on("mouseleave", () => tooltip.classList.add("hidden"));
+        .on("mouseleave", () => tooltip.classList.add("hidden"))
+        .on("click", (event, d) => {
+          const p = getProvData(d.properties.PROVINSI);
+          if (!p) return;
+          compA.value = p.prov;
+          renderComparator();
+          const toast = document.getElementById("map-toast");
+          toast.textContent = `Loaded ${p.prov} into Tab 2 Equity Comparator (UMP ${fmtRp(p.ump)}, Affordability Ratio ${p.ratio.toFixed(1)}%).`;
+          toast.classList.remove("hidden");
+        });
+
+      const bar = document.getElementById("map-legend-bar");
+      const lMin = document.getElementById("map-legend-min");
+      const lMax = document.getElementById("map-legend-max");
+      if (metric === "capKg") {
+        bar.className = "h-2 flex-1 mx-3 rounded-full bg-gradient-to-r from-rose-700 via-amber-200 to-emerald-700";
+        lMin.textContent = minV.toFixed(0) + " kg/mo";
+        lMax.textContent = maxV.toFixed(0) + " kg/mo (Click province to compare)";
+      } else {
+        bar.className = "h-2 flex-1 mx-3 rounded-full bg-gradient-to-r from-amber-100 via-orange-400 to-rose-700";
+        lMin.textContent = minV.toFixed(1) + "%";
+        lMax.textContent = maxV.toFixed(1) + "% (Click province to compare)";
+      }
     }
     document.getElementById("map-metric").addEventListener("change", renderMap);
 

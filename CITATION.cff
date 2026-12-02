@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: "PEOPLE FIRST AI — Indonesia Food Poverty & Economic Justice Observatory"
+message: "If you use this observatory or dataset, please cite it as below."
+authors:
+  - family-names: "Mustafa"
+    given-names: "Cecep"
+version: "1.4.0"
+date-released: "2026-12-02"
+url: "https://github.com/bsdkijc-dev/people-first-ai-observatory"
+license: "CC0-1.0"
