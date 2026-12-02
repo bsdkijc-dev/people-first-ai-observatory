@@ -37,5 +37,12 @@ class TestObservatoryDatasets(unittest.TestCase):
             rows = list(csv.DictReader(f))
         self.assertGreaterEqual(len(rows), 8)
 
+
+    def test_performance_scorecard_present(self):
+        path = os.path.join(BASE, "data", "performance-indicators-scorecard-2026.csv")
+        with open(path, encoding="utf-8") as f:
+            rows = list(csv.DictReader(f))
+        self.assertGreaterEqual(len(rows), 7)
+
 if __name__ == "__main__":
     unittest.main()

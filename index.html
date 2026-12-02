@@ -32,6 +32,7 @@
         </p>
       </div>
       <div class="flex flex-wrap items-center gap-2 text-xs">
+        <button type="button" id="btn-lang-toggle" class="px-2.5 py-1 rounded-full bg-amber-500/20 hover:bg-amber-500/30 border border-amber-400/40 text-amber-200 font-semibold">ID / EN</button>
         <span class="px-2.5 py-1 rounded-full bg-teal-900/60 border border-teal-700 text-teal-200 font-medium">Data Anchor: Dec 2026</span>
         <a href="https://bsdkijc-dev.github.io/people-first-ai-observatory/docs/people-first-ai-policy-brief-2026.pdf" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 rounded-full bg-white/10 hover:bg-white/20 border border-white/20 text-white font-medium">Policy Brief PDF (v1.0.0)</a>
         <span class="px-2.5 py-1 rounded-full bg-slate-800 border border-slate-700 text-slate-300">Zero-Imputation &amp; Privacy-Safe</span>
@@ -398,6 +399,30 @@
               <strong class="text-slate-900">4. Regional Price Blindness in National Flat Transfers:</strong> A flat Rp200,000 transfer buys 12.7 kg of rice in Jakarta/Java (at national avg), 10.2 kg in Papua coastal cities (Rp19,650/kg), and just 4.4 kg in Papua Pegunungan (Rp45,000/kg).
             </li>
           </ul>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-xl border border-slate-200 p-5 shadow-sm">
+        <h2 class="text-base font-semibold text-slate-900 mb-1">Public Accountability &amp; Performance Indicators Scorecard (Section 11)</h2>
+        <p class="text-xs text-slate-500 mb-3">Distinguishing operational outputs, household outcomes, and 2027–2045 structural impacts</p>
+        <div class="overflow-x-auto">
+          <table class="min-w-full text-xs text-left">
+            <thead class="bg-slate-100 text-slate-700 border-b border-slate-200">
+              <tr>
+                <th class="py-2 px-3 font-semibold">Tier</th>
+                <th class="py-2 px-3 font-semibold">Indicator</th>
+                <th class="py-2 px-3 font-semibold">2026 Baseline</th>
+                <th class="py-2 px-3 font-semibold">2027–2045 Target</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-100">
+              <tr><td class="py-2 px-3 font-medium text-teal-800">Operational</td><td class="py-2 px-3">Provincial Monitoring</td><td class="py-2 px-3">38 provinces tracked</td><td class="py-2 px-3">100% live weekly updates</td></tr>
+              <tr><td class="py-2 px-3 font-medium text-teal-800">Operational</td><td class="py-2 px-3">PKH &amp; Sembako Reach</td><td class="py-2 px-3">7M PKH (Q3) / 17.5M Sembako</td><td class="py-2 px-3">10M PKH / zero Q4 delay</td></tr>
+              <tr><td class="py-2 px-3 font-medium text-amber-800">Household</td><td class="py-2 px-3">BPNT Rice Power</td><td class="py-2 px-3">12.73 kg/mo (at Rp15,706/kg)</td><td class="py-2 px-3">15.9+ kg/mo (Zona-indexed)</td></tr>
+              <tr><td class="py-2 px-3 font-medium text-amber-800">Household</td><td class="py-2 px-3">Java Low-UMP Rice Share</td><td class="py-2 px-3">21.3%–22.5% of UMP</td><td class="py-2 px-3">&lt;15.0% via KHL living wage</td></tr>
+              <tr><td class="py-2 px-3 font-medium text-rose-800">Structural</td><td class="py-2 px-3">Rural &amp; Eastern Poverty</td><td class="py-2 px-3">10.67% rural / 30.41% Papua Tengah</td><td class="py-2 px-3">Zero chronic food deprivation</td></tr>
+            </tbody>
+          </table>
         </div>
       </div>
     </section>
@@ -926,6 +951,27 @@
     }
     [compA, compB].forEach(el => el.addEventListener("change", renderComparator));
 
+
+    // Bilingual EN / ID Toggle
+    let curLang = "en";
+    const LANG_MAP = {
+      en: {
+        tabs: ["1. Intelligence & Early Warning", "2. Rice Affordability & Wage Index", "3. Social Protection & Exclusion Audit", "4. Policy Engine & 2027–2045 Roadmap"],
+        btn: "ID / EN"
+      },
+      id: {
+        tabs: ["1. Intelijen & Peringatan Dini", "2. Indeks Keterjangkauan Beras & Upah", "3. Audit Perlinsos & Kesenjangan", "4. Mesin Kebijakan & Peta Jalan 2027–2045"],
+        btn: "EN / ID"
+      }
+    };
+    document.getElementById("btn-lang-toggle").addEventListener("click", () => {
+      curLang = curLang === "en" ? "id" : "en";
+      const cfg = LANG_MAP[curLang];
+      document.getElementById("btn-lang-toggle").textContent = cfg.btn;
+      document.querySelectorAll(".tab-btn span").forEach((sp, i) => {
+        if (cfg.tabs[i]) sp.textContent = cfg.tabs[i];
+      });
+    });
     window.addEventListener("DOMContentLoaded", () => {
       updateCalc();
       renderTable();
