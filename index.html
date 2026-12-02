@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PEOPLE FIRST AI — Indonesia Food Poverty & Economic Justice Intelligence Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <style>
+    body { font-family: 'Inter', system-ui, -apple-system, sans-serif; }
+    .tab-active { border-bottom: 2px solid #0f766e; color: #0f766e; font-weight: 600; }
+    .tabular-nums { font-variant-numeric: tabular-nums; }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900 min-h-screen">
+  <!-- Header -->
+  <header class="bg-slate-900 text-white border-b border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex flex-col md:flex-row md:items-center md:justify-between gap-3">
+      <div>
+        <div class="flex items-center gap-2.5">
+          <span class="inline-flex items-center justify-center w-8 h-8 rounded-lg bg-teal-600 text-white">
+            <i data-lucide="scale" class="w-4 h-4"></i>
+          </span>
+          <h1 class="text-lg sm:text-xl font-bold tracking-tight">PEOPLE FIRST AI — Indonesia Food Poverty &amp; Economic Justice Observatory</h1>
+        </div>
+        <p class="text-xs sm:text-sm text-slate-300 mt-1">
+          Food is a human right, not a market privilege. Grounded in BPS (Mar–Nov 2026), Bapanas (Kepbadan 299/2025), BULOG, Kemensos DTSEN, and Kemnaker UMP 2026.
+        </p>
+      </div>
+      <div class="flex flex-wrap items-center gap-2 text-xs">
+        <span class="px-2.5 py-1 rounded-full bg-teal-900/60 border border-teal-700 text-teal-200 font-medium">Data Anchor: Dec 2026</span>
+        <span class="px-2.5 py-1 rounded-full bg-slate-800 border border-slate-700 text-slate-300">Zero-Imputation &amp; Privacy-Safe</span>
+      </div>
+    </div>
+
+    <!-- Navigation Tabs -->
+    <nav class="bg-white text-slate-600 border-b border-slate-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex overflow-x-auto gap-6 text-sm" id="nav-tabs">
+        <button type="button" data-tab="overview" class="tab-btn tab-active py-3 whitespace-nowrap flex items-center gap-1.5">
+          <i data-lucide="activity" class="w-4 h-4"></i>
+          <span>1. Intelligence &amp; Early Warning</span>
+        </button>
+        <button type="button" data-tab="affordability" class="tab-btn py-3 whitespace-nowrap flex items-center gap-1.5 hover:text-slate-900">
+          <i data-lucide="calculator" class="w-4 h-4"></i>
+          <span>2. Rice Affordability &amp; Wage Index</span>
+        </button>
+        <button type="button" data-tab="protection" class="tab-btn py-3 whitespace-nowrap flex items-center gap-1.5 hover:text-slate-900">
+          <i data-lucide="shield-alert" class="w-4 h-4"></i>
+          <span>3. Social Protection &amp; Exclusion Audit</span>
+        </button>
+        <button type="button" data-tab="policy" class="tab-btn py-3 whitespace-nowrap flex items-center gap-1.5 hover:text-slate-900">
+          <i data-lucide="compass" class="w-4 h-4"></i>
+          <span>4. Policy Engine &amp; 2027–2045 Roadmap</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6">
+    <!-- TAB 1: OVERVIEW & EARLY WARNING -->
+    <section id="tab-overview" class="tab-panel space-y-6">
+      <!-- KPI Row -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        <div class="bg-white rounded-xl border border-slate-200 p-4 shadow-sm">
+          <div class="flex items-center justify-between text-xs font-medium text-slate-500">
+            <span>National Poverty (BPS Mar 2026)</span>
+            <i data-lucide="users" class="w-4 h-4 text-rose-600"></i>
+          </div>
+          <div class="mt-2 flex items-baseline gap-2">
+            <span class="text-2xl font-bold text-slate-900 tabular-nums">8.07%</span>
+            <span class="text-xs font-medium text-rose-700 bg-rose-50 px-1.5 py-0.5 rounded">22.93M people</span>
+          </div>
+          <p class="text-xs text-slate-600 mt-1.5">Rural 10.67% vs Urban 6.34%. Poverty Line Rp669,235/cap/mo (Food share: 74.70%).</p>
+        </div>
+
+        <div class="bg-white rounded-xl border border-slate-200 p-4 shadow-sm">
+          <div class="flex items-center justify-between text-xs font-medium text-slate-500">
+            <span>Retail Rice Avg (BPS Nov 2026)</span>
+            <i data-lucide="trending-up" class="w-4 h-4 text-amber-600"></i>
+          </div>
+          <div class="mt-2 flex items-baseline gap-2">
+            <span class="text-2xl font-bold text-slate-900 tabular-nums">Rp15,706/kg</span>
+            <span class="text-xs font-medium text-amber-700 bg-amber-50 px-1.5 py-0.5 rounded">+4.83% YoY</span>
+          </div>
+          <p class="text-xs text-slate-600 mt-1.5">Exceeds Zona 1 Medium HET (Rp13,500) by +16.3%. Volatile food inflation: 5.23% YoY.</p>
+        </div>
+
+        <div class="bg-white rounded-xl border border-slate-200 p-4 shadow-sm">
+          <div class="flex items-center justify-between text-xs font-medium text-slate-500">
+            <span>Informal Workforce (Sakernas Aug 2026)</span>
+            <i data-lucide="briefcase" class="w-4 h-4 text-indigo-600"></i>
+          </div>
+          <div class="mt-2 flex items-baseline gap-2">
+            <span class="text-2xl font-bold text-slate-900 tabular-nums">57.93%</span>
+            <span class="text-xs font-medium text-indigo-700 bg-indigo-50 px-1.5 py-0.5 rounded">85.73M workers</span>
+          </div>
+          <p class="text-xs text-slate-600 mt-1.5">Excluded from statutory UMP floors. Underemployment: 8.68% (+0.76 pp YoY).</p>
+        </div>
+
+        <div class="bg-white rounded-xl border border-slate-200 p-4 shadow-sm">
+          <div class="flex items-center justify-between text-xs font-medium text-slate-500">
+            <span>Social Protection &amp; Rice Buffer (2026)</span>
+            <i data-lucide="shield-check" class="w-4 h-4 text-teal-600"></i>
+          </div>
+          <div class="mt-2 flex items-baseline gap-2">
+            <span class="text-2xl font-bold text-slate-900 tabular-nums">Rp508.2T</span>
+            <span class="text-xs font-medium text-teal-700 bg-teal-50 px-1.5 py-0.5 rounded">4.0M t CBP</span>
+          </div>
+          <p class="text-xs text-slate-600 mt-1.5">Sembako 17.5M KPM (Rp200k/mo); PKH 10M target; BULOG SPHP 1.1M tons.</p>
+        </div>
+      </div>
+
+      <!-- Charts Row -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <div class="bg-white rounded-xl border border-slate-200 p-5 shadow-sm">
+          <div class="flex items-center justify-between mb-3">
+            <div>
+              <h2 class="text-base font-semibold text-slate-900">Provincial Poverty Rate vs. Minimum Wage Structure (2026)</h2>
+              <p class="text-xs text-slate-500">BPS Maret 2026 Poverty (%) across highest, lowest, and wage-squeezed provinces</p>
+            </div>
+          </div>
+          <div class="relative h-72">
+            <canvas id="chart-poverty"></canvas>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-xl border border-slate-200 p-5 shadow-sm">
+          <div class="flex items-center justify-between mb-3">
+            <div>
+              <h2 class="text-base font-semibold text-slate-900">Early Warning Risk Alerts (Active Q4 2026)</h2>
+              <p class="text-xs text-slate-500">Agent 02, 03, 04 &amp; 06 structural distress signals</p>
+            </div>
+            <span class="text-xs font-semibold text-rose-700 bg-rose-50 border border-rose-200 px-2 py-0.5 rounded-full">4 Active Alerts</span>
+          </div>
+          <div class="space-y-3 max-h-72 overflow-y-auto pr-1">
+            <div class="p-3 rounded-lg border border-rose-200 bg-rose-50/70">
+              <div class="flex items-center justify-between">
+                <span class="text-xs font-bold text-rose-800 uppercase tracking-wide">CRITICAL · Papua Pegunungan &amp; Papua Tengah</span>
+                <span class="text-xs font-medium text-rose-700">Confidence: High</span>
+              </div>
+              <p class="text-xs text-slate-700 mt-1">Poverty at 30.41% (Papua Tengah) &amp; 26.34% (Papua Pegunungan). Interior rice prices reach Rp45,000–Rp54,772/kg (3x Zona 3 HET of Rp15,500/kg), eroding even higher nominal UMPs (Rp4.29M–4.51M).</p>
+            </div>
+
+            <div class="p-3 rounded-lg border border-amber-200 bg-amber-50/70">
+              <div class="flex items-center justify-between">
+                <span class="text-xs font-bold text-amber-900 uppercase tracking-wide">HIGH · Java Low-UMP Belt (Jabar, Jateng, DIY, Jatim)</span>
+                <span class="text-xs font-medium text-amber-800">Confidence: High</span>
+              </div>
+              <p class="text-xs text-slate-700 mt-1">UMP 2026 sits at Rp2.32M–Rp2.45M/mo. At Nov 2026 national retail rice (Rp15,706/kg), a 4-person household (33.2 kg/mo = Rp521,439) spends 21.3%–22.5% of a full minimum wage on rice alone.</p>
+            </div>
+
+            <div class="p-3 rounded-lg border border-amber-200 bg-amber-50/70">
+              <div class="flex items-center justify-between">
+                <span class="text-xs font-bold text-amber-900 uppercase tracking-wide">HIGH · Maluku, NTT &amp; Sulawesi Tengah</span>
+                <span class="text-xs font-medium text-amber-800">Confidence: High</span>
+              </div>
+              <p class="text-xs text-slate-700 mt-1">NTT combines 17.52% poverty with Rp2.46M UMP. Observed rice prices hit Rp18,200/kg in Sulteng (+34.8% above Zona 1 HET) and Rp17,100/kg in Maluku due to inter-island logistics markups.</p>
+            </div>
+
+            <div class="p-3 rounded-lg border border-slate-200 bg-slate-50">
+              <div class="flex items-center justify-between">
+                <span class="text-xs font-bold text-slate-800 uppercase tracking-wide">STRUCTURAL · BPNT Purchasing Power Erosion</span>
+                <span class="text-xs font-medium text-slate-600">Confidence: High</span>
+              </div>
+              <p class="text-xs text-slate-700 mt-1">Flat Rp200,000/mo Program Sembako benefit buys only 12.73 kg of rice at Nov 2026 retail prices (down from 14.81 kg at Zona 1 HET), covering just 38% of a 4-person household's monthly rice need.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 2: RICE AFFORDABILITY & WAGE-FAIRNESS INDEX -->
+    <section id="tab-affordability" class="tab-panel hidden space-y-6">
+      <!-- Interactive Household Calculator -->
+      <div class="bg-white rounded-xl border border-slate-200 p-5 shadow-sm">
+        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 mb-4">
+          <div>
+            <h2 class="text-base font-semibold text-slate-900">Interactive Household Rice Squeeze &amp; Real-Wage Calculator</h2>
+            <p class="text-xs text-slate-500">Test Section 5 Economic Squeeze Analytics using local UMP, informal earnings, and regional rice prices (default: Jawa Barat UMP, 4-person household)</p>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <button type="button" class="preset-btn text-xs px-2.5 py-1 rounded-md bg-slate-100 hover:bg-slate-200 text-slate-700 font-medium" data-inc="2317601" data-size="4" data-price="15706" data-otherfood="850000">Jabar UMP (Rp2.32M)</button>
+            <button type="button" class="preset-btn text-xs px-2.5 py-1 rounded-md bg-slate-100 hover:bg-slate-200 text-slate-700 font-medium" data-inc="2455898" data-size="4" data-price="15706" data-otherfood="850000">NTT UMP (Rp2.46M)</button>
+            <button type="button" class="preset-btn text-xs px-2.5 py-1 rounded-md bg-slate-100 hover:bg-slate-200 text-slate-700 font-medium" data-inc="4508714" data-size="4" data-price="45000" data-otherfood="1200000">Papua Pegunungan (Rp45k/kg)</button>
+            <button type="button" class="preset-btn text-xs px-2.5 py-1 rounded-md bg-slate-100 hover:bg-slate-200 text-slate-700 font-medium" data-inc="5729876" data-size="4" data-price="15706" data-otherfood="1500000">DKI Jakarta UMP (Rp5.73M)</button>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <div>
+            <label for="calc-income" class="block text-xs font-medium text-slate-700 mb-1">Monthly Household Income (Rp)</label>
+            <input id="calc-income" type="number" min="100000" step="50000" value="2317601" class="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm tabular-nums focus:outline-none focus:ring-2 focus:ring-teal-600" />
+          </div>
+          <div>
+            <label for="calc-size" class="block text-xs font-medium text-slate-700 mb-1">Household Members (8.3 kg/cap/mo)</label>
+            <input id="calc-size" type="number" min="1" max="15" step="1" value="4" class="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm tabular-nums focus:outline-none focus:ring-2 focus:ring-teal-600" />
+          </div>
+          <div>
+            <label for="calc-price" class="block text-xs font-medium text-slate-700 mb-1">Local Rice Price (Rp/kg)</label>
+            <input id="calc-price" type="number" min="5000" step="100" value="15706" class="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm tabular-nums focus:outline-none focus:ring-2 focus:ring-teal-600" />
+          </div>
+          <div>
+            <label for="calc-otherfood" class="block text-xs font-medium text-slate-700 mb-1">Non-Rice Monthly Food Spend (Rp)</label>
+            <input id="calc-otherfood" type="number" min="0" step="50000" value="850000" class="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm tabular-nums focus:outline-none focus:ring-2 focus:ring-teal-600" />
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mt-4 pt-4 border-t border-slate-200">
+          <div class="bg-slate-50 rounded-lg p-3 border border-slate-200">
+            <div class="text-xs text-slate-500">A. Rice Affordability Ratio</div>
+            <div id="out-ratio" class="text-xl font-bold text-rose-700 tabular-nums mt-0.5">22.5%</div>
+            <div id="out-ricespend" class="text-xs text-slate-600 mt-0.5">Rp521,439 / mo for 33.2 kg</div>
+          </div>
+          <div class="bg-slate-50 rounded-lg p-3 border border-slate-200">
+            <div class="text-xs text-slate-500">B. Rice Purchasing Capacity</div>
+            <div id="out-capacity" class="text-xl font-bold text-slate-900 tabular-nums mt-0.5">147.6 kg/mo</div>
+            <div id="out-daily" class="text-xs text-slate-600 mt-0.5">5.9 kg per workday (25d)</div>
+          </div>
+          <div class="bg-slate-50 rounded-lg p-3 border border-slate-200">
+            <div class="text-xs text-slate-500">C. Engel Food Burden (of Income)</div>
+            <div id="out-engel" class="text-xl font-bold text-amber-700 tabular-nums mt-0.5">59.2%</div>
+            <div id="out-totalfood" class="text-xs text-slate-600 mt-0.5">Total food: Rp1,371,439 / mo</div>
+          </div>
+          <div class="bg-slate-50 rounded-lg p-3 border border-slate-200">
+            <div class="text-xs text-slate-500">E. Analytical Squeeze Status</div>
+            <div id="out-status" class="text-xl font-bold text-rose-700 mt-0.5">High Squeeze</div>
+            <div class="text-xs text-slate-600 mt-0.5">Analytical indicator (non-statutory)</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Chart 2 -->
+      <div class="bg-white rounded-xl border border-slate-200 p-5 shadow-sm">
+        <h2 class="text-base font-semibold text-slate-900">Real Staple Wage: Monthly UMP Rice Purchasing Capacity (kg/month)</h2>
+        <p class="text-xs text-slate-500 mb-3">Calculated as UMP 2026 ÷ Benchmark Rice Price (Observed 2026 regional price where reported, otherwise BPS Nov 2026 national retail Rp15,706/kg)</p>
+        <div class="relative h-72">
+          <canvas id="chart-capacity"></canvas>
+        </div>
+      </div>
+
+      <!-- Searchable Provincial Index Table -->
+      <div class="bg-white rounded-xl border border-slate-200 p-5 shadow-sm">
+        <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-3 mb-4">
+          <div>
+            <h2 class="text-base font-semibold text-slate-900">Regional Rice Affordability &amp; Wage-Fairness Index (27 Verified Provinces)</h2>
+            <p class="text-xs text-slate-500">Blank cells indicate provinces without a directly retrieved provincial figure (zero-imputation policy)</p>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <input id="filter-search" type="text" placeholder="Search province..." class="rounded-lg border border-slate-300 px-3 py-1.5 text-xs focus:outline-none focus:ring-2 focus:ring-teal-600" />
+            <select id="filter-zone" class="rounded-lg border border-slate-300 px-2.5 py-1.5 text-xs bg-white">
+              <option value="ALL">All HET Zones</option>
+              <option value="Zona 1">Zona 1 (Med HET 13.5k)</option>
+              <option value="Zona 2">Zona 2 (Med HET 14.0k)</option>
+              <option value="Zona 3">Zona 3 (Med HET 15.5k)</option>
+            </select>
+            <select id="filter-risk" class="rounded-lg border border-slate-300 px-2.5 py-1.5 text-xs bg-white">
+              <option value="ALL">All Risk Tiers</option>
+              <option value="Critical">Critical</option>
+              <option value="High">High</option>
+              <option value="Moderate">Moderate</option>
+            </select>
+          </div>
+        </div>
+        <div class="overflow-x-auto">
+          <table class="min-w-full text-xs text-left">
+            <thead class="bg-slate-100 text-slate-700 border-b border-slate-200">
+              <tr>
+                <th class="py-2.5 px-3 font-semibold">Province</th>
+                <th class="py-2.5 px-3 font-semibold">HET Zone</th>
+                <th class="py-2.5 px-3 font-semibold text-right">UMP 2026 (Rp)</th>
+                <th class="py-2.5 px-3 font-semibold text-right">Poverty Mar 2026</th>
+                <th class="py-2.5 px-3 font-semibold text-right">Benchmark Rice (Rp/kg)</th>
+                <th class="py-2.5 px-3 font-semibold text-right">4P Afford. Ratio</th>
+                <th class="py-2.5 px-3 font-semibold text-right">UMP Capacity (kg/mo)</th>
+                <th class="py-2.5 px-3 font-semibold">Risk Tier</th>
+              </tr>
+            </thead>
+            <tbody id="province-tbody" class="divide-y divide-slate-100"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 3: SOCIAL PROTECTION & EXCLUSION AUDIT -->
+    <section id="tab-protection" class="tab-panel hidden space-y-6">
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-4">
+        <div class="bg-white rounded-xl border border-slate-200 p-4 shadow-sm">
+          <div class="text-xs font-medium text-slate-500">Program Sembako / BPNT (2026)</div>
+          <div class="text-2xl font-bold text-slate-900 mt-1 tabular-nums">17.5M KPM</div>
+          <p class="text-xs text-slate-600 mt-1">Rp200,000/month (Rp600k/quarter) via DTSEN Decil 1–4. Buys 12.73 kg/mo at Nov 2026 retail rice (Rp15,706/kg)—38% of a 4-person household need.</p>
+        </div>
+        <div class="bg-white rounded-xl border border-slate-200 p-4 shadow-sm">
+          <div class="text-xs font-medium text-slate-500">Program Keluarga Harapan (PKH)</div>
+          <div class="text-2xl font-bold text-slate-900 mt-1 tabular-nums">10.0M Target</div>
+          <p class="text-xs text-slate-600 mt-1">7.0M KPM realized by Q3 2026; Kemensos requested Rp1.3T extra in Nov 2026 to close Q4 gap. Annual grant: Rp0.9M (SD) to Rp3.0M (Pregnant/0–6y).</p>
+        </div>
+        <div class="bg-white rounded-xl border border-slate-200 p-4 shadow-sm">
+          <div class="text-xs font-medium text-slate-500">APBN Perlinsos &amp; BULOG Buffers</div>
+          <div class="text-2xl font-bold text-slate-900 mt-1 tabular-nums">Rp508.2T → Rp549T</div>
+          <p class="text-xs text-slate-600 mt-1">2026 Perlinsos Rp508.2T (+8.6% YoY), rising to Rp539.7T–549T in RAPBN 2027. BULOG holds 4.0M tons CBP &amp; distributed 1.0M+ tons SPHP.</p>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <div class="bg-white rounded-xl border border-slate-200 p-5 shadow-sm">
+          <h2 class="text-base font-semibold text-slate-900">BPNT Adequacy Gap vs. BPS Food Poverty Line (2026)</h2>
+          <p class="text-xs text-slate-500 mb-3">Monthly Rp200,000 BPNT transfer compared to household rice cost and BPS Maret 2026 Food Poverty Line (GKM Rp499,886/capita/mo)</p>
+          <div class="relative h-72">
+            <canvas id="chart-adequacy"></canvas>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-xl border border-slate-200 p-5 shadow-sm space-y-3">
+          <h2 class="text-base font-semibold text-slate-900">Structural Exclusion-Error &amp; Governance Audit (Agents 05 &amp; 10)</h2>
+          <ul class="space-y-2.5 text-xs text-slate-700">
+            <li class="p-3 rounded-lg bg-slate-50 border border-slate-200">
+              <strong class="text-slate-900">1. DTSEN Transition &amp; Informal Worker Blind Spot:</strong> 85.73 million informal workers (57.93%) face volatile daily earnings and rising underemployment (8.68%) without formal payroll records, creating high exclusion risk during periodic DTSEN decile re-scoring.
+            </li>
+            <li class="p-3 rounded-lg bg-slate-50 border border-slate-200">
+              <strong class="text-slate-900">2. Nominal Benefit Freeze vs. Food Inflation:</strong> Keeping BPNT fixed at Rp200,000/month while retail rice rose +4.83% YoY (and volatile food +5.23% YoY) silently cuts real food transfers every quarter.
+            </li>
+            <li class="p-3 rounded-lg bg-slate-50 border border-slate-200">
+              <strong class="text-slate-900">3. PKH Disbursement Bottlenecks:</strong> Reaching 7M of 10M target KPM by Q3 2026 and requiring a Rp1.3T emergency top-up in Nov 2026 exposes fiscal-timing mismatches that hit vulnerable families before year-end.
+            </li>
+            <li class="p-3 rounded-lg bg-slate-50 border border-slate-200">
+              <strong class="text-slate-900">4. Regional Price Blindness in National Flat Transfers:</strong> A flat Rp200,000 transfer buys 12.7 kg of rice in Jakarta/Java (at national avg), 10.2 kg in Papua coastal cities (Rp19,650/kg), and just 4.4 kg in Papua Pegunungan (Rp45,000/kg).
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 4: POLICY ENGINE & 2027-2045 ROADMAP -->
+    <section id="tab-policy" class="tab-panel hidden space-y-6">
+      <div class="bg-white rounded-xl border border-slate-200 p-5 shadow-sm">
+        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 mb-4">
+          <div>
+            <h2 class="text-base font-semibold text-slate-900">Five-Level Economic Justice Solution Engine</h2>
+            <p class="text-xs text-slate-500">Select a justice level to inspect targeted policy mechanisms, responsible agencies, and equity metrics</p>
+          </div>
+          <div class="flex flex-wrap gap-1.5" id="level-buttons">
+            <button type="button" data-level="1" class="lvl-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-teal-700 text-white">L1: Immediate Relief</button>
+            <button type="button" data-level="2" class="lvl-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200">L2: Household Protection</button>
+            <button type="button" data-level="3" class="lvl-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200">L3: Solidarity Economy</button>
+            <button type="button" data-level="4" class="lvl-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200">L4: Market &amp; Supply Reform</button>
+            <button type="button" data-level="5" class="lvl-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200">L5: National Policy (2027–2045)</button>
+          </div>
+        </div>
+        <div id="level-detail" class="p-4 rounded-xl bg-slate-50 border border-slate-200"></div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <div class="bg-white rounded-xl border border-slate-200 p-5 shadow-sm">
+          <h2 class="text-base font-semibold text-slate-900 mb-3">Regional Intervention Priority List</h2>
+          <div class="space-y-3 text-xs">
+            <div class="p-3 rounded-lg border-l-4 border-rose-600 bg-rose-50/50">
+              <div class="font-bold text-rose-900">Priority Tier 1 — Structural Food &amp; Logistics Emergency</div>
+              <p class="text-slate-700 mt-1"><strong>Papua Pegunungan, Papua Tengah, Papua Barat, Papua Selatan, NTT, Maluku.</strong> Combine air/sea freight-subsidized BULOG SPHP, automatic DTSEN Desil 1–4 enrollment, and regionally indexed food transfers.</p>
+            </div>
+            <div class="p-3 rounded-lg border-l-4 border-amber-500 bg-amber-50/50">
+              <div class="font-bold text-amber-900">Priority Tier 2 — Low-UMP Wage-Squeeze Belt</div>
+              <p class="text-slate-700 mt-1"><strong>Jawa Barat, Jawa Tengah, DI Yogyakarta, Jawa Timur.</strong> High-density formal/informal workers face Rp2.32M–2.45M UMPs against Rp15,706/kg rice. Target living-wage reform, urban-rural SPHP retail access, and informal-worker BPNT inclusion.</p>
+            </div>
+            <div class="p-3 rounded-lg border-l-4 border-teal-600 bg-teal-50/50">
+              <div class="font-bold text-teal-900">Priority Tier 3 — Outer-Island Price &amp; Volatility Hotspots</div>
+              <p class="text-slate-700 mt-1"><strong>Sulawesi Tengah, Aceh, Gorontalo, Maluku Utara.</strong> Deploy TPID/Bapanas price-anomaly enforcement, village food reserves (Lumbung Pangan), and producer-to-consumer cooperative corridors.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-xl border border-slate-200 p-5 shadow-sm">
+          <h2 class="text-base font-semibold text-slate-900 mb-3">National Food Sovereignty &amp; Economic Justice Roadmap (2027–2045)</h2>
+          <div class="space-y-3 text-xs">
+            <div class="p-3 rounded-lg bg-slate-50 border border-slate-200">
+              <div class="font-bold text-slate-900">Phase 1 (2027–2029) — Zero-Exclusion &amp; Price-Indexation</div>
+              <p class="text-slate-600 mt-1">Index BPNT/Sembako to regional Zona 1–3 rice prices; integrate informal workers into dynamic DTSEN; fund Bapanas/BULOG eastern-Indonesia logistics subsidies under RAPBN 2027 (Rp539.7T–549T perlinsos).</p>
+            </div>
+            <div class="p-3 rounded-lg bg-slate-50 border border-slate-200">
+              <div class="font-bold text-slate-900">Phase 2 (2030–2035) — Living Wage &amp; Cooperative Supply Chains</div>
+              <p class="text-slate-600 mt-1">Anchor UMP/UMK formulas to provincial nutrition-adjusted living costs (KHL); modernize small/medium rice mills via cooperative credit to curb oligopsonistic concentration; scale local staple diversification.</p>
+            </div>
+            <div class="p-3 rounded-lg bg-slate-50 border border-slate-200">
+              <div class="font-bold text-slate-900">Phase 3 (2036–2045) — Structural Food Sovereignty</div>
+              <p class="text-slate-600 mt-1">Achieve zero chronic food poverty across all 38 provinces, climate-resilient regional buffer stocks, and universal economic-dignity floors across formal and informal labor.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const PROVINCES = [
+      { prov: "Papua Tengah", zone: "Zona 3", ump: 4285848, pov: 30.41, hetM: 15500, obs: null, bench: 15706, risk: "Critical" },
+      { prov: "Papua Pegunungan", zone: "Zona 3", ump: 4508714, pov: 26.34, hetM: 15500, obs: 45000, bench: 45000, risk: "Critical" },
+      { prov: "Papua Barat", zone: "Zona 3", ump: 3841000, pov: 18.68, hetM: 15500, obs: 17750, bench: 17750, risk: "Critical" },
+      { prov: "Papua Selatan", zone: "Zona 3", ump: 4508100, pov: 18.54, hetM: 15500, obs: null, bench: 15706, risk: "Critical" },
+      { prov: "Papua", zone: "Zona 3", ump: 4436283, pov: 18.39, hetM: 15500, obs: 19650, bench: 19650, risk: "Critical" },
+      { prov: "Nusa Tenggara Timur", zone: "Zona 2", ump: 2455898, pov: 17.52, hetM: 14000, obs: null, bench: 15706, risk: "Critical" },
+      { prov: "Papua Barat Daya", zone: "Zona 3", ump: 3766000, pov: 16.49, hetM: 15500, obs: null, bench: 15706, risk: "Critical" },
+      { prov: "Maluku", zone: "Zona 3", ump: 3334490, pov: 14.91, hetM: 15500, obs: 17100, bench: 17100, risk: "Critical" },
+      { prov: "Aceh", zone: "Zona 2", ump: 3932552, pov: 12.34, hetM: 14000, obs: null, bench: 15706, risk: "High" },
+      { prov: "Gorontalo", zone: "Zona 1", ump: 3405144, pov: 12.16, hetM: 13500, obs: null, bench: 15706, risk: "High" },
+      { prov: "Sulawesi Tengah", zone: "Zona 1", ump: 3179565, pov: null, hetM: 13500, obs: 18200, bench: 18200, risk: "High" },
+      { prov: "Sulawesi Selatan", zone: "Zona 1", ump: 3921088, pov: 7.24, hetM: 13500, obs: null, bench: 15706, risk: "Moderate" },
+      { prov: "Sumatera Utara", zone: "Zona 2", ump: 3228949, pov: 7.10, hetM: 14000, obs: null, bench: 15706, risk: "Moderate" },
+      { prov: "Jambi", zone: "Zona 2", ump: 3471497, pov: 6.67, hetM: 14000, obs: null, bench: 15706, risk: "Moderate" },
+      { prov: "Jawa Barat", zone: "Zona 1", ump: 2317601, pov: 6.54, hetM: 13500, obs: null, bench: 15706, risk: "High" },
+      { prov: "Jawa Tengah", zone: "Zona 1", ump: 2327386, pov: null, hetM: 13500, obs: null, bench: 15706, risk: "High" },
+      { prov: "DI Yogyakarta", zone: "Zona 1", ump: 2417495, pov: null, hetM: 13500, obs: null, bench: 15706, risk: "High" },
+      { prov: "Jawa Timur", zone: "Zona 1", ump: 2446880, pov: null, hetM: 13500, obs: null, bench: 15706, risk: "High" },
+      { prov: "Sulawesi Utara", zone: "Zona 1", ump: 4002630, pov: 6.32, hetM: 13500, obs: null, bench: 15706, risk: "Moderate" },
+      { prov: "Riau", zone: "Zona 2", ump: 3780495, pov: 6.19, hetM: 14000, obs: null, bench: 15706, risk: "Moderate" },
+      { prov: "Maluku Utara", zone: "Zona 3", ump: 3510240, pov: 5.79, hetM: 15500, obs: null, bench: 15706, risk: "High" },
+      { prov: "Kalimantan Tengah", zone: "Zona 2", ump: 3686138, pov: 5.09, hetM: 14000, obs: null, bench: 15706, risk: "Moderate" },
+      { prov: "Kep. Bangka Belitung", zone: "Zona 2", ump: 4035000, pov: 4.75, hetM: 14000, obs: null, bench: 15706, risk: "Moderate" },
+      { prov: "Kepulauan Riau", zone: "Zona 2", ump: 3879520, pov: 4.09, hetM: 14000, obs: null, bench: 15706, risk: "Moderate" },
+      { prov: "DKI Jakarta", zone: "Zona 1", ump: 5729876, pov: 3.96, hetM: 13500, obs: null, bench: 15706, risk: "Moderate" },
+      { prov: "Kalimantan Selatan", zone: "Zona 2", ump: 3725000, pov: 3.63, hetM: 14000, obs: null, bench: 15706, risk: "Moderate" },
+      { prov: "Bali", zone: "Zona 1", ump: 3207459, pov: 3.44, hetM: 13500, obs: null, bench: 15706, risk: "Moderate" }
+    ].map(r => {
+      const hhSpend = 33.2 * r.bench;
+      return {
+        ...r,
+        ratio: Number(((hhSpend / r.ump) * 100).toFixed(1)),
+        capKg: Number((r.ump / r.bench).toFixed(1))
+      };
+    });
+
+    const LEVELS = {
+      1: {
+        title: "Level 1 — Immediate Relief (Dignity-First Access)",
+        lead: "Eliminate acute hunger and stigma-laden barriers in Tier 1 & Tier 2 squeeze regions.",
+        items: [
+          "Deploy mobile BULOG SPHP rice units at Zona 1–3 HET (Rp13,500–Rp15,500/kg) in urban informal settlements and outer-island markets.",
+          "Issue emergency 10 kg/month CBP rice allocations to Desil 1–4 households in Papua, Maluku, and NTT ahead of seasonal price spikes.",
+          "Open barrier-free community food kitchens and village-managed food banks without humiliating verification queues."
+        ]
+      },
+      2: {
+        title: "Level 2 — Household Economic Protection",
+        lead: "Restore real purchasing power of social transfers and close informal-worker exclusion gaps.",
+        items: [
+          "Index Program Sembako/BPNT (currently flat at Rp200,000/mo) to regional Bapanas HET Zones so eastern-Indonesian households receive equivalent real rice volume.",
+          "Allow self-declared and community-verified dynamic enrollment into Kemensos DTSEN for the 85.73M informal workers excluded from formal payroll registries.",
+          "Eliminate Q4 PKH disbursement delays through automatic treasury advance allocations."
+        ]
+      },
+      3: {
+        title: "Level 3 — Community Resilience & Solidarity Economy",
+        lead: "Build collective purchasing power and community-owned buffer reserves.",
+        items: [
+          "Establish village Lumbung Pangan (community grain reserves) linked directly to smallholder farmer cooperatives (Gapoktan) at fair HPP (Rp6,500+/kg GKP).",
+          "Support worker and neighborhood consumer cooperatives (Koperasi Konsumen) to bulk-purchase rice directly from BULOG and regional mills, bypassing intermediary markups."
+        ]
+      },
+      4: {
+        title: "Level 4 — Structural Market & Supply Reform",
+        lead: "Curb market concentration, protect small rice mills, and equalize inter-island logistics.",
+        items: [
+          "Subsidize sea and air freight for staple rice into Papua Pegunungan, Papua Tengah, Maluku, and NTT to close the Rp15,500 HET vs. Rp45,000+ retail gap.",
+          "Provide working-capital credit and dryer infrastructure to small/medium rice mills so they are not crowded out by large corporate buyers.",
+          "Enforce KPPU & Satgas Pangan anti-hoarding audits when retail prices exceed Bapanas HET by >10%."
+        ]
+      },
+      5: {
+        title: "Level 5 — National Economic Justice Policy (2027–2045)",
+        lead: "Align minimum wages, fiscal redistribution, and food sovereignty with human dignity.",
+        items: [
+          "Reform PP 49/2025 wage formulas so UMP/UMK floors in low-wage provinces (Jabar, Jateng, DIY, Jatim, NTT) cover a nutrition-adjusted Living Wage (KHL).",
+          "Expand progressive fiscal space within the Rp539.7T–549T RAPBN 2027 perlinsos envelope to guarantee a universal floor against staple food deprivation.",
+          "Invest in regional staple diversification (sago, sorghum, cassava, tubers) alongside rice self-sufficiency."
+        ]
+      }
+    };
+
+    const fmtRp = (n) => "Rp" + Math.round(n).toLocaleString("en-US");
+
+    // Tab switching
+    const tabBtns = document.querySelectorAll(".tab-btn");
+    const tabPanels = document.querySelectorAll(".tab-panel");
+    tabBtns.forEach(btn => {
+      btn.addEventListener("click", () => {
+        const target = btn.dataset.tab;
+        tabBtns.forEach(b => b.classList.remove("tab-active"));
+        btn.classList.add("tab-active");
+        tabPanels.forEach(p => p.classList.toggle("hidden", p.id !== "tab-" + target));
+      });
+    });
+
+    // Calculator
+    const elInc = document.getElementById("calc-income");
+    const elSize = document.getElementById("calc-size");
+    const elPrice = document.getElementById("calc-price");
+    const elOther = document.getElementById("calc-otherfood");
+
+    function updateCalc() {
+      const inc = Math.max(1, Number(elInc.value) || 0);
+      const size = Math.max(1, Number(elSize.value) || 1);
+      const price = Math.max(1000, Number(elPrice.value) || 1000);
+      const other = Math.max(0, Number(elOther.value) || 0);
+
+      const kgNeed = size * 8.3;
+      const riceSpend = kgNeed * price;
+      const ratio = (riceSpend / inc) * 100;
+      const cap = inc / price;
+      const daily = cap / 25;
+      const totalFood = riceSpend + other;
+      const engel = (totalFood / inc) * 100;
+
+      document.getElementById("out-ratio").textContent = ratio.toFixed(1) + "%";
+      document.getElementById("out-ricespend").textContent = fmtRp(riceSpend) + " / mo for " + kgNeed.toFixed(1) + " kg";
+      document.getElementById("out-capacity").textContent = cap.toFixed(1) + " kg/mo";
+      document.getElementById("out-daily").textContent = daily.toFixed(1) + " kg per workday (25d)";
+      document.getElementById("out-engel").textContent = engel.toFixed(1) + "%";
+      document.getElementById("out-totalfood").textContent = "Total food: " + fmtRp(totalFood) + " / mo";
+
+      const st = document.getElementById("out-status");
+      if (ratio >= 25 || engel >= 65) {
+        st.textContent = "Critical Deprivation Risk";
+        st.className = "text-xl font-bold text-rose-700 mt-0.5";
+      } else if (ratio >= 15 || engel >= 50) {
+        st.textContent = "High Economic Squeeze";
+        st.className = "text-xl font-bold text-amber-700 mt-0.5";
+      } else {
+        st.textContent = "Moderate Burden";
+        st.className = "text-xl font-bold text-teal-700 mt-0.5";
+      }
+    }
+
+    [elInc, elSize, elPrice, elOther].forEach(el => el.addEventListener("input", updateCalc));
+    document.querySelectorAll(".preset-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        elInc.value = btn.dataset.inc;
+        elSize.value = btn.dataset.size;
+        elPrice.value = btn.dataset.price;
+        elOther.value = btn.dataset.otherfood;
+        updateCalc();
+      });
+    });
+
+    // Table rendering
+    const elSearch = document.getElementById("filter-search");
+    const elZone = document.getElementById("filter-zone");
+    const elRisk = document.getElementById("filter-risk");
+    const tbody = document.getElementById("province-tbody");
+
+    function renderTable() {
+      const q = (elSearch.value || "").toLowerCase().trim();
+      const z = elZone.value;
+      const r = elRisk.value;
+      const filtered = PROVINCES.filter(item =>
+        item.prov.toLowerCase().includes(q) &&
+        (z === "ALL" || item.zone === z) &&
+        (r === "ALL" || item.risk === r)
+      );
+      tbody.innerHTML = filtered.map(item => {
+        const badge = item.risk === "Critical"
+          ? "bg-rose-100 text-rose-800"
+          : item.risk === "High"
+            ? "bg-amber-100 text-amber-800"
+            : "bg-teal-100 text-teal-800";
+        return `
+          <tr class="hover:bg-slate-50">
+            <td class="py-2 px-3 font-medium text-slate-900">${item.prov}</td>
+            <td class="py-2 px-3 text-slate-600">${item.zone}</td>
+            <td class="py-2 px-3 text-right tabular-nums">${fmtRp(item.ump)}</td>
+            <td class="py-2 px-3 text-right tabular-nums">${item.pov === null ? "—" : item.pov.toFixed(2) + "%"}</td>
+            <td class="py-2 px-3 text-right tabular-nums">${fmtRp(item.bench)}${item.obs ? " *" : ""}</td>
+            <td class="py-2 px-3 text-right tabular-nums font-semibold ${item.ratio >= 20 ? "text-rose-700" : "text-slate-800"}">${item.ratio.toFixed(1)}%</td>
+            <td class="py-2 px-3 text-right tabular-nums">${item.capKg.toFixed(1)}</td>
+            <td class="py-2 px-3"><span class="px-2 py-0.5 rounded-full text-[11px] font-semibold ${badge}">${item.risk}</span></td>
+          </tr>
+        `;
+      }).join("");
+    }
+    [elSearch, elZone, elRisk].forEach(el => el.addEventListener("input", renderTable));
+
+    // Policy Level Selector
+    const lvlDetail = document.getElementById("level-detail");
+    const lvlBtns = document.querySelectorAll(".lvl-btn");
+    function renderLevel(lvl) {
+      const d = LEVELS[lvl];
+      lvlBtns.forEach(b => {
+        const active = b.dataset.level === String(lvl);
+        b.className = active
+          ? "lvl-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-teal-700 text-white"
+          : "lvl-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200";
+      });
+      lvlDetail.innerHTML = `
+        <h3 class="text-sm font-bold text-slate-900">${d.title}</h3>
+        <p class="text-xs text-slate-600 mt-1 mb-3">${d.lead}</p>
+        <ul class="space-y-1.5 text-xs text-slate-800 list-disc pl-5">
+          ${d.items.map(i => `<li>${i}</li>`).join("")}
+        </ul>
+      `;
+    }
+    lvlBtns.forEach(b => b.addEventListener("click", () => renderLevel(b.dataset.level)));
+
+    // Charts
+    function initCharts() {
+      const povSample = [
+        { p: "Papua Tengah", v: 30.41 },
+        { p: "Papua Pegunungan", v: 26.34 },
+        { p: "Papua Barat", v: 18.68 },
+        { p: "NTT", v: 17.52 },
+        { p: "Maluku", v: 14.91 },
+        { p: "Aceh", v: 12.34 },
+        { p: "National Avg", v: 8.07 },
+        { p: "Jawa Barat", v: 6.54 },
+        { p: "DKI Jakarta", v: 3.96 },
+        { p: "Bali", v: 3.44 }
+      ];
+      new Chart(document.getElementById("chart-poverty"), {
+        type: "bar",
+        data: {
+          labels: povSample.map(x => x.p),
+          datasets: [{
+            label: "Poverty Rate (%) Mar 2026",
+            data: povSample.map(x => x.v),
+            backgroundColor: povSample.map(x => x.v >= 15 ? "#be123c" : x.v >= 8.07 ? "#d97706" : "#0f766e"),
+            borderRadius: 4
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          indexAxis: "y",
+          plugins: { legend: { display: false } },
+          scales: { x: { beginAtZero: true, title: { display: true, text: "Poverty Rate (%)" } } }
+        }
+      });
+
+      const capSample = [
+        "DKI Jakarta", "Papua Selatan", "Papua Tengah", "Kep. Bangka Belitung",
+        "Sulawesi Utara", "Aceh", "Maluku", "Nusa Tenggara Timur", "Jawa Timur", "Jawa Barat", "Papua Pegunungan"
+      ].map(name => PROVINCES.find(x => x.prov === name));
+
+      new Chart(document.getElementById("chart-capacity"), {
+        type: "bar",
+        data: {
+          labels: capSample.map(x => x.prov),
+          datasets: [{
+            label: "UMP Rice Purchasing Capacity (kg/month)",
+            data: capSample.map(x => x.capKg),
+            backgroundColor: capSample.map(x => x.capKg < 160 ? "#be123c" : "#0f766e"),
+            borderRadius: 4
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: { legend: { display: false } },
+          scales: { y: { beginAtZero: true, title: { display: true, text: "kg / month per UMP" } } }
+        }
+      });
+
+      new Chart(document.getElementById("chart-adequacy"), {
+        type: "bar",
+        data: {
+          labels: ["BPNT Transfer", "4P Rice Cost (HET Z1)", "4P Rice Cost (Nov Retail)", "1P Food Poverty Line", "4P Rice Cost (Papua Peg.)"],
+          datasets: [{
+            label: "Monthly Value (Rp)",
+            data: [200000, 448200, 521439, 499886, 1494000],
+            backgroundColor: ["#0f766e", "#0284c7", "#d97706", "#64748b", "#be123c"],
+            borderRadius: 4
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: { legend: { display: false } },
+          scales: { y: { beginAtZero: true, title: { display: true, text: "IDR / month" } } }
+        }
+      });
+    }
+
+    window.addEventListener("DOMContentLoaded", () => {
+      updateCalc();
+      renderTable();
+      renderLevel(1);
+      initCharts();
+      if (window.lucide) window.lucide.createIcons();
+    });
+  </script>
+</body>
+</html>
