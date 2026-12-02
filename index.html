@@ -10,6 +10,8 @@
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
   <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
   <style>
     body { font-family: 'Inter', system-ui, -apple-system, sans-serif; }
     .tab-active { border-bottom: 2px solid #0f766e; color: #0f766e; font-weight: 600; }
@@ -172,6 +174,24 @@
             </div>
           </div>
         </div>
+      </div>
+      <!-- Interactive 38-Province Spatial Equity Choropleth Map -->
+      <div class="bg-white rounded-xl border border-slate-200 p-5 shadow-sm">
+        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 mb-3">
+          <div>
+            <h2 class="text-base font-semibold text-slate-900">Spatial &amp; Regional Equity Map (All 38 Provinces)</h2>
+            <p class="text-xs text-slate-500">Hover any province to inspect poverty, UMP 2026, benchmark rice price, and affordability ratio</p>
+          </div>
+          <select id="map-metric" class="rounded-lg border border-slate-300 px-2.5 py-1.5 text-xs bg-white font-medium">
+            <option value="pov">Poverty Rate Mar 2026 (%)</option>
+            <option value="ratio">4P Rice Affordability Ratio (%)</option>
+            <option value="capKg">UMP Rice Purchasing Capacity (kg/mo)</option>
+          </select>
+        </div>
+        <div id="map-container" class="relative w-full h-80 bg-slate-50 rounded-lg border border-slate-200 overflow-hidden flex items-center justify-center">
+          <span class="text-xs text-slate-500">Loading 38-province spatial map...</span>
+        </div>
+        <div id="map-tooltip" class="hidden fixed z-50 pointer-events-none bg-slate-900 text-white text-xs rounded-lg px-3 py-2 shadow-lg max-w-xs"></div>
       </div>
     </section>
 
@@ -972,6 +992,89 @@
         if (cfg.tabs[i]) sp.textContent = cfg.tabs[i];
       });
     });
+
+    // Interactive 38-Province D3 Spatial Equity Map
+    const TOPO_URL = "https://raw.githubusercontent.com/denyherianto/indonesia-geojson-topojson-maps-with-38-provinces/main/TopoJSON/indonesia-38-provinces.topo.json";
+    const MAP_ALIAS = {
+      "Daerah Istimewa Yogyakarta": "DI Yogyakarta",
+      "Kepulauan Bangka Belitung": "Kep. Bangka Belitung"
+    };
+    let mapFeatures = null;
+
+    async function initMap() {
+      const container = document.getElementById("map-container");
+      try {
+        const res = await fetch(TOPO_URL);
+        if (!res.ok) throw new Error("HTTP " + res.status);
+        const topo = await res.json();
+        mapFeatures = topojson.feature(topo, topo.objects["indonesia-38-prov-topo"]).features;
+        renderMap();
+      } catch (err) {
+        container.innerHTML = '<div class="text-xs text-slate-500 p-4 text-center">Spatial map requires live network access to load 38-province TopoJSON boundaries.</div>';
+      }
+    }
+
+    function renderMap() {
+      if (!mapFeatures || !window.d3) return;
+      const container = document.getElementById("map-container");
+      const tooltip = document.getElementById("map-tooltip");
+      const metric = document.getElementById("map-metric").value;
+      const w = container.clientWidth || 800;
+      const h = container.clientHeight || 320;
+      container.innerHTML = "";
+
+      const svg = d3.select(container).append("svg")
+        .attr("viewBox", `0 0 ${w} ${h}`)
+        .attr("class", "w-full h-full");
+
+      const proj = d3.geoMercator().fitExtent([[12, 12], [w - 12, h - 12]], {
+        type: "FeatureCollection",
+        features: mapFeatures
+      });
+      const pathGen = d3.geoPath().projection(proj);
+
+      const getProvData = (rawName) => {
+        const mapped = MAP_ALIAS[rawName] || rawName;
+        return PROVINCES.find(p => p.prov === mapped);
+      };
+
+      const vals = PROVINCES.map(p => p[metric]);
+      const minV = d3.min(vals);
+      const maxV = d3.max(vals);
+      const colorScale = metric === "capKg"
+        ? d3.scaleSequential(d3.interpolateRdYlGn).domain([minV, maxV])
+        : d3.scaleSequential(d3.interpolateYlOrRd).domain([minV, maxV]);
+
+      svg.selectAll("path")
+        .data(mapFeatures)
+        .enter()
+        .append("path")
+        .attr("d", pathGen)
+        .attr("stroke", "#ffffff")
+        .attr("stroke-width", 0.6)
+        .attr("fill", d => {
+          const p = getProvData(d.properties.PROVINSI);
+          return p ? colorScale(p[metric]) : "#cbd5e1";
+        })
+        .on("mousemove", (event, d) => {
+          const p = getProvData(d.properties.PROVINSI);
+          if (!p) return;
+          tooltip.classList.remove("hidden");
+          tooltip.style.left = (event.clientX + 12) + "px";
+          tooltip.style.top = (event.clientY + 12) + "px";
+          tooltip.innerHTML = `
+            <div class="font-bold text-teal-300">${p.prov} (${p.zone})</div>
+            <div>Poverty Mar 2026: <strong>${p.pov.toFixed(2)}%</strong></div>
+            <div>UMP 2026: <strong>${fmtRp(p.ump)}</strong></div>
+            <div>Benchmark Rice: <strong>${fmtRp(p.bench)}/kg</strong></div>
+            <div>4P Afford. Ratio: <strong>${p.ratio.toFixed(1)}%</strong></div>
+            <div>UMP Capacity: <strong>${p.capKg.toFixed(1)} kg/mo</strong></div>
+          `;
+        })
+        .on("mouseleave", () => tooltip.classList.add("hidden"));
+    }
+    document.getElementById("map-metric").addEventListener("change", renderMap);
+
     window.addEventListener("DOMContentLoaded", () => {
       updateCalc();
       renderTable();
@@ -979,6 +1082,7 @@
       renderLevel(1);
       updateSimulator();
       initCharts();
+      initMap();
       if (window.lucide) window.lucide.createIcons();
     });
   </script>
