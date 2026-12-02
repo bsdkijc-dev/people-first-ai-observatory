@@ -1,0 +1,5 @@
+intervention_code,description,target_units,unit_cost_idr,months_or_cycles,annual_fiscal_cost_idr,justice_level
+BPNT_Indexation_25pct,"Increase Sembako/BPNT from Rp200,000 to Rp250,000/mo (+Rp50,000) for 17.5M KPM",17500000,50000,12,10500000000000,Level 2 Household Protection
+BPNT_Zona3_Equity_TopUp,"Regional price-indexation top-up (+Rp100,000/mo) for est. 1.2M KPM in Zona 3 & NTT",1200000,100000,12,1440000000000,Level 2 Household Protection
+PKH_Q4_Disbursement_Buffer,Dedicated advance treasury buffer to close PKH 7M->10M KPM Q4 gap (Nov 2026 Kemensos request),3000000,36111,12,1300000000000,Level 2 Household Protection
+SPHP_Eastern_Freight_Subsidy,"Air/sea freight subsidy for 250,000 tons SPHP rice to Papua, Maluku & NTT at Rp4,500/kg avg",250000,4500000,1,1125000000000,Level 4 Market & Supply Reform

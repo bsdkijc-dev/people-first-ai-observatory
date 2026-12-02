@@ -246,7 +246,7 @@
       <div class="bg-white rounded-xl border border-slate-200 p-5 shadow-sm">
         <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-3 mb-4">
           <div>
-            <h2 class="text-base font-semibold text-slate-900">Regional Rice Affordability &amp; Wage-Fairness Index (27 Verified Provinces)</h2>
+            <h2 class="text-base font-semibold text-slate-900">Regional Rice Affordability &amp; Wage-Fairness Index (All 38 Provinces)</h2>
             <p class="text-xs text-slate-500">Blank cells indicate provinces without a directly retrieved provincial figure (zero-imputation policy)</p>
           </div>
           <div class="flex flex-wrap gap-2">
@@ -353,7 +353,62 @@
         <div id="level-detail" class="p-4 rounded-xl bg-slate-50 border border-slate-200"></div>
       </div>
 
-      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+            <div class="bg-white rounded-xl border border-slate-200 p-5 shadow-sm">
+        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 mb-4">
+          <div>
+            <h2 class="text-base font-semibold text-slate-900">2027 Fiscal &amp; Equity Impact Simulator (RAPBN 2027: Rp539.7T–549T)</h2>
+            <p class="text-xs text-slate-500">Simulate BPNT indexation, eastern freight subsidies, and Tier 2 living-wage convergence</p>
+          </div>
+          <span id="sim-budget-badge" class="text-xs font-semibold px-2.5 py-1 rounded-full bg-teal-50 text-teal-800 border border-teal-200">2.6% of RAPBN 2027 Perlinsos</span>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-4">
+          <div>
+            <label for="sim-bpnt" class="flex justify-between text-xs font-medium text-slate-700 mb-1">
+              <span>BPNT / Sembako Monthly Transfer</span>
+              <span id="sim-bpnt-val" class="font-bold text-teal-700 tabular-nums">Rp250,000</span>
+            </label>
+            <input id="sim-bpnt" type="range" min="200000" max="350000" step="25000" value="250000" class="w-full accent-teal-700" />
+          </div>
+          <div>
+            <label for="sim-freight" class="flex justify-between text-xs font-medium text-slate-700 mb-1">
+              <span>Zona 3 Freight Gap Reduction</span>
+              <span id="sim-freight-val" class="font-bold text-teal-700 tabular-nums">60%</span>
+            </label>
+            <input id="sim-freight" type="range" min="0" max="100" step="10" value="60" class="w-full accent-teal-700" />
+          </div>
+          <div>
+            <label for="sim-wage" class="flex justify-between text-xs font-medium text-slate-700 mb-1">
+              <span>Tier 2 UMP Living-Wage Uplift</span>
+              <span id="sim-wage-val" class="font-bold text-teal-700 tabular-nums">15%</span>
+            </label>
+            <input id="sim-wage" type="range" min="0" max="30" step="5" value="15" class="w-full accent-teal-700" />
+          </div>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 pt-3 border-t border-slate-200 text-xs">
+          <div class="p-3 rounded-lg bg-slate-50 border border-slate-200">
+            <div class="text-slate-500">BPNT Rice Power (17.5M KPM)</div>
+            <div id="sim-out-kg" class="text-lg font-bold text-slate-900 tabular-nums mt-0.5">15.9 kg/mo</div>
+            <div class="text-slate-600 mt-0.5">vs. 12.7 kg/mo baseline</div>
+          </div>
+          <div class="p-3 rounded-lg bg-slate-50 border border-slate-200">
+            <div class="text-slate-500">Papua Pegunungan Rice Price</div>
+            <div id="sim-out-papua" class="text-lg font-bold text-slate-900 tabular-nums mt-0.5">Rp27,300/kg</div>
+            <div class="text-slate-600 mt-0.5">down from Rp45,000/kg</div>
+          </div>
+          <div class="p-3 rounded-lg bg-slate-50 border border-slate-200">
+            <div class="text-slate-500">Jabar 4P Affordability Ratio</div>
+            <div id="sim-out-jabar" class="text-lg font-bold text-teal-700 tabular-nums mt-0.5">19.6%</div>
+            <div class="text-slate-600 mt-0.5">down from 22.5% baseline</div>
+          </div>
+          <div class="p-3 rounded-lg bg-slate-50 border border-slate-200">
+            <div class="text-slate-500">Est. Annual Fiscal Delta</div>
+            <div id="sim-out-fiscal" class="text-lg font-bold text-slate-900 tabular-nums mt-0.5">Rp12.9T/yr</div>
+            <div class="text-slate-600 mt-0.5">incl. Rp1.3T PKH Q4 buffer</div>
+          </div>
+        </div>
+      </div>
+
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
         <div class="bg-white rounded-xl border border-slate-200 p-5 shadow-sm">
           <h2 class="text-base font-semibold text-slate-900 mb-3">Regional Intervention Priority List</h2>
           <div class="space-y-3 text-xs">
@@ -405,17 +460,28 @@
       { prov: "Maluku", zone: "Zona 3", ump: 3334490, pov: 14.91, hetM: 15500, obs: 17100, bench: 17100, risk: "Critical" },
       { prov: "Aceh", zone: "Zona 2", ump: 3932552, pov: 12.34, hetM: 14000, obs: null, bench: 15706, risk: "High" },
       { prov: "Gorontalo", zone: "Zona 1", ump: 3405144, pov: 12.16, hetM: 13500, obs: null, bench: 15706, risk: "High" },
-      { prov: "Sulawesi Tengah", zone: "Zona 1", ump: 3179565, pov: null, hetM: 13500, obs: 18200, bench: 18200, risk: "High" },
+      { prov: "Bengkulu", zone: "Zona 2", ump: 2827250, pov: 11.83, hetM: 14000, obs: null, bench: 15706, risk: "High" },
+      { prov: "Nusa Tenggara Barat", zone: "Zona 1", ump: 2673861, pov: 11.17, hetM: 13500, obs: null, bench: 15706, risk: "High" },
+      { prov: "Sulawesi Tengah", zone: "Zona 1", ump: 3179565, pov: 10.46, hetM: 13500, obs: 18200, bench: 18200, risk: "High" },
+      { prov: "Sulawesi Tenggara", zone: "Zona 1", ump: 3306496, pov: 10.02, hetM: 13500, obs: null, bench: 15706, risk: "High" },
+      { prov: "Sulawesi Barat", zone: "Zona 1", ump: 3315934, pov: 10.00, hetM: 13500, obs: null, bench: 15706, risk: "High" },
+      { prov: "DI Yogyakarta", zone: "Zona 1", ump: 2417495, pov: 9.70, hetM: 13500, obs: null, bench: 15706, risk: "High" },
+      { prov: "Sumatera Selatan", zone: "Zona 1", ump: 3942963, pov: 9.50, hetM: 13500, obs: null, bench: 15706, risk: "Moderate" },
+      { prov: "Lampung", zone: "Zona 1", ump: 3047734, pov: 9.31, hetM: 13500, obs: null, bench: 15706, risk: "High" },
+      { prov: "Jawa Tengah", zone: "Zona 1", ump: 2327386, pov: 9.21, hetM: 13500, obs: null, bench: 15706, risk: "High" },
+      { prov: "Jawa Timur", zone: "Zona 1", ump: 2446880, pov: 9.06, hetM: 13500, obs: null, bench: 15706, risk: "High" },
       { prov: "Sulawesi Selatan", zone: "Zona 1", ump: 3921088, pov: 7.24, hetM: 13500, obs: null, bench: 15706, risk: "Moderate" },
       { prov: "Sumatera Utara", zone: "Zona 2", ump: 3228949, pov: 7.10, hetM: 14000, obs: null, bench: 15706, risk: "Moderate" },
       { prov: "Jambi", zone: "Zona 2", ump: 3471497, pov: 6.67, hetM: 14000, obs: null, bench: 15706, risk: "Moderate" },
       { prov: "Jawa Barat", zone: "Zona 1", ump: 2317601, pov: 6.54, hetM: 13500, obs: null, bench: 15706, risk: "High" },
-      { prov: "Jawa Tengah", zone: "Zona 1", ump: 2327386, pov: null, hetM: 13500, obs: null, bench: 15706, risk: "High" },
-      { prov: "DI Yogyakarta", zone: "Zona 1", ump: 2417495, pov: null, hetM: 13500, obs: null, bench: 15706, risk: "High" },
-      { prov: "Jawa Timur", zone: "Zona 1", ump: 2446880, pov: null, hetM: 13500, obs: null, bench: 15706, risk: "High" },
       { prov: "Sulawesi Utara", zone: "Zona 1", ump: 4002630, pov: 6.32, hetM: 13500, obs: null, bench: 15706, risk: "Moderate" },
       { prov: "Riau", zone: "Zona 2", ump: 3780495, pov: 6.19, hetM: 14000, obs: null, bench: 15706, risk: "Moderate" },
       { prov: "Maluku Utara", zone: "Zona 3", ump: 3510240, pov: 5.79, hetM: 15500, obs: null, bench: 15706, risk: "High" },
+      { prov: "Kalimantan Barat", zone: "Zona 2", ump: 3054552, pov: 5.78, hetM: 14000, obs: null, bench: 15706, risk: "Moderate" },
+      { prov: "Banten", zone: "Zona 1", ump: 3100881, pov: 5.38, hetM: 13500, obs: null, bench: 15706, risk: "Moderate" },
+      { prov: "Sumatera Barat", zone: "Zona 2", ump: 3182955, pov: 5.27, hetM: 14000, obs: null, bench: 15706, risk: "Moderate" },
+      { prov: "Kalimantan Utara", zone: "Zona 2", ump: 3775243, pov: 5.18, hetM: 14000, obs: null, bench: 15706, risk: "Moderate" },
+      { prov: "Kalimantan Timur", zone: "Zona 2", ump: 3762431, pov: 5.14, hetM: 14000, obs: null, bench: 15706, risk: "Moderate" },
       { prov: "Kalimantan Tengah", zone: "Zona 2", ump: 3686138, pov: 5.09, hetM: 14000, obs: null, bench: 15706, risk: "Moderate" },
       { prov: "Kep. Bangka Belitung", zone: "Zona 2", ump: 4035000, pov: 4.75, hetM: 14000, obs: null, bench: 15706, risk: "Moderate" },
       { prov: "Kepulauan Riau", zone: "Zona 2", ump: 3879520, pov: 4.09, hetM: 14000, obs: null, bench: 15706, risk: "Moderate" },
@@ -679,10 +745,44 @@
       });
     }
 
+
+    // 2027 Fiscal & Policy Simulator
+    const simBpnt = document.getElementById("sim-bpnt");
+    const simFreight = document.getElementById("sim-freight");
+    const simWage = document.getElementById("sim-wage");
+    function updateSimulator() {
+      const bpnt = Number(simBpnt.value);
+      const freight = Number(simFreight.value);
+      const wage = Number(simWage.value);
+
+      document.getElementById("sim-bpnt-val").textContent = fmtRp(bpnt);
+      document.getElementById("sim-freight-val").textContent = freight + "%";
+      document.getElementById("sim-wage-val").textContent = wage + "%";
+
+      const kg = bpnt / 15706;
+      const papuaPrice = 45000 - ((45000 - 15500) * (freight / 100));
+      const jabarUmp = 2317601 * (1 + wage / 100);
+      const jabarRatio = ((33.2 * 15706) / jabarUmp) * 100;
+
+      // Fiscal delta: BPNT delta * 12 * 17.5M + PKH 1.3T + Freight subsidy (up to 1.875T at 100%)
+      const bpntDeltaT = ((bpnt - 200000) * 12 * 17500000) / 1e12;
+      const freightT = 1.875 * (freight / 100);
+      const totalT = bpntDeltaT + 1.3 + freightT;
+      const pctRapbn = (totalT / 539.7) * 100;
+
+      document.getElementById("sim-out-kg").textContent = kg.toFixed(1) + " kg/mo";
+      document.getElementById("sim-out-papua").textContent = fmtRp(papuaPrice) + "/kg";
+      document.getElementById("sim-out-jabar").textContent = jabarRatio.toFixed(1) + "%";
+      document.getElementById("sim-out-fiscal").textContent = "Rp" + totalT.toFixed(1) + "T/yr";
+      document.getElementById("sim-budget-badge").textContent = pctRapbn.toFixed(1) + "% of RAPBN 2027 Perlinsos";
+    }
+    [simBpnt, simFreight, simWage].forEach(el => el.addEventListener("input", updateSimulator));
+
     window.addEventListener("DOMContentLoaded", () => {
       updateCalc();
       renderTable();
       renderLevel(1);
+      updateSimulator();
       initCharts();
       if (window.lucide) window.lucide.createIcons();
     });
