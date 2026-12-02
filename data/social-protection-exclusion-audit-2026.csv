@@ -1,0 +1,5 @@
+program_or_indicator,target_or_total_count,realized_or_rate,unit_or_pct_metric,registry_or_source,structural_audit_finding
+Program_Sembako_BPNT,17500000,200000,12.73,DTSEN Decil 1-4,"Flat Rp200k/mo buys 12.73 kg at Rp15,706/kg vs 14.81 kg at HET Z1 (-14.0% real value)"
+PKH_Conditional_Transfer,10000000,7000000,70.0,DTSEN Decil 1-4,7M of 10M target KPM realized by Q3 2026; Rp1.3T Nov 2026 top-up requested
+Informal_Workforce_Gap,85730000,57.93,8.68,BPS Sakernas Aug 2026,57.93% informal & 8.68% underemployed lack formal payroll records for static targeting
+BULOG_CBP_and_SPHP,4000000,1100000,27.5,BULOG Nov 2026,4.0M tons CBP stock; 1.0M tons SPHP + 100k tons Dec 2026 assignment

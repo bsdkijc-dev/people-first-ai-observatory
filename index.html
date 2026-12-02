@@ -242,6 +242,56 @@
         </div>
       </div>
 
+      <!-- Supply-Chain Markup & Price-Income Divergence (Metric D & Agent 06) -->
+      <div class="bg-white rounded-xl border border-slate-200 p-5 shadow-sm">
+        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 mb-4">
+          <div>
+            <h2 class="text-base font-semibold text-slate-900">Supply-Chain Price Wedge &amp; Price-Income Divergence (Metric D)</h2>
+            <p class="text-xs text-slate-500">Comparing farmgate HPP, Bapanas HET ceilings, and 2026 retail reality against nominal wage growth</p>
+          </div>
+          <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-rose-50 text-rose-800 border border-rose-200">Real Rice-Wage Gap: -2.13 pp YoY</span>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs">
+          <div class="p-3.5 rounded-lg bg-slate-50 border border-slate-200">
+            <div class="text-slate-500 font-medium">Price-Income Divergence (2025–2026)</div>
+            <div class="mt-1.5 flex items-baseline justify-between">
+              <span class="text-slate-700">Retail Rice YoY (BPS Nov 2026):</span>
+              <span class="font-bold text-rose-700 tabular-nums">+4.83%</span>
+            </div>
+            <div class="mt-1 flex items-baseline justify-between">
+              <span class="text-slate-700">Avg Wage YoY (Sakernas Aug 2026):</span>
+              <span class="font-bold text-teal-700 tabular-nums">+2.70% (Rp3.33M→3.42M)</span>
+            </div>
+            <p class="text-slate-600 mt-2">Volatile food inflation reached 5.23% YoY, outpacing nominal wage gains and eroding real staple purchasing power.</p>
+          </div>
+          <div class="p-3.5 rounded-lg bg-slate-50 border border-slate-200 md:col-span-2">
+            <div class="text-slate-500 font-medium mb-2">Rice Value-Chain Price Ladder (Rp/kg, 2026)</div>
+            <div class="grid grid-cols-2 sm:grid-cols-5 gap-2 text-center">
+              <div class="p-2 rounded bg-white border border-slate-200">
+                <div class="text-[11px] text-slate-500">Farmgate GKP</div>
+                <div class="font-bold text-slate-900 tabular-nums mt-0.5">Rp6,500</div>
+              </div>
+              <div class="p-2 rounded bg-white border border-slate-200">
+                <div class="text-[11px] text-slate-500">Zona 1 Med HET</div>
+                <div class="font-bold text-teal-700 tabular-nums mt-0.5">Rp13,500</div>
+              </div>
+              <div class="p-2 rounded bg-white border border-slate-200">
+                <div class="text-[11px] text-slate-500">Natl Retail Nov</div>
+                <div class="font-bold text-amber-700 tabular-nums mt-0.5">Rp15,706</div>
+              </div>
+              <div class="p-2 rounded bg-white border border-slate-200">
+                <div class="text-[11px] text-slate-500">Papua Coast</div>
+                <div class="font-bold text-rose-700 tabular-nums mt-0.5">Rp19,650</div>
+              </div>
+              <div class="p-2 rounded bg-rose-50 border border-rose-200 col-span-2 sm:col-span-1">
+                <div class="text-[11px] text-rose-700">Papua Highland</div>
+                <div class="font-bold text-rose-800 tabular-nums mt-0.5">Rp45,000+</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
       <!-- Searchable Provincial Index Table -->
       <div class="bg-white rounded-xl border border-slate-200 p-5 shadow-sm">
         <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-3 mb-4">
@@ -263,6 +313,7 @@
               <option value="High">High</option>
               <option value="Moderate">Moderate</option>
             </select>
+            <button type="button" id="btn-export-csv" class="rounded-lg bg-teal-700 hover:bg-teal-800 text-white px-3 py-1.5 text-xs font-medium">Export CSV</button>
           </div>
         </div>
         <div class="overflow-x-auto">
@@ -645,6 +696,31 @@
       }).join("");
     }
     [elSearch, elZone, elRisk].forEach(el => el.addEventListener("input", renderTable));
+
+    document.getElementById("btn-export-csv").addEventListener("click", () => {
+      const q = (elSearch.value || "").toLowerCase().trim();
+      const z = elZone.value;
+      const r = elRisk.value;
+      const filtered = PROVINCES.filter(item =>
+        item.prov.toLowerCase().includes(q) &&
+        (z === "ALL" || item.zone === z) &&
+        (r === "ALL" || item.risk === r)
+      );
+      const header = ["province","bapanas_het_zone","ump_2026_idr","poverty_rate_mar2026_pct","benchmark_price_idr_kg","rice_affordability_ratio_pct","ump_rice_purchasing_capacity_kg_mo","structural_risk_tier"];
+      const lines = [header.join(",")].concat(filtered.map(i => [
+        `"${i.prov}"`, i.zone, i.ump, i.pov === null ? "" : i.pov, i.bench, i.ratio, i.capKg, i.risk
+      ].join(",")));
+      const blob = new Blob([lines.join("\n")], { type: "text/csv;charset=utf-8;" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = "indonesia-rice-affordability-filtered.csv";
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+    });
+
 
     // Policy Level Selector
     const lvlDetail = document.getElementById("level-detail");

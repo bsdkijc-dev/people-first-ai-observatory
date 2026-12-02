@@ -1,0 +1,13 @@
+stage_or_region,source_authority,price_idr_kg,unit_and_context,het_gap_or_note
+Farmgate_GKP_HPP,Kepbadan/Government HPP 2025-2026,6500,Rp/kg dry-harvested paddy (GKP),Baseline producer floor
+Zona1_Medium_HET,Kepbadan Bapanas No 299/2025,13500,Rp/kg retail ceiling,"Java, Lampung, Sumsel, Bali, NTB, Sulawesi"
+Zona2_Medium_HET,Kepbadan Bapanas No 299/2025,14000,Rp/kg retail ceiling,"Other Sumatra, NTT, Kalimantan"
+Zona3_Medium_HET,Kepbadan Bapanas No 299/2025,15500,Rp/kg retail ceiling,Maluku and Papua
+National_Medium_Wk3_Nov2026,BPS/RRI Nov 2026,14670,Rp/kg national medium avg,+8.67% above Zona 1 HET
+National_Retail_Avg_Nov2026,BPS 150-City IHK Dec 1 2026,15706,Rp/kg retail avg (+4.83% YoY),+16.34% above Zona 1 HET
+National_Premium_Nov2026,Bapanas Nov 2 2026,16218,Rp/kg premium avg,+8.85% above Zona 1 Premium HET (14900)
+Maluku_Observed_2026,Katadata/PIHPS Mar 2026,17100,Rp/kg regional retail,+10.32% above Zona 3 Medium HET
+Papua_Barat_Observed_2026,Katadata/PIHPS Mar 2026,17750,Rp/kg regional retail,+14.52% above Zona 3 Medium HET
+Sulawesi_Tengah_Observed_2026,Katadata/PIHPS Mar 2026,18200,Rp/kg regional retail,+34.81% above Zona 1 Medium HET
+Papua_Observed_2026,Katadata/PIHPS Mar 2026,19650,Rp/kg regional retail,+26.77% above Zona 3 Medium HET
+Papua_Pegunungan_Interior_2026,BPS/Menko PMK,45000,Rp/kg interior highland retail,+190.32% above Zona 3 Medium HET (peaks 54772)
