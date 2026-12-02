@@ -51,6 +51,8 @@ class TestObservatoryDatasets(unittest.TestCase):
             rows = list(csv.DictReader(f))
         self.assertEqual(len(rows), 514)
         self.assertEqual(len({r["province"] for r in rows}), 38)
+        umk_rows = [r for r in rows if r["wage_granularity_flag"] == "District_UMK_2026"]
+        self.assertEqual(len(umk_rows), 113)
 
 if __name__ == "__main__":
     unittest.main()

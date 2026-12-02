@@ -1,515 +1,515 @@
-kemendagri_prov_code,province,kemendagri_regency_code,regency_name,regency_type,bapanas_het_zone,ump_2026_idr,provincial_poverty_mar2026_pct,benchmark_rice_idr_kg,baseline_hh4p_affordability_ratio_pct,ump_rice_purchasing_capacity_kg_mo,structural_risk_tier,granularity_flag
-11,Aceh,11.01,Kabupaten Aceh Selatan,Kabupaten,Zona 2,3932552,12.34,15706,13.26,250.4,High,Provincial_Baseline_Inherited
-11,Aceh,11.02,Kabupaten Aceh Tenggara,Kabupaten,Zona 2,3932552,12.34,15706,13.26,250.4,High,Provincial_Baseline_Inherited
-11,Aceh,11.03,Kabupaten Aceh Timur,Kabupaten,Zona 2,3932552,12.34,15706,13.26,250.4,High,Provincial_Baseline_Inherited
-11,Aceh,11.04,Kabupaten Aceh Tengah,Kabupaten,Zona 2,3932552,12.34,15706,13.26,250.4,High,Provincial_Baseline_Inherited
-11,Aceh,11.05,Kabupaten Aceh Barat,Kabupaten,Zona 2,3932552,12.34,15706,13.26,250.4,High,Provincial_Baseline_Inherited
-11,Aceh,11.06,Kabupaten Aceh Besar,Kabupaten,Zona 2,3932552,12.34,15706,13.26,250.4,High,Provincial_Baseline_Inherited
-11,Aceh,11.07,Kabupaten Pidie,Kabupaten,Zona 2,3932552,12.34,15706,13.26,250.4,High,Provincial_Baseline_Inherited
-11,Aceh,11.08,Kabupaten Aceh Utara,Kabupaten,Zona 2,3932552,12.34,15706,13.26,250.4,High,Provincial_Baseline_Inherited
-11,Aceh,11.09,Kabupaten Simeulue,Kabupaten,Zona 2,3932552,12.34,15706,13.26,250.4,High,Provincial_Baseline_Inherited
-11,Aceh,11.10,Kabupaten Aceh Singkil,Kabupaten,Zona 2,3932552,12.34,15706,13.26,250.4,High,Provincial_Baseline_Inherited
-11,Aceh,11.11,Kabupaten Bireuen,Kabupaten,Zona 2,3932552,12.34,15706,13.26,250.4,High,Provincial_Baseline_Inherited
-11,Aceh,11.12,Kabupaten Aceh Barat Daya,Kabupaten,Zona 2,3932552,12.34,15706,13.26,250.4,High,Provincial_Baseline_Inherited
-11,Aceh,11.13,Kabupaten Gayo Lues,Kabupaten,Zona 2,3932552,12.34,15706,13.26,250.4,High,Provincial_Baseline_Inherited
-11,Aceh,11.14,Kabupaten Aceh Jaya,Kabupaten,Zona 2,3932552,12.34,15706,13.26,250.4,High,Provincial_Baseline_Inherited
-11,Aceh,11.15,Kabupaten Nagan Raya,Kabupaten,Zona 2,3932552,12.34,15706,13.26,250.4,High,Provincial_Baseline_Inherited
-11,Aceh,11.16,Kabupaten Aceh Tamiang,Kabupaten,Zona 2,3932552,12.34,15706,13.26,250.4,High,Provincial_Baseline_Inherited
-11,Aceh,11.17,Kabupaten Bener Meriah,Kabupaten,Zona 2,3932552,12.34,15706,13.26,250.4,High,Provincial_Baseline_Inherited
-11,Aceh,11.18,Kabupaten Pidie Jaya,Kabupaten,Zona 2,3932552,12.34,15706,13.26,250.4,High,Provincial_Baseline_Inherited
-11,Aceh,11.71,Kota Banda Aceh,Kota,Zona 2,3932552,12.34,15706,13.26,250.4,High,Provincial_Baseline_Inherited
-11,Aceh,11.72,Kota Sabang,Kota,Zona 2,3932552,12.34,15706,13.26,250.4,High,Provincial_Baseline_Inherited
-11,Aceh,11.73,Kota Lhokseumawe,Kota,Zona 2,3932552,12.34,15706,13.26,250.4,High,Provincial_Baseline_Inherited
-11,Aceh,11.74,Kota Langsa,Kota,Zona 2,3932552,12.34,15706,13.26,250.4,High,Provincial_Baseline_Inherited
-11,Aceh,11.75,Kota Subulussalam,Kota,Zona 2,3932552,12.34,15706,13.26,250.4,High,Provincial_Baseline_Inherited
-12,Sumatera Utara,12.01,Kabupaten Tapanuli Tengah,Kabupaten,Zona 2,3228949,7.1,15706,16.15,205.6,Moderate,Provincial_Baseline_Inherited
-12,Sumatera Utara,12.02,Kabupaten Tapanuli Utara,Kabupaten,Zona 2,3228949,7.1,15706,16.15,205.6,Moderate,Provincial_Baseline_Inherited
-12,Sumatera Utara,12.03,Kabupaten Tapanuli Selatan,Kabupaten,Zona 2,3228949,7.1,15706,16.15,205.6,Moderate,Provincial_Baseline_Inherited
-12,Sumatera Utara,12.04,Kabupaten Nias,Kabupaten,Zona 2,3228949,7.1,15706,16.15,205.6,Moderate,Provincial_Baseline_Inherited
-12,Sumatera Utara,12.05,Kabupaten Langkat,Kabupaten,Zona 2,3228949,7.1,15706,16.15,205.6,Moderate,Provincial_Baseline_Inherited
-12,Sumatera Utara,12.06,Kabupaten Karo,Kabupaten,Zona 2,3228949,7.1,15706,16.15,205.6,Moderate,Provincial_Baseline_Inherited
-12,Sumatera Utara,12.07,Kabupaten Deli Serdang,Kabupaten,Zona 2,3228949,7.1,15706,16.15,205.6,Moderate,Provincial_Baseline_Inherited
-12,Sumatera Utara,12.08,Kabupaten Simalungun,Kabupaten,Zona 2,3228949,7.1,15706,16.15,205.6,Moderate,Provincial_Baseline_Inherited
-12,Sumatera Utara,12.09,Kabupaten Asahan,Kabupaten,Zona 2,3228949,7.1,15706,16.15,205.6,Moderate,Provincial_Baseline_Inherited
-12,Sumatera Utara,12.10,Kabupaten Labuhanbatu,Kabupaten,Zona 2,3228949,7.1,15706,16.15,205.6,Moderate,Provincial_Baseline_Inherited
-12,Sumatera Utara,12.11,Kabupaten Dairi,Kabupaten,Zona 2,3228949,7.1,15706,16.15,205.6,Moderate,Provincial_Baseline_Inherited
-12,Sumatera Utara,12.12,Kabupaten Toba,Kabupaten,Zona 2,3228949,7.1,15706,16.15,205.6,Moderate,Provincial_Baseline_Inherited
-12,Sumatera Utara,12.13,Kabupaten Mandailing Natal,Kabupaten,Zona 2,3228949,7.1,15706,16.15,205.6,Moderate,Provincial_Baseline_Inherited
-12,Sumatera Utara,12.14,Kabupaten Nias Selatan,Kabupaten,Zona 2,3228949,7.1,15706,16.15,205.6,Moderate,Provincial_Baseline_Inherited
-12,Sumatera Utara,12.15,Kabupaten Pakpak Bharat,Kabupaten,Zona 2,3228949,7.1,15706,16.15,205.6,Moderate,Provincial_Baseline_Inherited
-12,Sumatera Utara,12.16,Kabupaten Humbang Hasundutan,Kabupaten,Zona 2,3228949,7.1,15706,16.15,205.6,Moderate,Provincial_Baseline_Inherited
-12,Sumatera Utara,12.17,Kabupaten Samosir,Kabupaten,Zona 2,3228949,7.1,15706,16.15,205.6,Moderate,Provincial_Baseline_Inherited
-12,Sumatera Utara,12.18,Kabupaten Serdang Bedagai,Kabupaten,Zona 2,3228949,7.1,15706,16.15,205.6,Moderate,Provincial_Baseline_Inherited
-12,Sumatera Utara,12.19,Kabupaten Batu Bara,Kabupaten,Zona 2,3228949,7.1,15706,16.15,205.6,Moderate,Provincial_Baseline_Inherited
-12,Sumatera Utara,12.20,Kabupaten Padang Lawas Utara,Kabupaten,Zona 2,3228949,7.1,15706,16.15,205.6,Moderate,Provincial_Baseline_Inherited
-12,Sumatera Utara,12.21,Kabupaten Padang Lawas,Kabupaten,Zona 2,3228949,7.1,15706,16.15,205.6,Moderate,Provincial_Baseline_Inherited
-12,Sumatera Utara,12.22,Kabupaten Labuhanbatu Selatan,Kabupaten,Zona 2,3228949,7.1,15706,16.15,205.6,Moderate,Provincial_Baseline_Inherited
-12,Sumatera Utara,12.23,Kabupaten Labuhanbatu Utara,Kabupaten,Zona 2,3228949,7.1,15706,16.15,205.6,Moderate,Provincial_Baseline_Inherited
-12,Sumatera Utara,12.24,Kabupaten Nias Utara,Kabupaten,Zona 2,3228949,7.1,15706,16.15,205.6,Moderate,Provincial_Baseline_Inherited
-12,Sumatera Utara,12.25,Kabupaten Nias Barat,Kabupaten,Zona 2,3228949,7.1,15706,16.15,205.6,Moderate,Provincial_Baseline_Inherited
-12,Sumatera Utara,12.71,Kota Medan,Kota,Zona 2,3228949,7.1,15706,16.15,205.6,Moderate,Provincial_Baseline_Inherited
-12,Sumatera Utara,12.72,Kota Pematangsiantar,Kota,Zona 2,3228949,7.1,15706,16.15,205.6,Moderate,Provincial_Baseline_Inherited
-12,Sumatera Utara,12.73,Kota Sibolga,Kota,Zona 2,3228949,7.1,15706,16.15,205.6,Moderate,Provincial_Baseline_Inherited
-12,Sumatera Utara,12.74,Kota Tanjungbalai,Kota,Zona 2,3228949,7.1,15706,16.15,205.6,Moderate,Provincial_Baseline_Inherited
-12,Sumatera Utara,12.75,Kota Binjai,Kota,Zona 2,3228949,7.1,15706,16.15,205.6,Moderate,Provincial_Baseline_Inherited
-12,Sumatera Utara,12.76,Kota Tebing Tinggi,Kota,Zona 2,3228949,7.1,15706,16.15,205.6,Moderate,Provincial_Baseline_Inherited
-12,Sumatera Utara,12.77,Kota Padangsidimpuan,Kota,Zona 2,3228949,7.1,15706,16.15,205.6,Moderate,Provincial_Baseline_Inherited
-12,Sumatera Utara,12.78,Kota Gunungsitoli,Kota,Zona 2,3228949,7.1,15706,16.15,205.6,Moderate,Provincial_Baseline_Inherited
-13,Sumatera Barat,13.01,Kabupaten Pesisir Selatan,Kabupaten,Zona 2,3182955,5.27,15706,16.38,202.7,Moderate,Provincial_Baseline_Inherited
-13,Sumatera Barat,13.02,Kabupaten Solok,Kabupaten,Zona 2,3182955,5.27,15706,16.38,202.7,Moderate,Provincial_Baseline_Inherited
-13,Sumatera Barat,13.03,Kabupaten Sijunjung,Kabupaten,Zona 2,3182955,5.27,15706,16.38,202.7,Moderate,Provincial_Baseline_Inherited
-13,Sumatera Barat,13.04,Kabupaten Tanah Datar,Kabupaten,Zona 2,3182955,5.27,15706,16.38,202.7,Moderate,Provincial_Baseline_Inherited
-13,Sumatera Barat,13.05,Kabupaten Padang Pariaman,Kabupaten,Zona 2,3182955,5.27,15706,16.38,202.7,Moderate,Provincial_Baseline_Inherited
-13,Sumatera Barat,13.06,Kabupaten Agam,Kabupaten,Zona 2,3182955,5.27,15706,16.38,202.7,Moderate,Provincial_Baseline_Inherited
-13,Sumatera Barat,13.07,Kabupaten Lima Puluh Kota,Kabupaten,Zona 2,3182955,5.27,15706,16.38,202.7,Moderate,Provincial_Baseline_Inherited
-13,Sumatera Barat,13.08,Kabupaten Pasaman,Kabupaten,Zona 2,3182955,5.27,15706,16.38,202.7,Moderate,Provincial_Baseline_Inherited
-13,Sumatera Barat,13.09,Kabupaten Kepulauan Mentawai,Kabupaten,Zona 2,3182955,5.27,15706,16.38,202.7,Moderate,Provincial_Baseline_Inherited
-13,Sumatera Barat,13.10,Kabupaten Dharmasraya,Kabupaten,Zona 2,3182955,5.27,15706,16.38,202.7,Moderate,Provincial_Baseline_Inherited
-13,Sumatera Barat,13.11,Kabupaten Solok Selatan,Kabupaten,Zona 2,3182955,5.27,15706,16.38,202.7,Moderate,Provincial_Baseline_Inherited
-13,Sumatera Barat,13.12,Kabupaten Pasaman Barat,Kabupaten,Zona 2,3182955,5.27,15706,16.38,202.7,Moderate,Provincial_Baseline_Inherited
-13,Sumatera Barat,13.71,Kota Padang,Kota,Zona 2,3182955,5.27,15706,16.38,202.7,Moderate,Provincial_Baseline_Inherited
-13,Sumatera Barat,13.72,Kota Solok,Kota,Zona 2,3182955,5.27,15706,16.38,202.7,Moderate,Provincial_Baseline_Inherited
-13,Sumatera Barat,13.73,Kota Sawahlunto,Kota,Zona 2,3182955,5.27,15706,16.38,202.7,Moderate,Provincial_Baseline_Inherited
-13,Sumatera Barat,13.74,Kota Padang Panjang,Kota,Zona 2,3182955,5.27,15706,16.38,202.7,Moderate,Provincial_Baseline_Inherited
-13,Sumatera Barat,13.75,Kota Bukittinggi,Kota,Zona 2,3182955,5.27,15706,16.38,202.7,Moderate,Provincial_Baseline_Inherited
-13,Sumatera Barat,13.76,Kota Payakumbuh,Kota,Zona 2,3182955,5.27,15706,16.38,202.7,Moderate,Provincial_Baseline_Inherited
-13,Sumatera Barat,13.77,Kota Pariaman,Kota,Zona 2,3182955,5.27,15706,16.38,202.7,Moderate,Provincial_Baseline_Inherited
-14,Riau,14.01,Kabupaten Kampar,Kabupaten,Zona 2,3780495,6.19,15706,13.79,240.7,Moderate,Provincial_Baseline_Inherited
-14,Riau,14.02,Kabupaten Indragiri Hulu,Kabupaten,Zona 2,3780495,6.19,15706,13.79,240.7,Moderate,Provincial_Baseline_Inherited
-14,Riau,14.03,Kabupaten Bengkalis,Kabupaten,Zona 2,3780495,6.19,15706,13.79,240.7,Moderate,Provincial_Baseline_Inherited
-14,Riau,14.04,Kabupaten Indragiri Hilir,Kabupaten,Zona 2,3780495,6.19,15706,13.79,240.7,Moderate,Provincial_Baseline_Inherited
-14,Riau,14.05,Kabupaten Pelalawan,Kabupaten,Zona 2,3780495,6.19,15706,13.79,240.7,Moderate,Provincial_Baseline_Inherited
-14,Riau,14.06,Kabupaten Rokan Hulu,Kabupaten,Zona 2,3780495,6.19,15706,13.79,240.7,Moderate,Provincial_Baseline_Inherited
-14,Riau,14.07,Kabupaten Rokan Hilir,Kabupaten,Zona 2,3780495,6.19,15706,13.79,240.7,Moderate,Provincial_Baseline_Inherited
-14,Riau,14.08,Kabupaten Siak,Kabupaten,Zona 2,3780495,6.19,15706,13.79,240.7,Moderate,Provincial_Baseline_Inherited
-14,Riau,14.09,Kabupaten Kuantan Singingi,Kabupaten,Zona 2,3780495,6.19,15706,13.79,240.7,Moderate,Provincial_Baseline_Inherited
-14,Riau,14.10,Kabupaten Kepulauan Meranti,Kabupaten,Zona 2,3780495,6.19,15706,13.79,240.7,Moderate,Provincial_Baseline_Inherited
-14,Riau,14.71,Kota Pekanbaru,Kota,Zona 2,3780495,6.19,15706,13.79,240.7,Moderate,Provincial_Baseline_Inherited
-14,Riau,14.72,Kota Dumai,Kota,Zona 2,3780495,6.19,15706,13.79,240.7,Moderate,Provincial_Baseline_Inherited
-15,Jambi,15.01,Kabupaten Kerinci,Kabupaten,Zona 2,3471497,6.67,15706,15.02,221.0,Moderate,Provincial_Baseline_Inherited
-15,Jambi,15.02,Kabupaten Merangin,Kabupaten,Zona 2,3471497,6.67,15706,15.02,221.0,Moderate,Provincial_Baseline_Inherited
-15,Jambi,15.03,Kabupaten Sarolangun,Kabupaten,Zona 2,3471497,6.67,15706,15.02,221.0,Moderate,Provincial_Baseline_Inherited
-15,Jambi,15.04,Kabupaten Batanghari,Kabupaten,Zona 2,3471497,6.67,15706,15.02,221.0,Moderate,Provincial_Baseline_Inherited
-15,Jambi,15.05,Kabupaten Muaro Jambi,Kabupaten,Zona 2,3471497,6.67,15706,15.02,221.0,Moderate,Provincial_Baseline_Inherited
-15,Jambi,15.06,Kabupaten Tanjung Jabung Barat,Kabupaten,Zona 2,3471497,6.67,15706,15.02,221.0,Moderate,Provincial_Baseline_Inherited
-15,Jambi,15.07,Kabupaten Tanjung Jabung Timur,Kabupaten,Zona 2,3471497,6.67,15706,15.02,221.0,Moderate,Provincial_Baseline_Inherited
-15,Jambi,15.08,Kabupaten Bungo,Kabupaten,Zona 2,3471497,6.67,15706,15.02,221.0,Moderate,Provincial_Baseline_Inherited
-15,Jambi,15.09,Kabupaten Tebo,Kabupaten,Zona 2,3471497,6.67,15706,15.02,221.0,Moderate,Provincial_Baseline_Inherited
-15,Jambi,15.71,Kota Jambi,Kota,Zona 2,3471497,6.67,15706,15.02,221.0,Moderate,Provincial_Baseline_Inherited
-15,Jambi,15.72,Kota Sungai Penuh,Kota,Zona 2,3471497,6.67,15706,15.02,221.0,Moderate,Provincial_Baseline_Inherited
-16,Sumatera Selatan,16.01,Kabupaten Ogan Komering Ulu,Kabupaten,Zona 1,3942963,9.5,15706,13.22,251.0,Moderate,Provincial_Baseline_Inherited
-16,Sumatera Selatan,16.02,Kabupaten Ogan Komering Ilir,Kabupaten,Zona 1,3942963,9.5,15706,13.22,251.0,Moderate,Provincial_Baseline_Inherited
-16,Sumatera Selatan,16.03,Kabupaten Muara Enim,Kabupaten,Zona 1,3942963,9.5,15706,13.22,251.0,Moderate,Provincial_Baseline_Inherited
-16,Sumatera Selatan,16.04,Kabupaten Lahat,Kabupaten,Zona 1,3942963,9.5,15706,13.22,251.0,Moderate,Provincial_Baseline_Inherited
-16,Sumatera Selatan,16.05,Kabupaten Musi Rawas,Kabupaten,Zona 1,3942963,9.5,15706,13.22,251.0,Moderate,Provincial_Baseline_Inherited
-16,Sumatera Selatan,16.06,Kabupaten Musi Banyuasin,Kabupaten,Zona 1,3942963,9.5,15706,13.22,251.0,Moderate,Provincial_Baseline_Inherited
-16,Sumatera Selatan,16.07,Kabupaten Banyuasin,Kabupaten,Zona 1,3942963,9.5,15706,13.22,251.0,Moderate,Provincial_Baseline_Inherited
-16,Sumatera Selatan,16.08,Kabupaten Ogan Komering Ulu Timur,Kabupaten,Zona 1,3942963,9.5,15706,13.22,251.0,Moderate,Provincial_Baseline_Inherited
-16,Sumatera Selatan,16.09,Kabupaten Ogan Komering Ulu Selatan,Kabupaten,Zona 1,3942963,9.5,15706,13.22,251.0,Moderate,Provincial_Baseline_Inherited
-16,Sumatera Selatan,16.10,Kabupaten Ogan Ilir,Kabupaten,Zona 1,3942963,9.5,15706,13.22,251.0,Moderate,Provincial_Baseline_Inherited
-16,Sumatera Selatan,16.11,Kabupaten Empat Lawang,Kabupaten,Zona 1,3942963,9.5,15706,13.22,251.0,Moderate,Provincial_Baseline_Inherited
-16,Sumatera Selatan,16.12,Kabupaten Penukal Abab Lematang Ilir,Kabupaten,Zona 1,3942963,9.5,15706,13.22,251.0,Moderate,Provincial_Baseline_Inherited
-16,Sumatera Selatan,16.13,Kabupaten Musi Rawas Utara,Kabupaten,Zona 1,3942963,9.5,15706,13.22,251.0,Moderate,Provincial_Baseline_Inherited
-16,Sumatera Selatan,16.71,Kota Palembang,Kota,Zona 1,3942963,9.5,15706,13.22,251.0,Moderate,Provincial_Baseline_Inherited
-16,Sumatera Selatan,16.72,Kota Pagar Alam,Kota,Zona 1,3942963,9.5,15706,13.22,251.0,Moderate,Provincial_Baseline_Inherited
-16,Sumatera Selatan,16.73,Kota Lubuk Linggau,Kota,Zona 1,3942963,9.5,15706,13.22,251.0,Moderate,Provincial_Baseline_Inherited
-16,Sumatera Selatan,16.74,Kota Prabumulih,Kota,Zona 1,3942963,9.5,15706,13.22,251.0,Moderate,Provincial_Baseline_Inherited
-17,Bengkulu,17.01,Kabupaten Bengkulu Selatan,Kabupaten,Zona 2,2827250,11.83,15706,18.44,180.0,High,Provincial_Baseline_Inherited
-17,Bengkulu,17.02,Kabupaten Rejang Lebong,Kabupaten,Zona 2,2827250,11.83,15706,18.44,180.0,High,Provincial_Baseline_Inherited
-17,Bengkulu,17.03,Kabupaten Bengkulu Utara,Kabupaten,Zona 2,2827250,11.83,15706,18.44,180.0,High,Provincial_Baseline_Inherited
-17,Bengkulu,17.04,Kabupaten Kaur,Kabupaten,Zona 2,2827250,11.83,15706,18.44,180.0,High,Provincial_Baseline_Inherited
-17,Bengkulu,17.05,Kabupaten Seluma,Kabupaten,Zona 2,2827250,11.83,15706,18.44,180.0,High,Provincial_Baseline_Inherited
-17,Bengkulu,17.06,Kabupaten Mukomuko,Kabupaten,Zona 2,2827250,11.83,15706,18.44,180.0,High,Provincial_Baseline_Inherited
-17,Bengkulu,17.07,Kabupaten Lebong,Kabupaten,Zona 2,2827250,11.83,15706,18.44,180.0,High,Provincial_Baseline_Inherited
-17,Bengkulu,17.08,Kabupaten Kepahiang,Kabupaten,Zona 2,2827250,11.83,15706,18.44,180.0,High,Provincial_Baseline_Inherited
-17,Bengkulu,17.09,Kabupaten Bengkulu Tengah,Kabupaten,Zona 2,2827250,11.83,15706,18.44,180.0,High,Provincial_Baseline_Inherited
-17,Bengkulu,17.71,Kota Bengkulu,Kota,Zona 2,2827250,11.83,15706,18.44,180.0,High,Provincial_Baseline_Inherited
-18,Lampung,18.01,Kabupaten Lampung Selatan,Kabupaten,Zona 1,3047734,9.31,15706,17.11,194.0,High,Provincial_Baseline_Inherited
-18,Lampung,18.02,Kabupaten Lampung Tengah,Kabupaten,Zona 1,3047734,9.31,15706,17.11,194.0,High,Provincial_Baseline_Inherited
-18,Lampung,18.03,Kabupaten Lampung Utara,Kabupaten,Zona 1,3047734,9.31,15706,17.11,194.0,High,Provincial_Baseline_Inherited
-18,Lampung,18.04,Kabupaten Lampung Barat,Kabupaten,Zona 1,3047734,9.31,15706,17.11,194.0,High,Provincial_Baseline_Inherited
-18,Lampung,18.05,Kabupaten Tulang Bawang,Kabupaten,Zona 1,3047734,9.31,15706,17.11,194.0,High,Provincial_Baseline_Inherited
-18,Lampung,18.06,Kabupaten Tanggamus,Kabupaten,Zona 1,3047734,9.31,15706,17.11,194.0,High,Provincial_Baseline_Inherited
-18,Lampung,18.07,Kabupaten Lampung Timur,Kabupaten,Zona 1,3047734,9.31,15706,17.11,194.0,High,Provincial_Baseline_Inherited
-18,Lampung,18.08,Kabupaten Way Kanan,Kabupaten,Zona 1,3047734,9.31,15706,17.11,194.0,High,Provincial_Baseline_Inherited
-18,Lampung,18.09,Kabupaten Pesawaran,Kabupaten,Zona 1,3047734,9.31,15706,17.11,194.0,High,Provincial_Baseline_Inherited
-18,Lampung,18.10,Kabupaten Pringsewu,Kabupaten,Zona 1,3047734,9.31,15706,17.11,194.0,High,Provincial_Baseline_Inherited
-18,Lampung,18.11,Kabupaten Mesuji,Kabupaten,Zona 1,3047734,9.31,15706,17.11,194.0,High,Provincial_Baseline_Inherited
-18,Lampung,18.12,Kabupaten Tulang Bawang Barat,Kabupaten,Zona 1,3047734,9.31,15706,17.11,194.0,High,Provincial_Baseline_Inherited
-18,Lampung,18.13,Kabupaten Pesisir Barat,Kabupaten,Zona 1,3047734,9.31,15706,17.11,194.0,High,Provincial_Baseline_Inherited
-18,Lampung,18.71,Kota Bandar Lampung,Kota,Zona 1,3047734,9.31,15706,17.11,194.0,High,Provincial_Baseline_Inherited
-18,Lampung,18.72,Kota Metro,Kota,Zona 1,3047734,9.31,15706,17.11,194.0,High,Provincial_Baseline_Inherited
-19,Kep. Bangka Belitung,19.01,Kabupaten Bangka,Kabupaten,Zona 2,4035000,4.75,15706,12.92,256.9,Moderate,Provincial_Baseline_Inherited
-19,Kep. Bangka Belitung,19.02,Kabupaten Belitung,Kabupaten,Zona 2,4035000,4.75,15706,12.92,256.9,Moderate,Provincial_Baseline_Inherited
-19,Kep. Bangka Belitung,19.03,Kabupaten Bangka Selatan,Kabupaten,Zona 2,4035000,4.75,15706,12.92,256.9,Moderate,Provincial_Baseline_Inherited
-19,Kep. Bangka Belitung,19.04,Kabupaten Bangka Tengah,Kabupaten,Zona 2,4035000,4.75,15706,12.92,256.9,Moderate,Provincial_Baseline_Inherited
-19,Kep. Bangka Belitung,19.05,Kabupaten Bangka Barat,Kabupaten,Zona 2,4035000,4.75,15706,12.92,256.9,Moderate,Provincial_Baseline_Inherited
-19,Kep. Bangka Belitung,19.06,Kabupaten Belitung Timur,Kabupaten,Zona 2,4035000,4.75,15706,12.92,256.9,Moderate,Provincial_Baseline_Inherited
-19,Kep. Bangka Belitung,19.71,Kota Pangkal Pinang,Kota,Zona 2,4035000,4.75,15706,12.92,256.9,Moderate,Provincial_Baseline_Inherited
-21,Kepulauan Riau,21.01,Kabupaten Bintan,Kabupaten,Zona 2,3879520,4.09,15706,13.44,247.0,Moderate,Provincial_Baseline_Inherited
-21,Kepulauan Riau,21.02,Kabupaten Karimun,Kabupaten,Zona 2,3879520,4.09,15706,13.44,247.0,Moderate,Provincial_Baseline_Inherited
-21,Kepulauan Riau,21.03,Kabupaten Natuna,Kabupaten,Zona 2,3879520,4.09,15706,13.44,247.0,Moderate,Provincial_Baseline_Inherited
-21,Kepulauan Riau,21.04,Kabupaten Lingga,Kabupaten,Zona 2,3879520,4.09,15706,13.44,247.0,Moderate,Provincial_Baseline_Inherited
-21,Kepulauan Riau,21.05,Kabupaten Kepulauan Anambas,Kabupaten,Zona 2,3879520,4.09,15706,13.44,247.0,Moderate,Provincial_Baseline_Inherited
-21,Kepulauan Riau,21.71,Kota Batam,Kota,Zona 2,3879520,4.09,15706,13.44,247.0,Moderate,Provincial_Baseline_Inherited
-21,Kepulauan Riau,21.72,Kota Tanjung Pinang,Kota,Zona 2,3879520,4.09,15706,13.44,247.0,Moderate,Provincial_Baseline_Inherited
-31,DKI Jakarta,31.01,Kabupaten Administrasi Kepulauan Seribu,Kabupaten,Zona 1,5729876,3.96,15706,9.1,364.8,Moderate,Provincial_Baseline_Inherited
-31,DKI Jakarta,31.71,Kota Administrasi Jakarta Pusat,Kota,Zona 1,5729876,3.96,15706,9.1,364.8,Moderate,Provincial_Baseline_Inherited
-31,DKI Jakarta,31.72,Kota Administrasi Jakarta Utara ,Kota,Zona 1,5729876,3.96,15706,9.1,364.8,Moderate,Provincial_Baseline_Inherited
-31,DKI Jakarta,31.73,Kota Administrasi Jakarta Barat,Kota,Zona 1,5729876,3.96,15706,9.1,364.8,Moderate,Provincial_Baseline_Inherited
-31,DKI Jakarta,31.74,Kota Administrasi Jakarta Selatan,Kota,Zona 1,5729876,3.96,15706,9.1,364.8,Moderate,Provincial_Baseline_Inherited
-31,DKI Jakarta,31.75,Kota Administrasi Jakarta Timur,Kota,Zona 1,5729876,3.96,15706,9.1,364.8,Moderate,Provincial_Baseline_Inherited
-32,Jawa Barat,32.01,Kabupaten Bogor,Kabupaten,Zona 1,2317601,6.54,15706,22.5,147.6,High,Provincial_Baseline_Inherited
-32,Jawa Barat,32.02,Kabupaten Sukabumi,Kabupaten,Zona 1,2317601,6.54,15706,22.5,147.6,High,Provincial_Baseline_Inherited
-32,Jawa Barat,32.03,Kabupaten Cianjur,Kabupaten,Zona 1,2317601,6.54,15706,22.5,147.6,High,Provincial_Baseline_Inherited
-32,Jawa Barat,32.04,Kabupaten Bandung,Kabupaten,Zona 1,2317601,6.54,15706,22.5,147.6,High,Provincial_Baseline_Inherited
-32,Jawa Barat,32.05,Kabupaten Garut,Kabupaten,Zona 1,2317601,6.54,15706,22.5,147.6,High,Provincial_Baseline_Inherited
-32,Jawa Barat,32.06,Kabupaten Tasikmalaya,Kabupaten,Zona 1,2317601,6.54,15706,22.5,147.6,High,Provincial_Baseline_Inherited
-32,Jawa Barat,32.07,Kabupaten Ciamis,Kabupaten,Zona 1,2317601,6.54,15706,22.5,147.6,High,Provincial_Baseline_Inherited
-32,Jawa Barat,32.08,Kabupaten Kuningan,Kabupaten,Zona 1,2317601,6.54,15706,22.5,147.6,High,Provincial_Baseline_Inherited
-32,Jawa Barat,32.09,Kabupaten Cirebon,Kabupaten,Zona 1,2317601,6.54,15706,22.5,147.6,High,Provincial_Baseline_Inherited
-32,Jawa Barat,32.10,Kabupaten Majalengka,Kabupaten,Zona 1,2317601,6.54,15706,22.5,147.6,High,Provincial_Baseline_Inherited
-32,Jawa Barat,32.11,Kabupaten Sumedang,Kabupaten,Zona 1,2317601,6.54,15706,22.5,147.6,High,Provincial_Baseline_Inherited
-32,Jawa Barat,32.12,Kabupaten Indramayu,Kabupaten,Zona 1,2317601,6.54,15706,22.5,147.6,High,Provincial_Baseline_Inherited
-32,Jawa Barat,32.13,Kabupaten Subang,Kabupaten,Zona 1,2317601,6.54,15706,22.5,147.6,High,Provincial_Baseline_Inherited
-32,Jawa Barat,32.14,Kabupaten Purwakarta,Kabupaten,Zona 1,2317601,6.54,15706,22.5,147.6,High,Provincial_Baseline_Inherited
-32,Jawa Barat,32.15,Kabupaten Karawang,Kabupaten,Zona 1,2317601,6.54,15706,22.5,147.6,High,Provincial_Baseline_Inherited
-32,Jawa Barat,32.16,Kabupaten Bekasi,Kabupaten,Zona 1,2317601,6.54,15706,22.5,147.6,High,Provincial_Baseline_Inherited
-32,Jawa Barat,32.17,Kabupaten Bandung Barat,Kabupaten,Zona 1,2317601,6.54,15706,22.5,147.6,High,Provincial_Baseline_Inherited
-32,Jawa Barat,32.18,Kabupaten Pangandaran,Kabupaten,Zona 1,2317601,6.54,15706,22.5,147.6,High,Provincial_Baseline_Inherited
-32,Jawa Barat,32.71,Kota Bogor,Kota,Zona 1,2317601,6.54,15706,22.5,147.6,High,Provincial_Baseline_Inherited
-32,Jawa Barat,32.72,Kota Sukabumi,Kota,Zona 1,2317601,6.54,15706,22.5,147.6,High,Provincial_Baseline_Inherited
-32,Jawa Barat,32.73,Kota Bandung,Kota,Zona 1,2317601,6.54,15706,22.5,147.6,High,Provincial_Baseline_Inherited
-32,Jawa Barat,32.74,Kota Cirebon,Kota,Zona 1,2317601,6.54,15706,22.5,147.6,High,Provincial_Baseline_Inherited
-32,Jawa Barat,32.75,Kota Bekasi,Kota,Zona 1,2317601,6.54,15706,22.5,147.6,High,Provincial_Baseline_Inherited
-32,Jawa Barat,32.76,Kota Depok,Kota,Zona 1,2317601,6.54,15706,22.5,147.6,High,Provincial_Baseline_Inherited
-32,Jawa Barat,32.77,Kota Cimahi,Kota,Zona 1,2317601,6.54,15706,22.5,147.6,High,Provincial_Baseline_Inherited
-32,Jawa Barat,32.78,Kota Tasikmalaya,Kota,Zona 1,2317601,6.54,15706,22.5,147.6,High,Provincial_Baseline_Inherited
-32,Jawa Barat,32.79,Kota Banjar,Kota,Zona 1,2317601,6.54,15706,22.5,147.6,High,Provincial_Baseline_Inherited
-33,Jawa Tengah,33.01,Kabupaten Cilacap,Kabupaten,Zona 1,2327386,9.21,15706,22.4,148.2,High,Provincial_Baseline_Inherited
-33,Jawa Tengah,33.02,Kabupaten Banyumas,Kabupaten,Zona 1,2327386,9.21,15706,22.4,148.2,High,Provincial_Baseline_Inherited
-33,Jawa Tengah,33.03,Kabupaten Purbalingga,Kabupaten,Zona 1,2327386,9.21,15706,22.4,148.2,High,Provincial_Baseline_Inherited
-33,Jawa Tengah,33.04,Kabupaten Banjarnegara,Kabupaten,Zona 1,2327386,9.21,15706,22.4,148.2,High,Provincial_Baseline_Inherited
-33,Jawa Tengah,33.05,Kabupaten Kebumen,Kabupaten,Zona 1,2327386,9.21,15706,22.4,148.2,High,Provincial_Baseline_Inherited
-33,Jawa Tengah,33.06,Kabupaten Purworejo,Kabupaten,Zona 1,2327386,9.21,15706,22.4,148.2,High,Provincial_Baseline_Inherited
-33,Jawa Tengah,33.07,Kabupaten Wonosobo,Kabupaten,Zona 1,2327386,9.21,15706,22.4,148.2,High,Provincial_Baseline_Inherited
-33,Jawa Tengah,33.08,Kabupaten Magelang,Kabupaten,Zona 1,2327386,9.21,15706,22.4,148.2,High,Provincial_Baseline_Inherited
-33,Jawa Tengah,33.09,Kabupaten Boyolali,Kabupaten,Zona 1,2327386,9.21,15706,22.4,148.2,High,Provincial_Baseline_Inherited
-33,Jawa Tengah,33.10,Kabupaten Klaten,Kabupaten,Zona 1,2327386,9.21,15706,22.4,148.2,High,Provincial_Baseline_Inherited
-33,Jawa Tengah,33.11,Kabupaten Sukoharjo,Kabupaten,Zona 1,2327386,9.21,15706,22.4,148.2,High,Provincial_Baseline_Inherited
-33,Jawa Tengah,33.12,Kabupaten Wonogiri,Kabupaten,Zona 1,2327386,9.21,15706,22.4,148.2,High,Provincial_Baseline_Inherited
-33,Jawa Tengah,33.13,Kabupaten Karanganyar,Kabupaten,Zona 1,2327386,9.21,15706,22.4,148.2,High,Provincial_Baseline_Inherited
-33,Jawa Tengah,33.14,Kabupaten Sragen,Kabupaten,Zona 1,2327386,9.21,15706,22.4,148.2,High,Provincial_Baseline_Inherited
-33,Jawa Tengah,33.15,Kabupaten Grobogan,Kabupaten,Zona 1,2327386,9.21,15706,22.4,148.2,High,Provincial_Baseline_Inherited
-33,Jawa Tengah,33.16,Kabupaten Blora,Kabupaten,Zona 1,2327386,9.21,15706,22.4,148.2,High,Provincial_Baseline_Inherited
-33,Jawa Tengah,33.17,Kabupaten Rembang,Kabupaten,Zona 1,2327386,9.21,15706,22.4,148.2,High,Provincial_Baseline_Inherited
-33,Jawa Tengah,33.18,Kabupaten Pati,Kabupaten,Zona 1,2327386,9.21,15706,22.4,148.2,High,Provincial_Baseline_Inherited
-33,Jawa Tengah,33.19,Kabupaten Kudus,Kabupaten,Zona 1,2327386,9.21,15706,22.4,148.2,High,Provincial_Baseline_Inherited
-33,Jawa Tengah,33.20,Kabupaten Jepara,Kabupaten,Zona 1,2327386,9.21,15706,22.4,148.2,High,Provincial_Baseline_Inherited
-33,Jawa Tengah,33.21,Kabupaten Demak,Kabupaten,Zona 1,2327386,9.21,15706,22.4,148.2,High,Provincial_Baseline_Inherited
-33,Jawa Tengah,33.22,Kabupaten Semarang,Kabupaten,Zona 1,2327386,9.21,15706,22.4,148.2,High,Provincial_Baseline_Inherited
-33,Jawa Tengah,33.23,Kabupaten Temanggung,Kabupaten,Zona 1,2327386,9.21,15706,22.4,148.2,High,Provincial_Baseline_Inherited
-33,Jawa Tengah,33.24,Kabupaten Kendal,Kabupaten,Zona 1,2327386,9.21,15706,22.4,148.2,High,Provincial_Baseline_Inherited
-33,Jawa Tengah,33.25,Kabupaten Batang,Kabupaten,Zona 1,2327386,9.21,15706,22.4,148.2,High,Provincial_Baseline_Inherited
-33,Jawa Tengah,33.26,Kabupaten Pekalongan,Kabupaten,Zona 1,2327386,9.21,15706,22.4,148.2,High,Provincial_Baseline_Inherited
-33,Jawa Tengah,33.27,Kabupaten Pemalang,Kabupaten,Zona 1,2327386,9.21,15706,22.4,148.2,High,Provincial_Baseline_Inherited
-33,Jawa Tengah,33.28,Kabupaten Tegal,Kabupaten,Zona 1,2327386,9.21,15706,22.4,148.2,High,Provincial_Baseline_Inherited
-33,Jawa Tengah,33.29,Kabupaten Brebes,Kabupaten,Zona 1,2327386,9.21,15706,22.4,148.2,High,Provincial_Baseline_Inherited
-33,Jawa Tengah,33.71,Kota Magelang,Kota,Zona 1,2327386,9.21,15706,22.4,148.2,High,Provincial_Baseline_Inherited
-33,Jawa Tengah,33.72,Kota Surakarta,Kota,Zona 1,2327386,9.21,15706,22.4,148.2,High,Provincial_Baseline_Inherited
-33,Jawa Tengah,33.73,Kota Salatiga,Kota,Zona 1,2327386,9.21,15706,22.4,148.2,High,Provincial_Baseline_Inherited
-33,Jawa Tengah,33.74,Kota Semarang,Kota,Zona 1,2327386,9.21,15706,22.4,148.2,High,Provincial_Baseline_Inherited
-33,Jawa Tengah,33.75,Kota Pekalongan,Kota,Zona 1,2327386,9.21,15706,22.4,148.2,High,Provincial_Baseline_Inherited
-33,Jawa Tengah,33.76,Kota Tegal,Kota,Zona 1,2327386,9.21,15706,22.4,148.2,High,Provincial_Baseline_Inherited
-34,DI Yogyakarta,34.01,Kabupaten Kulon Progo,Kabupaten,Zona 1,2417495,9.7,15706,21.57,153.9,High,Provincial_Baseline_Inherited
-34,DI Yogyakarta,34.02,Kabupaten Bantul,Kabupaten,Zona 1,2417495,9.7,15706,21.57,153.9,High,Provincial_Baseline_Inherited
-34,DI Yogyakarta,34.03,Kabupaten Gunungkidul,Kabupaten,Zona 1,2417495,9.7,15706,21.57,153.9,High,Provincial_Baseline_Inherited
-34,DI Yogyakarta,34.04,Kabupaten Sleman,Kabupaten,Zona 1,2417495,9.7,15706,21.57,153.9,High,Provincial_Baseline_Inherited
-34,DI Yogyakarta,34.71,Kota Yogyakarta,Kota,Zona 1,2417495,9.7,15706,21.57,153.9,High,Provincial_Baseline_Inherited
-35,Jawa Timur,35.01,Kabupaten Pacitan,Kabupaten,Zona 1,2446880,9.06,15706,21.31,155.8,High,Provincial_Baseline_Inherited
-35,Jawa Timur,35.02,Kabupaten Ponorogo,Kabupaten,Zona 1,2446880,9.06,15706,21.31,155.8,High,Provincial_Baseline_Inherited
-35,Jawa Timur,35.03,Kabupaten Trenggalek,Kabupaten,Zona 1,2446880,9.06,15706,21.31,155.8,High,Provincial_Baseline_Inherited
-35,Jawa Timur,35.04,Kabupaten Tulungagung,Kabupaten,Zona 1,2446880,9.06,15706,21.31,155.8,High,Provincial_Baseline_Inherited
-35,Jawa Timur,35.05,Kabupaten Blitar,Kabupaten,Zona 1,2446880,9.06,15706,21.31,155.8,High,Provincial_Baseline_Inherited
-35,Jawa Timur,35.06,Kabupaten Kediri,Kabupaten,Zona 1,2446880,9.06,15706,21.31,155.8,High,Provincial_Baseline_Inherited
-35,Jawa Timur,35.07,Kabupaten Malang,Kabupaten,Zona 1,2446880,9.06,15706,21.31,155.8,High,Provincial_Baseline_Inherited
-35,Jawa Timur,35.08,Kabupaten Lumajang,Kabupaten,Zona 1,2446880,9.06,15706,21.31,155.8,High,Provincial_Baseline_Inherited
-35,Jawa Timur,35.09,Kabupaten Jember,Kabupaten,Zona 1,2446880,9.06,15706,21.31,155.8,High,Provincial_Baseline_Inherited
-35,Jawa Timur,35.10,Kabupaten Banyuwangi,Kabupaten,Zona 1,2446880,9.06,15706,21.31,155.8,High,Provincial_Baseline_Inherited
-35,Jawa Timur,35.11,Kabupaten Bondowoso,Kabupaten,Zona 1,2446880,9.06,15706,21.31,155.8,High,Provincial_Baseline_Inherited
-35,Jawa Timur,35.12,Kabupaten Situbondo,Kabupaten,Zona 1,2446880,9.06,15706,21.31,155.8,High,Provincial_Baseline_Inherited
-35,Jawa Timur,35.13,Kabupaten Probolinggo,Kabupaten,Zona 1,2446880,9.06,15706,21.31,155.8,High,Provincial_Baseline_Inherited
-35,Jawa Timur,35.14,Kabupaten Pasuruan,Kabupaten,Zona 1,2446880,9.06,15706,21.31,155.8,High,Provincial_Baseline_Inherited
-35,Jawa Timur,35.15,Kabupaten Sidoarjo,Kabupaten,Zona 1,2446880,9.06,15706,21.31,155.8,High,Provincial_Baseline_Inherited
-35,Jawa Timur,35.16,Kabupaten Mojokerto,Kabupaten,Zona 1,2446880,9.06,15706,21.31,155.8,High,Provincial_Baseline_Inherited
-35,Jawa Timur,35.17,Kabupaten Jombang,Kabupaten,Zona 1,2446880,9.06,15706,21.31,155.8,High,Provincial_Baseline_Inherited
-35,Jawa Timur,35.18,Kabupaten Nganjuk,Kabupaten,Zona 1,2446880,9.06,15706,21.31,155.8,High,Provincial_Baseline_Inherited
-35,Jawa Timur,35.19,Kabupaten Madiun,Kabupaten,Zona 1,2446880,9.06,15706,21.31,155.8,High,Provincial_Baseline_Inherited
-35,Jawa Timur,35.20,Kabupaten Magetan,Kabupaten,Zona 1,2446880,9.06,15706,21.31,155.8,High,Provincial_Baseline_Inherited
-35,Jawa Timur,35.21,Kabupaten Ngawi,Kabupaten,Zona 1,2446880,9.06,15706,21.31,155.8,High,Provincial_Baseline_Inherited
-35,Jawa Timur,35.22,Kabupaten Bojonegoro,Kabupaten,Zona 1,2446880,9.06,15706,21.31,155.8,High,Provincial_Baseline_Inherited
-35,Jawa Timur,35.23,Kabupaten Tuban,Kabupaten,Zona 1,2446880,9.06,15706,21.31,155.8,High,Provincial_Baseline_Inherited
-35,Jawa Timur,35.24,Kabupaten Lamongan,Kabupaten,Zona 1,2446880,9.06,15706,21.31,155.8,High,Provincial_Baseline_Inherited
-35,Jawa Timur,35.25,Kabupaten Gresik,Kabupaten,Zona 1,2446880,9.06,15706,21.31,155.8,High,Provincial_Baseline_Inherited
-35,Jawa Timur,35.26,Kabupaten Bangkalan,Kabupaten,Zona 1,2446880,9.06,15706,21.31,155.8,High,Provincial_Baseline_Inherited
-35,Jawa Timur,35.27,Kabupaten Sampang,Kabupaten,Zona 1,2446880,9.06,15706,21.31,155.8,High,Provincial_Baseline_Inherited
-35,Jawa Timur,35.28,Kabupaten Pamekasan,Kabupaten,Zona 1,2446880,9.06,15706,21.31,155.8,High,Provincial_Baseline_Inherited
-35,Jawa Timur,35.29,Kabupaten Sumenep,Kabupaten,Zona 1,2446880,9.06,15706,21.31,155.8,High,Provincial_Baseline_Inherited
-35,Jawa Timur,35.71,Kota Kediri,Kota,Zona 1,2446880,9.06,15706,21.31,155.8,High,Provincial_Baseline_Inherited
-35,Jawa Timur,35.72,Kota Blitar,Kota,Zona 1,2446880,9.06,15706,21.31,155.8,High,Provincial_Baseline_Inherited
-35,Jawa Timur,35.73,Kota Malang,Kota,Zona 1,2446880,9.06,15706,21.31,155.8,High,Provincial_Baseline_Inherited
-35,Jawa Timur,35.74,Kota Probolinggo,Kota,Zona 1,2446880,9.06,15706,21.31,155.8,High,Provincial_Baseline_Inherited
-35,Jawa Timur,35.75,Kota Pasuruan,Kota,Zona 1,2446880,9.06,15706,21.31,155.8,High,Provincial_Baseline_Inherited
-35,Jawa Timur,35.76,Kota Mojokerto,Kota,Zona 1,2446880,9.06,15706,21.31,155.8,High,Provincial_Baseline_Inherited
-35,Jawa Timur,35.77,Kota Madiun,Kota,Zona 1,2446880,9.06,15706,21.31,155.8,High,Provincial_Baseline_Inherited
-35,Jawa Timur,35.78,Kota Surabaya,Kota,Zona 1,2446880,9.06,15706,21.31,155.8,High,Provincial_Baseline_Inherited
-35,Jawa Timur,35.79,Kota Batu,Kota,Zona 1,2446880,9.06,15706,21.31,155.8,High,Provincial_Baseline_Inherited
-36,Banten,36.01,Kabupaten Pandeglang,Kabupaten,Zona 1,3100881,5.38,15706,16.82,197.4,Moderate,Provincial_Baseline_Inherited
-36,Banten,36.02,Kabupaten Lebak,Kabupaten,Zona 1,3100881,5.38,15706,16.82,197.4,Moderate,Provincial_Baseline_Inherited
-36,Banten,36.03,Kabupaten Tangerang,Kabupaten,Zona 1,3100881,5.38,15706,16.82,197.4,Moderate,Provincial_Baseline_Inherited
-36,Banten,36.04,Kabupaten Serang,Kabupaten,Zona 1,3100881,5.38,15706,16.82,197.4,Moderate,Provincial_Baseline_Inherited
-36,Banten,36.71,Kota Tangerang,Kota,Zona 1,3100881,5.38,15706,16.82,197.4,Moderate,Provincial_Baseline_Inherited
-36,Banten,36.72,Kota Cilegon,Kota,Zona 1,3100881,5.38,15706,16.82,197.4,Moderate,Provincial_Baseline_Inherited
-36,Banten,36.73,Kota Serang,Kota,Zona 1,3100881,5.38,15706,16.82,197.4,Moderate,Provincial_Baseline_Inherited
-36,Banten,36.74,Kota Tangerang Selatan,Kota,Zona 1,3100881,5.38,15706,16.82,197.4,Moderate,Provincial_Baseline_Inherited
-51,Bali,51.01,Kabupaten Jembrana,Kabupaten,Zona 1,3207459,3.44,15706,16.26,204.2,Moderate,Provincial_Baseline_Inherited
-51,Bali,51.02,Kabupaten Tabanan,Kabupaten,Zona 1,3207459,3.44,15706,16.26,204.2,Moderate,Provincial_Baseline_Inherited
-51,Bali,51.03,Kabupaten Badung,Kabupaten,Zona 1,3207459,3.44,15706,16.26,204.2,Moderate,Provincial_Baseline_Inherited
-51,Bali,51.04,Kabupaten Gianyar,Kabupaten,Zona 1,3207459,3.44,15706,16.26,204.2,Moderate,Provincial_Baseline_Inherited
-51,Bali,51.05,Kabupaten Klungkung,Kabupaten,Zona 1,3207459,3.44,15706,16.26,204.2,Moderate,Provincial_Baseline_Inherited
-51,Bali,51.06,Kabupaten Bangli,Kabupaten,Zona 1,3207459,3.44,15706,16.26,204.2,Moderate,Provincial_Baseline_Inherited
-51,Bali,51.07,Kabupaten Karangasem,Kabupaten,Zona 1,3207459,3.44,15706,16.26,204.2,Moderate,Provincial_Baseline_Inherited
-51,Bali,51.08,Kabupaten Buleleng,Kabupaten,Zona 1,3207459,3.44,15706,16.26,204.2,Moderate,Provincial_Baseline_Inherited
-51,Bali,51.71,Kota Denpasar,Kota,Zona 1,3207459,3.44,15706,16.26,204.2,Moderate,Provincial_Baseline_Inherited
-52,Nusa Tenggara Barat,52.01,Kabupaten Lombok Barat,Kabupaten,Zona 1,2673861,11.17,15706,19.5,170.2,High,Provincial_Baseline_Inherited
-52,Nusa Tenggara Barat,52.02,Kabupaten Lombok Tengah,Kabupaten,Zona 1,2673861,11.17,15706,19.5,170.2,High,Provincial_Baseline_Inherited
-52,Nusa Tenggara Barat,52.03,Kabupaten Lombok Timur,Kabupaten,Zona 1,2673861,11.17,15706,19.5,170.2,High,Provincial_Baseline_Inherited
-52,Nusa Tenggara Barat,52.04,Kabupaten Sumbawa,Kabupaten,Zona 1,2673861,11.17,15706,19.5,170.2,High,Provincial_Baseline_Inherited
-52,Nusa Tenggara Barat,52.05,Kabupaten Dompu,Kabupaten,Zona 1,2673861,11.17,15706,19.5,170.2,High,Provincial_Baseline_Inherited
-52,Nusa Tenggara Barat,52.06,Kabupaten Bima,Kabupaten,Zona 1,2673861,11.17,15706,19.5,170.2,High,Provincial_Baseline_Inherited
-52,Nusa Tenggara Barat,52.07,Kabupaten Sumbawa Barat,Kabupaten,Zona 1,2673861,11.17,15706,19.5,170.2,High,Provincial_Baseline_Inherited
-52,Nusa Tenggara Barat,52.08,Kabupaten Lombok Utara,Kabupaten,Zona 1,2673861,11.17,15706,19.5,170.2,High,Provincial_Baseline_Inherited
-52,Nusa Tenggara Barat,52.71,Kota Mataram,Kota,Zona 1,2673861,11.17,15706,19.5,170.2,High,Provincial_Baseline_Inherited
-52,Nusa Tenggara Barat,52.72,Kota Bima,Kota,Zona 1,2673861,11.17,15706,19.5,170.2,High,Provincial_Baseline_Inherited
-53,Nusa Tenggara Timur,53.01,Kabupaten Kupang,Kabupaten,Zona 2,2455898,17.52,15706,21.23,156.4,Critical,Provincial_Baseline_Inherited
-53,Nusa Tenggara Timur,53.02,Kabupaten Timor Tengah Selatan,Kabupaten,Zona 2,2455898,17.52,15706,21.23,156.4,Critical,Provincial_Baseline_Inherited
-53,Nusa Tenggara Timur,53.03,Kabupaten Timor Tengah Utara,Kabupaten,Zona 2,2455898,17.52,15706,21.23,156.4,Critical,Provincial_Baseline_Inherited
-53,Nusa Tenggara Timur,53.04,Kabupaten Belu,Kabupaten,Zona 2,2455898,17.52,15706,21.23,156.4,Critical,Provincial_Baseline_Inherited
-53,Nusa Tenggara Timur,53.05,Kabupaten Alor,Kabupaten,Zona 2,2455898,17.52,15706,21.23,156.4,Critical,Provincial_Baseline_Inherited
-53,Nusa Tenggara Timur,53.06,Kabupaten Flores Timur,Kabupaten,Zona 2,2455898,17.52,15706,21.23,156.4,Critical,Provincial_Baseline_Inherited
-53,Nusa Tenggara Timur,53.07,Kabupaten Sikka,Kabupaten,Zona 2,2455898,17.52,15706,21.23,156.4,Critical,Provincial_Baseline_Inherited
-53,Nusa Tenggara Timur,53.08,Kabupaten Ende,Kabupaten,Zona 2,2455898,17.52,15706,21.23,156.4,Critical,Provincial_Baseline_Inherited
-53,Nusa Tenggara Timur,53.09,Kabupaten Ngada,Kabupaten,Zona 2,2455898,17.52,15706,21.23,156.4,Critical,Provincial_Baseline_Inherited
-53,Nusa Tenggara Timur,53.10,Kabupaten Manggarai,Kabupaten,Zona 2,2455898,17.52,15706,21.23,156.4,Critical,Provincial_Baseline_Inherited
-53,Nusa Tenggara Timur,53.11,Kabupaten Sumba Timur,Kabupaten,Zona 2,2455898,17.52,15706,21.23,156.4,Critical,Provincial_Baseline_Inherited
-53,Nusa Tenggara Timur,53.12,Kabupaten Sumba Barat,Kabupaten,Zona 2,2455898,17.52,15706,21.23,156.4,Critical,Provincial_Baseline_Inherited
-53,Nusa Tenggara Timur,53.13,Kabupaten Lembata,Kabupaten,Zona 2,2455898,17.52,15706,21.23,156.4,Critical,Provincial_Baseline_Inherited
-53,Nusa Tenggara Timur,53.14,Kabupaten Rote Ndao,Kabupaten,Zona 2,2455898,17.52,15706,21.23,156.4,Critical,Provincial_Baseline_Inherited
-53,Nusa Tenggara Timur,53.15,Kabupaten Manggarai Barat,Kabupaten,Zona 2,2455898,17.52,15706,21.23,156.4,Critical,Provincial_Baseline_Inherited
-53,Nusa Tenggara Timur,53.16,Kabupaten Nagekeo,Kabupaten,Zona 2,2455898,17.52,15706,21.23,156.4,Critical,Provincial_Baseline_Inherited
-53,Nusa Tenggara Timur,53.17,Kabupaten Sumba Tengah,Kabupaten,Zona 2,2455898,17.52,15706,21.23,156.4,Critical,Provincial_Baseline_Inherited
-53,Nusa Tenggara Timur,53.18,Kabupaten Sumba Barat Daya,Kabupaten,Zona 2,2455898,17.52,15706,21.23,156.4,Critical,Provincial_Baseline_Inherited
-53,Nusa Tenggara Timur,53.19,Kabupaten Manggarai Timur,Kabupaten,Zona 2,2455898,17.52,15706,21.23,156.4,Critical,Provincial_Baseline_Inherited
-53,Nusa Tenggara Timur,53.20,Kabupaten Sabu Raijua,Kabupaten,Zona 2,2455898,17.52,15706,21.23,156.4,Critical,Provincial_Baseline_Inherited
-53,Nusa Tenggara Timur,53.21,Kabupaten Malaka,Kabupaten,Zona 2,2455898,17.52,15706,21.23,156.4,Critical,Provincial_Baseline_Inherited
-53,Nusa Tenggara Timur,53.71,Kota Kupang,Kota,Zona 2,2455898,17.52,15706,21.23,156.4,Critical,Provincial_Baseline_Inherited
-61,Kalimantan Barat,61.01,Kabupaten Sambas,Kabupaten,Zona 2,3054552,5.78,15706,17.07,194.5,Moderate,Provincial_Baseline_Inherited
-61,Kalimantan Barat,61.02,Kabupaten Mempawah,Kabupaten,Zona 2,3054552,5.78,15706,17.07,194.5,Moderate,Provincial_Baseline_Inherited
-61,Kalimantan Barat,61.03,Kabupaten Sanggau,Kabupaten,Zona 2,3054552,5.78,15706,17.07,194.5,Moderate,Provincial_Baseline_Inherited
-61,Kalimantan Barat,61.04,Kabupaten Ketapang,Kabupaten,Zona 2,3054552,5.78,15706,17.07,194.5,Moderate,Provincial_Baseline_Inherited
-61,Kalimantan Barat,61.05,Kabupaten Sintang,Kabupaten,Zona 2,3054552,5.78,15706,17.07,194.5,Moderate,Provincial_Baseline_Inherited
-61,Kalimantan Barat,61.06,Kabupaten Kapuas Hulu,Kabupaten,Zona 2,3054552,5.78,15706,17.07,194.5,Moderate,Provincial_Baseline_Inherited
-61,Kalimantan Barat,61.07,Kabupaten Bengkayang,Kabupaten,Zona 2,3054552,5.78,15706,17.07,194.5,Moderate,Provincial_Baseline_Inherited
-61,Kalimantan Barat,61.08,Kabupaten Landak,Kabupaten,Zona 2,3054552,5.78,15706,17.07,194.5,Moderate,Provincial_Baseline_Inherited
-61,Kalimantan Barat,61.09,Kabupaten Sekadau,Kabupaten,Zona 2,3054552,5.78,15706,17.07,194.5,Moderate,Provincial_Baseline_Inherited
-61,Kalimantan Barat,61.10,Kabupaten Melawi,Kabupaten,Zona 2,3054552,5.78,15706,17.07,194.5,Moderate,Provincial_Baseline_Inherited
-61,Kalimantan Barat,61.11,Kabupaten Kayong Utara,Kabupaten,Zona 2,3054552,5.78,15706,17.07,194.5,Moderate,Provincial_Baseline_Inherited
-61,Kalimantan Barat,61.12,Kabupaten Kubu Raya,Kabupaten,Zona 2,3054552,5.78,15706,17.07,194.5,Moderate,Provincial_Baseline_Inherited
-61,Kalimantan Barat,61.71,Kota Pontianak,Kota,Zona 2,3054552,5.78,15706,17.07,194.5,Moderate,Provincial_Baseline_Inherited
-61,Kalimantan Barat,61.72,Kota Singkawang,Kota,Zona 2,3054552,5.78,15706,17.07,194.5,Moderate,Provincial_Baseline_Inherited
-62,Kalimantan Tengah,62.01,Kabupaten Kotawaringin Barat,Kabupaten,Zona 2,3686138,5.09,15706,14.15,234.7,Moderate,Provincial_Baseline_Inherited
-62,Kalimantan Tengah,62.02,Kabupaten Kotawaringin Timur,Kabupaten,Zona 2,3686138,5.09,15706,14.15,234.7,Moderate,Provincial_Baseline_Inherited
-62,Kalimantan Tengah,62.03,Kabupaten Kapuas,Kabupaten,Zona 2,3686138,5.09,15706,14.15,234.7,Moderate,Provincial_Baseline_Inherited
-62,Kalimantan Tengah,62.04,Kabupaten Barito Selatan,Kabupaten,Zona 2,3686138,5.09,15706,14.15,234.7,Moderate,Provincial_Baseline_Inherited
-62,Kalimantan Tengah,62.05,Kabupaten Barito Utara,Kabupaten,Zona 2,3686138,5.09,15706,14.15,234.7,Moderate,Provincial_Baseline_Inherited
-62,Kalimantan Tengah,62.06,Kabupaten Katingan,Kabupaten,Zona 2,3686138,5.09,15706,14.15,234.7,Moderate,Provincial_Baseline_Inherited
-62,Kalimantan Tengah,62.07,Kabupaten Seruyan,Kabupaten,Zona 2,3686138,5.09,15706,14.15,234.7,Moderate,Provincial_Baseline_Inherited
-62,Kalimantan Tengah,62.08,Kabupaten Sukamara,Kabupaten,Zona 2,3686138,5.09,15706,14.15,234.7,Moderate,Provincial_Baseline_Inherited
-62,Kalimantan Tengah,62.09,Kabupaten Lamandau,Kabupaten,Zona 2,3686138,5.09,15706,14.15,234.7,Moderate,Provincial_Baseline_Inherited
-62,Kalimantan Tengah,62.10,Kabupaten Gunung Mas,Kabupaten,Zona 2,3686138,5.09,15706,14.15,234.7,Moderate,Provincial_Baseline_Inherited
-62,Kalimantan Tengah,62.11,Kabupaten Pulang Pisau,Kabupaten,Zona 2,3686138,5.09,15706,14.15,234.7,Moderate,Provincial_Baseline_Inherited
-62,Kalimantan Tengah,62.12,Kabupaten Murung Raya,Kabupaten,Zona 2,3686138,5.09,15706,14.15,234.7,Moderate,Provincial_Baseline_Inherited
-62,Kalimantan Tengah,62.13,Kabupaten Barito Timur,Kabupaten,Zona 2,3686138,5.09,15706,14.15,234.7,Moderate,Provincial_Baseline_Inherited
-62,Kalimantan Tengah,62.71,Kota Palangkaraya,Kota,Zona 2,3686138,5.09,15706,14.15,234.7,Moderate,Provincial_Baseline_Inherited
-63,Kalimantan Selatan,63.01,Kabupaten Tanah Laut,Kabupaten,Zona 2,3725000,3.63,15706,14.0,237.2,Moderate,Provincial_Baseline_Inherited
-63,Kalimantan Selatan,63.02,Kabupaten Kotabaru,Kabupaten,Zona 2,3725000,3.63,15706,14.0,237.2,Moderate,Provincial_Baseline_Inherited
-63,Kalimantan Selatan,63.03,Kabupaten Banjar,Kabupaten,Zona 2,3725000,3.63,15706,14.0,237.2,Moderate,Provincial_Baseline_Inherited
-63,Kalimantan Selatan,63.04,Kabupaten Barito Kuala,Kabupaten,Zona 2,3725000,3.63,15706,14.0,237.2,Moderate,Provincial_Baseline_Inherited
-63,Kalimantan Selatan,63.05,Kabupaten Tapin,Kabupaten,Zona 2,3725000,3.63,15706,14.0,237.2,Moderate,Provincial_Baseline_Inherited
-63,Kalimantan Selatan,63.06,Kabupaten Hulu Sungai Selatan,Kabupaten,Zona 2,3725000,3.63,15706,14.0,237.2,Moderate,Provincial_Baseline_Inherited
-63,Kalimantan Selatan,63.07,Kabupaten Hulu Sungai Tengah,Kabupaten,Zona 2,3725000,3.63,15706,14.0,237.2,Moderate,Provincial_Baseline_Inherited
-63,Kalimantan Selatan,63.08,Kabupaten Hulu Sungai Utara,Kabupaten,Zona 2,3725000,3.63,15706,14.0,237.2,Moderate,Provincial_Baseline_Inherited
-63,Kalimantan Selatan,63.09,Kabupaten Tabalong,Kabupaten,Zona 2,3725000,3.63,15706,14.0,237.2,Moderate,Provincial_Baseline_Inherited
-63,Kalimantan Selatan,63.10,Kabupaten Tanah Bumbu,Kabupaten,Zona 2,3725000,3.63,15706,14.0,237.2,Moderate,Provincial_Baseline_Inherited
-63,Kalimantan Selatan,63.11,Kabupaten Balangan,Kabupaten,Zona 2,3725000,3.63,15706,14.0,237.2,Moderate,Provincial_Baseline_Inherited
-63,Kalimantan Selatan,63.71,Kota Banjarmasin,Kota,Zona 2,3725000,3.63,15706,14.0,237.2,Moderate,Provincial_Baseline_Inherited
-63,Kalimantan Selatan,63.72,Kota Banjarbaru,Kota,Zona 2,3725000,3.63,15706,14.0,237.2,Moderate,Provincial_Baseline_Inherited
-64,Kalimantan Timur,64.01,Kabupaten Paser,Kabupaten,Zona 2,3762431,5.14,15706,13.86,239.6,Moderate,Provincial_Baseline_Inherited
-64,Kalimantan Timur,64.02,Kabupaten Kutai Kartanegara,Kabupaten,Zona 2,3762431,5.14,15706,13.86,239.6,Moderate,Provincial_Baseline_Inherited
-64,Kalimantan Timur,64.03,Kabupaten Berau,Kabupaten,Zona 2,3762431,5.14,15706,13.86,239.6,Moderate,Provincial_Baseline_Inherited
-64,Kalimantan Timur,64.07,Kabupaten Kutai Barat,Kabupaten,Zona 2,3762431,5.14,15706,13.86,239.6,Moderate,Provincial_Baseline_Inherited
-64,Kalimantan Timur,64.08,Kabupaten Kutai Timur,Kabupaten,Zona 2,3762431,5.14,15706,13.86,239.6,Moderate,Provincial_Baseline_Inherited
-64,Kalimantan Timur,64.09,Kabupaten Penajam Paser Utara,Kabupaten,Zona 2,3762431,5.14,15706,13.86,239.6,Moderate,Provincial_Baseline_Inherited
-64,Kalimantan Timur,64.11,Kabupaten Mahakam Ulu,Kabupaten,Zona 2,3762431,5.14,15706,13.86,239.6,Moderate,Provincial_Baseline_Inherited
-64,Kalimantan Timur,64.71,Kota Balikpapan,Kota,Zona 2,3762431,5.14,15706,13.86,239.6,Moderate,Provincial_Baseline_Inherited
-64,Kalimantan Timur,64.72,Kota Samarinda,Kota,Zona 2,3762431,5.14,15706,13.86,239.6,Moderate,Provincial_Baseline_Inherited
-64,Kalimantan Timur,64.74,Kota Bontang,Kota,Zona 2,3762431,5.14,15706,13.86,239.6,Moderate,Provincial_Baseline_Inherited
-65,Kalimantan Utara,65.01,Kabupaten Bulungan,Kabupaten,Zona 2,3775243,5.18,15706,13.81,240.4,Moderate,Provincial_Baseline_Inherited
-65,Kalimantan Utara,65.02,Kabupaten Malinau,Kabupaten,Zona 2,3775243,5.18,15706,13.81,240.4,Moderate,Provincial_Baseline_Inherited
-65,Kalimantan Utara,65.03,Kabupaten Nunukan,Kabupaten,Zona 2,3775243,5.18,15706,13.81,240.4,Moderate,Provincial_Baseline_Inherited
-65,Kalimantan Utara,65.04,Kabupaten Tana Tidung,Kabupaten,Zona 2,3775243,5.18,15706,13.81,240.4,Moderate,Provincial_Baseline_Inherited
-65,Kalimantan Utara,65.71,Kota Tarakan,Kota,Zona 2,3775243,5.18,15706,13.81,240.4,Moderate,Provincial_Baseline_Inherited
-71,Sulawesi Utara,71.01,Kabupaten Bolaang Mongondow,Kabupaten,Zona 1,4002630,6.32,15706,13.03,254.8,Moderate,Provincial_Baseline_Inherited
-71,Sulawesi Utara,71.02,Kabupaten Minahasa,Kabupaten,Zona 1,4002630,6.32,15706,13.03,254.8,Moderate,Provincial_Baseline_Inherited
-71,Sulawesi Utara,71.03,Kabupaten Kepulauan Sangihe,Kabupaten,Zona 1,4002630,6.32,15706,13.03,254.8,Moderate,Provincial_Baseline_Inherited
-71,Sulawesi Utara,71.04,Kabupaten Kepulauan Talaud,Kabupaten,Zona 1,4002630,6.32,15706,13.03,254.8,Moderate,Provincial_Baseline_Inherited
-71,Sulawesi Utara,71.05,Kabupaten Minahasa Selatan,Kabupaten,Zona 1,4002630,6.32,15706,13.03,254.8,Moderate,Provincial_Baseline_Inherited
-71,Sulawesi Utara,71.06,Kabupaten Minahasa Utara,Kabupaten,Zona 1,4002630,6.32,15706,13.03,254.8,Moderate,Provincial_Baseline_Inherited
-71,Sulawesi Utara,71.07,Kabupaten Minahasa Tenggara,Kabupaten,Zona 1,4002630,6.32,15706,13.03,254.8,Moderate,Provincial_Baseline_Inherited
-71,Sulawesi Utara,71.08,Kabupaten Bolaang Mongondow Utara,Kabupaten,Zona 1,4002630,6.32,15706,13.03,254.8,Moderate,Provincial_Baseline_Inherited
-71,Sulawesi Utara,71.09,Kabupaten Kep. Siau Tagulandang Biaro,Kabupaten,Zona 1,4002630,6.32,15706,13.03,254.8,Moderate,Provincial_Baseline_Inherited
-71,Sulawesi Utara,71.10,Kabupaten Bolaang Mongondow Timur,Kabupaten,Zona 1,4002630,6.32,15706,13.03,254.8,Moderate,Provincial_Baseline_Inherited
-71,Sulawesi Utara,71.11,Kabupaten Bolaang Mongondow Selatan,Kabupaten,Zona 1,4002630,6.32,15706,13.03,254.8,Moderate,Provincial_Baseline_Inherited
-71,Sulawesi Utara,71.71,Kota Manado,Kota,Zona 1,4002630,6.32,15706,13.03,254.8,Moderate,Provincial_Baseline_Inherited
-71,Sulawesi Utara,71.72,Kota Bitung,Kota,Zona 1,4002630,6.32,15706,13.03,254.8,Moderate,Provincial_Baseline_Inherited
-71,Sulawesi Utara,71.73,Kota Tomohon,Kota,Zona 1,4002630,6.32,15706,13.03,254.8,Moderate,Provincial_Baseline_Inherited
-71,Sulawesi Utara,71.74,Kota Kotamobagu,Kota,Zona 1,4002630,6.32,15706,13.03,254.8,Moderate,Provincial_Baseline_Inherited
-72,Sulawesi Tengah,72.01,Kabupaten Banggai,Kabupaten,Zona 1,3179565,10.46,18200,19.0,174.7,High,Provincial_Baseline_Inherited
-72,Sulawesi Tengah,72.02,Kabupaten Poso,Kabupaten,Zona 1,3179565,10.46,18200,19.0,174.7,High,Provincial_Baseline_Inherited
-72,Sulawesi Tengah,72.03,Kabupaten Donggala,Kabupaten,Zona 1,3179565,10.46,18200,19.0,174.7,High,Provincial_Baseline_Inherited
-72,Sulawesi Tengah,72.04,Kabupaten Toli-Toli,Kabupaten,Zona 1,3179565,10.46,18200,19.0,174.7,High,Provincial_Baseline_Inherited
-72,Sulawesi Tengah,72.05,Kabupaten Buol,Kabupaten,Zona 1,3179565,10.46,18200,19.0,174.7,High,Provincial_Baseline_Inherited
-72,Sulawesi Tengah,72.06,Kabupaten Morowali,Kabupaten,Zona 1,3179565,10.46,18200,19.0,174.7,High,Provincial_Baseline_Inherited
-72,Sulawesi Tengah,72.07,Kabupaten Banggai Kepulauan,Kabupaten,Zona 1,3179565,10.46,18200,19.0,174.7,High,Provincial_Baseline_Inherited
-72,Sulawesi Tengah,72.08,Kabupaten Parigi Moutong,Kabupaten,Zona 1,3179565,10.46,18200,19.0,174.7,High,Provincial_Baseline_Inherited
-72,Sulawesi Tengah,72.09,Kabupaten Tojo Una Una,Kabupaten,Zona 1,3179565,10.46,18200,19.0,174.7,High,Provincial_Baseline_Inherited
-72,Sulawesi Tengah,72.10,Kabupaten Sigi,Kabupaten,Zona 1,3179565,10.46,18200,19.0,174.7,High,Provincial_Baseline_Inherited
-72,Sulawesi Tengah,72.11,Kabupaten Banggai Laut,Kabupaten,Zona 1,3179565,10.46,18200,19.0,174.7,High,Provincial_Baseline_Inherited
-72,Sulawesi Tengah,72.12,Kabupaten Morowali Utara,Kabupaten,Zona 1,3179565,10.46,18200,19.0,174.7,High,Provincial_Baseline_Inherited
-72,Sulawesi Tengah,72.71,Kota Palu,Kota,Zona 1,3179565,10.46,18200,19.0,174.7,High,Provincial_Baseline_Inherited
-73,Sulawesi Selatan,73.01,Kabupaten Kepulauan Selayar,Kabupaten,Zona 1,3921088,7.24,15706,13.3,249.7,Moderate,Provincial_Baseline_Inherited
-73,Sulawesi Selatan,73.02,Kabupaten Bulukumba,Kabupaten,Zona 1,3921088,7.24,15706,13.3,249.7,Moderate,Provincial_Baseline_Inherited
-73,Sulawesi Selatan,73.03,Kabupaten Bantaeng,Kabupaten,Zona 1,3921088,7.24,15706,13.3,249.7,Moderate,Provincial_Baseline_Inherited
-73,Sulawesi Selatan,73.04,Kabupaten Jeneponto,Kabupaten,Zona 1,3921088,7.24,15706,13.3,249.7,Moderate,Provincial_Baseline_Inherited
-73,Sulawesi Selatan,73.05,Kabupaten Takalar,Kabupaten,Zona 1,3921088,7.24,15706,13.3,249.7,Moderate,Provincial_Baseline_Inherited
-73,Sulawesi Selatan,73.06,Kabupaten Gowa,Kabupaten,Zona 1,3921088,7.24,15706,13.3,249.7,Moderate,Provincial_Baseline_Inherited
-73,Sulawesi Selatan,73.07,Kabupaten Sinjai,Kabupaten,Zona 1,3921088,7.24,15706,13.3,249.7,Moderate,Provincial_Baseline_Inherited
-73,Sulawesi Selatan,73.08,Kabupaten Bone,Kabupaten,Zona 1,3921088,7.24,15706,13.3,249.7,Moderate,Provincial_Baseline_Inherited
-73,Sulawesi Selatan,73.09,Kabupaten Maros,Kabupaten,Zona 1,3921088,7.24,15706,13.3,249.7,Moderate,Provincial_Baseline_Inherited
-73,Sulawesi Selatan,73.10,Kabupaten Pangkajene dan Kepulauan,Kabupaten,Zona 1,3921088,7.24,15706,13.3,249.7,Moderate,Provincial_Baseline_Inherited
-73,Sulawesi Selatan,73.11,Kabupaten Barru,Kabupaten,Zona 1,3921088,7.24,15706,13.3,249.7,Moderate,Provincial_Baseline_Inherited
-73,Sulawesi Selatan,73.12,Kabupaten Soppeng,Kabupaten,Zona 1,3921088,7.24,15706,13.3,249.7,Moderate,Provincial_Baseline_Inherited
-73,Sulawesi Selatan,73.13,Kabupaten Wajo,Kabupaten,Zona 1,3921088,7.24,15706,13.3,249.7,Moderate,Provincial_Baseline_Inherited
-73,Sulawesi Selatan,73.14,Kabupaten Sidenreng Rappang,Kabupaten,Zona 1,3921088,7.24,15706,13.3,249.7,Moderate,Provincial_Baseline_Inherited
-73,Sulawesi Selatan,73.15,Kabupaten Pinrang,Kabupaten,Zona 1,3921088,7.24,15706,13.3,249.7,Moderate,Provincial_Baseline_Inherited
-73,Sulawesi Selatan,73.16,Kabupaten Enrekang,Kabupaten,Zona 1,3921088,7.24,15706,13.3,249.7,Moderate,Provincial_Baseline_Inherited
-73,Sulawesi Selatan,73.17,Kabupaten Luwu,Kabupaten,Zona 1,3921088,7.24,15706,13.3,249.7,Moderate,Provincial_Baseline_Inherited
-73,Sulawesi Selatan,73.18,Kabupaten Tana Toraja,Kabupaten,Zona 1,3921088,7.24,15706,13.3,249.7,Moderate,Provincial_Baseline_Inherited
-73,Sulawesi Selatan,73.22,Kabupaten Luwu Utara,Kabupaten,Zona 1,3921088,7.24,15706,13.3,249.7,Moderate,Provincial_Baseline_Inherited
-73,Sulawesi Selatan,73.24,Kabupaten Luwu Timur,Kabupaten,Zona 1,3921088,7.24,15706,13.3,249.7,Moderate,Provincial_Baseline_Inherited
-73,Sulawesi Selatan,73.26,Kabupaten Toraja Utara,Kabupaten,Zona 1,3921088,7.24,15706,13.3,249.7,Moderate,Provincial_Baseline_Inherited
-73,Sulawesi Selatan,73.71,Kota Makassar,Kota,Zona 1,3921088,7.24,15706,13.3,249.7,Moderate,Provincial_Baseline_Inherited
-73,Sulawesi Selatan,73.72,Kota Parepare,Kota,Zona 1,3921088,7.24,15706,13.3,249.7,Moderate,Provincial_Baseline_Inherited
-73,Sulawesi Selatan,73.73,Kota Palopo,Kota,Zona 1,3921088,7.24,15706,13.3,249.7,Moderate,Provincial_Baseline_Inherited
-74,Sulawesi Tenggara,74.01,Kabupaten Kolaka,Kabupaten,Zona 1,3306496,10.02,15706,15.77,210.5,High,Provincial_Baseline_Inherited
-74,Sulawesi Tenggara,74.02,Kabupaten Konawe,Kabupaten,Zona 1,3306496,10.02,15706,15.77,210.5,High,Provincial_Baseline_Inherited
-74,Sulawesi Tenggara,74.03,Kabupaten Muna,Kabupaten,Zona 1,3306496,10.02,15706,15.77,210.5,High,Provincial_Baseline_Inherited
-74,Sulawesi Tenggara,74.04,Kabupaten Buton,Kabupaten,Zona 1,3306496,10.02,15706,15.77,210.5,High,Provincial_Baseline_Inherited
-74,Sulawesi Tenggara,74.05,Kabupaten Konawe Selatan,Kabupaten,Zona 1,3306496,10.02,15706,15.77,210.5,High,Provincial_Baseline_Inherited
-74,Sulawesi Tenggara,74.06,Kabupaten Bombana,Kabupaten,Zona 1,3306496,10.02,15706,15.77,210.5,High,Provincial_Baseline_Inherited
-74,Sulawesi Tenggara,74.07,Kabupaten Wakatobi,Kabupaten,Zona 1,3306496,10.02,15706,15.77,210.5,High,Provincial_Baseline_Inherited
-74,Sulawesi Tenggara,74.08,Kabupaten Kolaka Utara,Kabupaten,Zona 1,3306496,10.02,15706,15.77,210.5,High,Provincial_Baseline_Inherited
-74,Sulawesi Tenggara,74.09,Kabupaten Konawe Utara,Kabupaten,Zona 1,3306496,10.02,15706,15.77,210.5,High,Provincial_Baseline_Inherited
-74,Sulawesi Tenggara,74.10,Kabupaten Buton Utara,Kabupaten,Zona 1,3306496,10.02,15706,15.77,210.5,High,Provincial_Baseline_Inherited
-74,Sulawesi Tenggara,74.11,Kabupaten Kolaka Timur,Kabupaten,Zona 1,3306496,10.02,15706,15.77,210.5,High,Provincial_Baseline_Inherited
-74,Sulawesi Tenggara,74.12,Kabupaten Konawe Kepulauan,Kabupaten,Zona 1,3306496,10.02,15706,15.77,210.5,High,Provincial_Baseline_Inherited
-74,Sulawesi Tenggara,74.13,Kabupaten Muna Barat,Kabupaten,Zona 1,3306496,10.02,15706,15.77,210.5,High,Provincial_Baseline_Inherited
-74,Sulawesi Tenggara,74.14,Kabupaten Buton Tengah,Kabupaten,Zona 1,3306496,10.02,15706,15.77,210.5,High,Provincial_Baseline_Inherited
-74,Sulawesi Tenggara,74.15,Kabupaten Buton Selatan,Kabupaten,Zona 1,3306496,10.02,15706,15.77,210.5,High,Provincial_Baseline_Inherited
-74,Sulawesi Tenggara,74.71,Kota Kendari,Kota,Zona 1,3306496,10.02,15706,15.77,210.5,High,Provincial_Baseline_Inherited
-74,Sulawesi Tenggara,74.72,Kota Bau Bau,Kota,Zona 1,3306496,10.02,15706,15.77,210.5,High,Provincial_Baseline_Inherited
-75,Gorontalo,75.01,Kabupaten Gorontalo,Kabupaten,Zona 1,3405144,12.16,15706,15.31,216.8,High,Provincial_Baseline_Inherited
-75,Gorontalo,75.02,Kabupaten Boalemo,Kabupaten,Zona 1,3405144,12.16,15706,15.31,216.8,High,Provincial_Baseline_Inherited
-75,Gorontalo,75.03,Kabupaten Bone Bolango,Kabupaten,Zona 1,3405144,12.16,15706,15.31,216.8,High,Provincial_Baseline_Inherited
-75,Gorontalo,75.04,Kabupaten Pohuwato,Kabupaten,Zona 1,3405144,12.16,15706,15.31,216.8,High,Provincial_Baseline_Inherited
-75,Gorontalo,75.05,Kabupaten Gorontalo Utara,Kabupaten,Zona 1,3405144,12.16,15706,15.31,216.8,High,Provincial_Baseline_Inherited
-75,Gorontalo,75.71,Kota Gorontalo,Kota,Zona 1,3405144,12.16,15706,15.31,216.8,High,Provincial_Baseline_Inherited
-76,Sulawesi Barat,76.01,Kabupaten Pasangkayu,Kabupaten,Zona 1,3315934,10.0,15706,15.73,211.1,High,Provincial_Baseline_Inherited
-76,Sulawesi Barat,76.02,Kabupaten Mamuju,Kabupaten,Zona 1,3315934,10.0,15706,15.73,211.1,High,Provincial_Baseline_Inherited
-76,Sulawesi Barat,76.03,Kabupaten Mamasa,Kabupaten,Zona 1,3315934,10.0,15706,15.73,211.1,High,Provincial_Baseline_Inherited
-76,Sulawesi Barat,76.04,Kabupaten Polewali Mandar,Kabupaten,Zona 1,3315934,10.0,15706,15.73,211.1,High,Provincial_Baseline_Inherited
-76,Sulawesi Barat,76.05,Kabupaten Majene,Kabupaten,Zona 1,3315934,10.0,15706,15.73,211.1,High,Provincial_Baseline_Inherited
-76,Sulawesi Barat,76.06,Kabupaten Mamuju Tengah,Kabupaten,Zona 1,3315934,10.0,15706,15.73,211.1,High,Provincial_Baseline_Inherited
-81,Maluku,81.01,Kabupaten Maluku Tengah,Kabupaten,Zona 3,3334490,14.91,17100,17.03,195.0,Critical,Provincial_Baseline_Inherited
-81,Maluku,81.02,Kabupaten Maluku Tenggara,Kabupaten,Zona 3,3334490,14.91,17100,17.03,195.0,Critical,Provincial_Baseline_Inherited
-81,Maluku,81.03,Kabupaten Kepulauan Tanimbar,Kabupaten,Zona 3,3334490,14.91,17100,17.03,195.0,Critical,Provincial_Baseline_Inherited
-81,Maluku,81.04,Kabupaten Buru,Kabupaten,Zona 3,3334490,14.91,17100,17.03,195.0,Critical,Provincial_Baseline_Inherited
-81,Maluku,81.05,Kabupaten Seram Bagian Timur,Kabupaten,Zona 3,3334490,14.91,17100,17.03,195.0,Critical,Provincial_Baseline_Inherited
-81,Maluku,81.06,Kabupaten Seram Bagian Barat,Kabupaten,Zona 3,3334490,14.91,17100,17.03,195.0,Critical,Provincial_Baseline_Inherited
-81,Maluku,81.07,Kabupaten Kepulauan Aru,Kabupaten,Zona 3,3334490,14.91,17100,17.03,195.0,Critical,Provincial_Baseline_Inherited
-81,Maluku,81.08,Kabupaten Maluku Barat Daya,Kabupaten,Zona 3,3334490,14.91,17100,17.03,195.0,Critical,Provincial_Baseline_Inherited
-81,Maluku,81.09,Kabupaten Buru Selatan,Kabupaten,Zona 3,3334490,14.91,17100,17.03,195.0,Critical,Provincial_Baseline_Inherited
-81,Maluku,81.71,Kota Ambon,Kota,Zona 3,3334490,14.91,17100,17.03,195.0,Critical,Provincial_Baseline_Inherited
-81,Maluku,81.72,Kota Tual,Kota,Zona 3,3334490,14.91,17100,17.03,195.0,Critical,Provincial_Baseline_Inherited
-82,Maluku Utara,82.01,Kabupaten Halmahera Barat,Kabupaten,Zona 3,3510240,5.79,15706,14.85,223.5,High,Provincial_Baseline_Inherited
-82,Maluku Utara,82.02,Kabupaten Halmahera Tengah,Kabupaten,Zona 3,3510240,5.79,15706,14.85,223.5,High,Provincial_Baseline_Inherited
-82,Maluku Utara,82.03,Kabupaten Halmahera Utara,Kabupaten,Zona 3,3510240,5.79,15706,14.85,223.5,High,Provincial_Baseline_Inherited
-82,Maluku Utara,82.04,Kabupaten Halmahera Selatan,Kabupaten,Zona 3,3510240,5.79,15706,14.85,223.5,High,Provincial_Baseline_Inherited
-82,Maluku Utara,82.05,Kabupaten Kepulauan Sula,Kabupaten,Zona 3,3510240,5.79,15706,14.85,223.5,High,Provincial_Baseline_Inherited
-82,Maluku Utara,82.06,Kabupaten Halmahera Timur,Kabupaten,Zona 3,3510240,5.79,15706,14.85,223.5,High,Provincial_Baseline_Inherited
-82,Maluku Utara,82.07,Kabupaten Pulau Morotai,Kabupaten,Zona 3,3510240,5.79,15706,14.85,223.5,High,Provincial_Baseline_Inherited
-82,Maluku Utara,82.08,Kabupaten Pulau Taliabu,Kabupaten,Zona 3,3510240,5.79,15706,14.85,223.5,High,Provincial_Baseline_Inherited
-82,Maluku Utara,82.71,Kota Ternate,Kota,Zona 3,3510240,5.79,15706,14.85,223.5,High,Provincial_Baseline_Inherited
-82,Maluku Utara,82.72,Kota Tidore Kepulauan,Kota,Zona 3,3510240,5.79,15706,14.85,223.5,High,Provincial_Baseline_Inherited
-91,Papua,91.03,Kabupaten Jayapura,Kabupaten,Zona 3,4436283,18.39,19650,14.71,225.8,Critical,Provincial_Baseline_Inherited
-91,Papua,91.05,Kabupaten Kepulauan Yapen,Kabupaten,Zona 3,4436283,18.39,19650,14.71,225.8,Critical,Provincial_Baseline_Inherited
-91,Papua,91.06,Kabupaten Biak Numfor,Kabupaten,Zona 3,4436283,18.39,19650,14.71,225.8,Critical,Provincial_Baseline_Inherited
-91,Papua,91.10,Kabupaten Sarmi,Kabupaten,Zona 3,4436283,18.39,19650,14.71,225.8,Critical,Provincial_Baseline_Inherited
-91,Papua,91.11,Kabupaten Keerom,Kabupaten,Zona 3,4436283,18.39,19650,14.71,225.8,Critical,Provincial_Baseline_Inherited
-91,Papua,91.15,Kabupaten Waropen,Kabupaten,Zona 3,4436283,18.39,19650,14.71,225.8,Critical,Provincial_Baseline_Inherited
-91,Papua,91.19,Kabupaten Supiori,Kabupaten,Zona 3,4436283,18.39,19650,14.71,225.8,Critical,Provincial_Baseline_Inherited
-91,Papua,91.20,Kabupaten Mamberamo Raya,Kabupaten,Zona 3,4436283,18.39,19650,14.71,225.8,Critical,Provincial_Baseline_Inherited
-91,Papua,91.71,Kota Jayapura,Kota,Zona 3,4436283,18.39,19650,14.71,225.8,Critical,Provincial_Baseline_Inherited
-92,Papua Barat,92.02,Kabupaten Manokwari,Kabupaten,Zona 3,3841000,18.68,17750,15.34,216.4,Critical,Provincial_Baseline_Inherited
-92,Papua Barat,92.03,Kabupaten Fak Fak,Kabupaten,Zona 3,3841000,18.68,17750,15.34,216.4,Critical,Provincial_Baseline_Inherited
-92,Papua Barat,92.06,Kabupaten Teluk Bintuni,Kabupaten,Zona 3,3841000,18.68,17750,15.34,216.4,Critical,Provincial_Baseline_Inherited
-92,Papua Barat,92.07,Kabupaten Teluk Wondama,Kabupaten,Zona 3,3841000,18.68,17750,15.34,216.4,Critical,Provincial_Baseline_Inherited
-92,Papua Barat,92.08,Kabupaten Kaimana,Kabupaten,Zona 3,3841000,18.68,17750,15.34,216.4,Critical,Provincial_Baseline_Inherited
-92,Papua Barat,92.11,Kabupaten Manokwari Selatan,Kabupaten,Zona 3,3841000,18.68,17750,15.34,216.4,Critical,Provincial_Baseline_Inherited
-92,Papua Barat,92.12,Kabupaten Pegunungan Arfak,Kabupaten,Zona 3,3841000,18.68,17750,15.34,216.4,Critical,Provincial_Baseline_Inherited
-93,Papua Selatan,93.01,Kabupaten Merauke,Kabupaten,Zona 3,4508100,18.54,15706,11.57,287.0,Critical,Provincial_Baseline_Inherited
-93,Papua Selatan,93.02,Kabupaten Boven Digoel,Kabupaten,Zona 3,4508100,18.54,15706,11.57,287.0,Critical,Provincial_Baseline_Inherited
-93,Papua Selatan,93.03,Kabupaten Mappi,Kabupaten,Zona 3,4508100,18.54,15706,11.57,287.0,Critical,Provincial_Baseline_Inherited
-93,Papua Selatan,93.04,Kabupaten Asmat,Kabupaten,Zona 3,4508100,18.54,15706,11.57,287.0,Critical,Provincial_Baseline_Inherited
-94,Papua Tengah,94.01,Kabupaten Nabire,Kabupaten,Zona 3,4285848,30.41,15706,12.17,272.9,Critical,Provincial_Baseline_Inherited
-94,Papua Tengah,94.02,Kabupaten Puncak Jaya,Kabupaten,Zona 3,4285848,30.41,15706,12.17,272.9,Critical,Provincial_Baseline_Inherited
-94,Papua Tengah,94.03,Kabupaten Paniai,Kabupaten,Zona 3,4285848,30.41,15706,12.17,272.9,Critical,Provincial_Baseline_Inherited
-94,Papua Tengah,94.04,Kabupaten Mimika,Kabupaten,Zona 3,4285848,30.41,15706,12.17,272.9,Critical,Provincial_Baseline_Inherited
-94,Papua Tengah,94.05,Kabupaten Puncak,Kabupaten,Zona 3,4285848,30.41,15706,12.17,272.9,Critical,Provincial_Baseline_Inherited
-94,Papua Tengah,94.06,Kabupaten Dogiyai,Kabupaten,Zona 3,4285848,30.41,15706,12.17,272.9,Critical,Provincial_Baseline_Inherited
-94,Papua Tengah,94.07,Kabupaten Intan Jaya,Kabupaten,Zona 3,4285848,30.41,15706,12.17,272.9,Critical,Provincial_Baseline_Inherited
-94,Papua Tengah,94.08,Kabupaten Deiyai,Kabupaten,Zona 3,4285848,30.41,15706,12.17,272.9,Critical,Provincial_Baseline_Inherited
-95,Papua Pegunungan,95.01,Kabupaten Jayawijaya,Kabupaten,Zona 3,4508714,26.34,45000,33.14,100.2,Critical,Provincial_Baseline_Inherited
-95,Papua Pegunungan,95.02,Kabupaten Pegunungan Bintang,Kabupaten,Zona 3,4508714,26.34,45000,33.14,100.2,Critical,Provincial_Baseline_Inherited
-95,Papua Pegunungan,95.03,Kabupaten Yahukimo,Kabupaten,Zona 3,4508714,26.34,45000,33.14,100.2,Critical,Provincial_Baseline_Inherited
-95,Papua Pegunungan,95.04,Kabupaten Tolikara,Kabupaten,Zona 3,4508714,26.34,45000,33.14,100.2,Critical,Provincial_Baseline_Inherited
-95,Papua Pegunungan,95.05,Kabupaten Mamberamo Tengah,Kabupaten,Zona 3,4508714,26.34,45000,33.14,100.2,Critical,Provincial_Baseline_Inherited
-95,Papua Pegunungan,95.06,Kabupaten Yalimo,Kabupaten,Zona 3,4508714,26.34,45000,33.14,100.2,Critical,Provincial_Baseline_Inherited
-95,Papua Pegunungan,95.07,Kabupaten Lanny Jaya,Kabupaten,Zona 3,4508714,26.34,45000,33.14,100.2,Critical,Provincial_Baseline_Inherited
-95,Papua Pegunungan,95.08,Kabupaten Nduga,Kabupaten,Zona 3,4508714,26.34,45000,33.14,100.2,Critical,Provincial_Baseline_Inherited
-96,Papua Barat Daya,96.01,Kabupaten Sorong,Kabupaten,Zona 3,3766000,16.49,15706,13.85,239.8,Critical,Provincial_Baseline_Inherited
-96,Papua Barat Daya,96.02,Kabupaten Sorong Selatan,Kabupaten,Zona 3,3766000,16.49,15706,13.85,239.8,Critical,Provincial_Baseline_Inherited
-96,Papua Barat Daya,96.03,Kabupaten Raja Ampat,Kabupaten,Zona 3,3766000,16.49,15706,13.85,239.8,Critical,Provincial_Baseline_Inherited
-96,Papua Barat Daya,96.04,Kabupaten Tambrauw,Kabupaten,Zona 3,3766000,16.49,15706,13.85,239.8,Critical,Provincial_Baseline_Inherited
-96,Papua Barat Daya,96.05,Kabupaten Maybrat,Kabupaten,Zona 3,3766000,16.49,15706,13.85,239.8,Critical,Provincial_Baseline_Inherited
-96,Papua Barat Daya,96.71,Kota Sorong,Kota,Zona 3,3766000,16.49,15706,13.85,239.8,Critical,Provincial_Baseline_Inherited
+kemendagri_prov_code,province,kemendagri_regency_code,regency_name,regency_type,bapanas_het_zone,wage_floor_2026_idr,wage_granularity_flag,provincial_poverty_mar2026_pct,benchmark_rice_idr_kg,hh4p_affordability_ratio_pct,wage_rice_purchasing_capacity_kg_mo,structural_risk_tier
+11,Aceh,11.01,Kabupaten Aceh Selatan,Kabupaten,Zona 2,3932552,Provincial_UMP_2026,12.34,15706,13.26,250.4,High
+11,Aceh,11.02,Kabupaten Aceh Tenggara,Kabupaten,Zona 2,3932552,Provincial_UMP_2026,12.34,15706,13.26,250.4,High
+11,Aceh,11.03,Kabupaten Aceh Timur,Kabupaten,Zona 2,3932552,Provincial_UMP_2026,12.34,15706,13.26,250.4,High
+11,Aceh,11.04,Kabupaten Aceh Tengah,Kabupaten,Zona 2,3932552,Provincial_UMP_2026,12.34,15706,13.26,250.4,High
+11,Aceh,11.05,Kabupaten Aceh Barat,Kabupaten,Zona 2,3932552,Provincial_UMP_2026,12.34,15706,13.26,250.4,High
+11,Aceh,11.06,Kabupaten Aceh Besar,Kabupaten,Zona 2,3932552,Provincial_UMP_2026,12.34,15706,13.26,250.4,High
+11,Aceh,11.07,Kabupaten Pidie,Kabupaten,Zona 2,3932552,Provincial_UMP_2026,12.34,15706,13.26,250.4,High
+11,Aceh,11.08,Kabupaten Aceh Utara,Kabupaten,Zona 2,3932552,Provincial_UMP_2026,12.34,15706,13.26,250.4,High
+11,Aceh,11.09,Kabupaten Simeulue,Kabupaten,Zona 2,3932552,Provincial_UMP_2026,12.34,15706,13.26,250.4,High
+11,Aceh,11.10,Kabupaten Aceh Singkil,Kabupaten,Zona 2,3932552,Provincial_UMP_2026,12.34,15706,13.26,250.4,High
+11,Aceh,11.11,Kabupaten Bireuen,Kabupaten,Zona 2,3932552,Provincial_UMP_2026,12.34,15706,13.26,250.4,High
+11,Aceh,11.12,Kabupaten Aceh Barat Daya,Kabupaten,Zona 2,3932552,Provincial_UMP_2026,12.34,15706,13.26,250.4,High
+11,Aceh,11.13,Kabupaten Gayo Lues,Kabupaten,Zona 2,3932552,Provincial_UMP_2026,12.34,15706,13.26,250.4,High
+11,Aceh,11.14,Kabupaten Aceh Jaya,Kabupaten,Zona 2,3932552,Provincial_UMP_2026,12.34,15706,13.26,250.4,High
+11,Aceh,11.15,Kabupaten Nagan Raya,Kabupaten,Zona 2,3932552,Provincial_UMP_2026,12.34,15706,13.26,250.4,High
+11,Aceh,11.16,Kabupaten Aceh Tamiang,Kabupaten,Zona 2,3932552,Provincial_UMP_2026,12.34,15706,13.26,250.4,High
+11,Aceh,11.17,Kabupaten Bener Meriah,Kabupaten,Zona 2,3932552,Provincial_UMP_2026,12.34,15706,13.26,250.4,High
+11,Aceh,11.18,Kabupaten Pidie Jaya,Kabupaten,Zona 2,3932552,Provincial_UMP_2026,12.34,15706,13.26,250.4,High
+11,Aceh,11.71,Kota Banda Aceh,Kota,Zona 2,3932552,Provincial_UMP_2026,12.34,15706,13.26,250.4,High
+11,Aceh,11.72,Kota Sabang,Kota,Zona 2,3932552,Provincial_UMP_2026,12.34,15706,13.26,250.4,High
+11,Aceh,11.73,Kota Lhokseumawe,Kota,Zona 2,3932552,Provincial_UMP_2026,12.34,15706,13.26,250.4,High
+11,Aceh,11.74,Kota Langsa,Kota,Zona 2,3932552,Provincial_UMP_2026,12.34,15706,13.26,250.4,High
+11,Aceh,11.75,Kota Subulussalam,Kota,Zona 2,3932552,Provincial_UMP_2026,12.34,15706,13.26,250.4,High
+12,Sumatera Utara,12.01,Kabupaten Tapanuli Tengah,Kabupaten,Zona 2,3228949,Provincial_UMP_2026,7.1,15706,16.15,205.6,Moderate
+12,Sumatera Utara,12.02,Kabupaten Tapanuli Utara,Kabupaten,Zona 2,3228949,Provincial_UMP_2026,7.1,15706,16.15,205.6,Moderate
+12,Sumatera Utara,12.03,Kabupaten Tapanuli Selatan,Kabupaten,Zona 2,3228949,Provincial_UMP_2026,7.1,15706,16.15,205.6,Moderate
+12,Sumatera Utara,12.04,Kabupaten Nias,Kabupaten,Zona 2,3228949,Provincial_UMP_2026,7.1,15706,16.15,205.6,Moderate
+12,Sumatera Utara,12.05,Kabupaten Langkat,Kabupaten,Zona 2,3228949,Provincial_UMP_2026,7.1,15706,16.15,205.6,Moderate
+12,Sumatera Utara,12.06,Kabupaten Karo,Kabupaten,Zona 2,3228949,Provincial_UMP_2026,7.1,15706,16.15,205.6,Moderate
+12,Sumatera Utara,12.07,Kabupaten Deli Serdang,Kabupaten,Zona 2,3228949,Provincial_UMP_2026,7.1,15706,16.15,205.6,Moderate
+12,Sumatera Utara,12.08,Kabupaten Simalungun,Kabupaten,Zona 2,3228949,Provincial_UMP_2026,7.1,15706,16.15,205.6,Moderate
+12,Sumatera Utara,12.09,Kabupaten Asahan,Kabupaten,Zona 2,3228949,Provincial_UMP_2026,7.1,15706,16.15,205.6,Moderate
+12,Sumatera Utara,12.10,Kabupaten Labuhanbatu,Kabupaten,Zona 2,3228949,Provincial_UMP_2026,7.1,15706,16.15,205.6,Moderate
+12,Sumatera Utara,12.11,Kabupaten Dairi,Kabupaten,Zona 2,3228949,Provincial_UMP_2026,7.1,15706,16.15,205.6,Moderate
+12,Sumatera Utara,12.12,Kabupaten Toba,Kabupaten,Zona 2,3228949,Provincial_UMP_2026,7.1,15706,16.15,205.6,Moderate
+12,Sumatera Utara,12.13,Kabupaten Mandailing Natal,Kabupaten,Zona 2,3228949,Provincial_UMP_2026,7.1,15706,16.15,205.6,Moderate
+12,Sumatera Utara,12.14,Kabupaten Nias Selatan,Kabupaten,Zona 2,3228949,Provincial_UMP_2026,7.1,15706,16.15,205.6,Moderate
+12,Sumatera Utara,12.15,Kabupaten Pakpak Bharat,Kabupaten,Zona 2,3228949,Provincial_UMP_2026,7.1,15706,16.15,205.6,Moderate
+12,Sumatera Utara,12.16,Kabupaten Humbang Hasundutan,Kabupaten,Zona 2,3228949,Provincial_UMP_2026,7.1,15706,16.15,205.6,Moderate
+12,Sumatera Utara,12.17,Kabupaten Samosir,Kabupaten,Zona 2,3228949,Provincial_UMP_2026,7.1,15706,16.15,205.6,Moderate
+12,Sumatera Utara,12.18,Kabupaten Serdang Bedagai,Kabupaten,Zona 2,3228949,Provincial_UMP_2026,7.1,15706,16.15,205.6,Moderate
+12,Sumatera Utara,12.19,Kabupaten Batu Bara,Kabupaten,Zona 2,3228949,Provincial_UMP_2026,7.1,15706,16.15,205.6,Moderate
+12,Sumatera Utara,12.20,Kabupaten Padang Lawas Utara,Kabupaten,Zona 2,3228949,Provincial_UMP_2026,7.1,15706,16.15,205.6,Moderate
+12,Sumatera Utara,12.21,Kabupaten Padang Lawas,Kabupaten,Zona 2,3228949,Provincial_UMP_2026,7.1,15706,16.15,205.6,Moderate
+12,Sumatera Utara,12.22,Kabupaten Labuhanbatu Selatan,Kabupaten,Zona 2,3228949,Provincial_UMP_2026,7.1,15706,16.15,205.6,Moderate
+12,Sumatera Utara,12.23,Kabupaten Labuhanbatu Utara,Kabupaten,Zona 2,3228949,Provincial_UMP_2026,7.1,15706,16.15,205.6,Moderate
+12,Sumatera Utara,12.24,Kabupaten Nias Utara,Kabupaten,Zona 2,3228949,Provincial_UMP_2026,7.1,15706,16.15,205.6,Moderate
+12,Sumatera Utara,12.25,Kabupaten Nias Barat,Kabupaten,Zona 2,3228949,Provincial_UMP_2026,7.1,15706,16.15,205.6,Moderate
+12,Sumatera Utara,12.71,Kota Medan,Kota,Zona 2,3228949,Provincial_UMP_2026,7.1,15706,16.15,205.6,Moderate
+12,Sumatera Utara,12.72,Kota Pematangsiantar,Kota,Zona 2,3228949,Provincial_UMP_2026,7.1,15706,16.15,205.6,Moderate
+12,Sumatera Utara,12.73,Kota Sibolga,Kota,Zona 2,3228949,Provincial_UMP_2026,7.1,15706,16.15,205.6,Moderate
+12,Sumatera Utara,12.74,Kota Tanjungbalai,Kota,Zona 2,3228949,Provincial_UMP_2026,7.1,15706,16.15,205.6,Moderate
+12,Sumatera Utara,12.75,Kota Binjai,Kota,Zona 2,3228949,Provincial_UMP_2026,7.1,15706,16.15,205.6,Moderate
+12,Sumatera Utara,12.76,Kota Tebing Tinggi,Kota,Zona 2,3228949,Provincial_UMP_2026,7.1,15706,16.15,205.6,Moderate
+12,Sumatera Utara,12.77,Kota Padangsidimpuan,Kota,Zona 2,3228949,Provincial_UMP_2026,7.1,15706,16.15,205.6,Moderate
+12,Sumatera Utara,12.78,Kota Gunungsitoli,Kota,Zona 2,3228949,Provincial_UMP_2026,7.1,15706,16.15,205.6,Moderate
+13,Sumatera Barat,13.01,Kabupaten Pesisir Selatan,Kabupaten,Zona 2,3182955,Provincial_UMP_2026,5.27,15706,16.38,202.7,Moderate
+13,Sumatera Barat,13.02,Kabupaten Solok,Kabupaten,Zona 2,3182955,Provincial_UMP_2026,5.27,15706,16.38,202.7,Moderate
+13,Sumatera Barat,13.03,Kabupaten Sijunjung,Kabupaten,Zona 2,3182955,Provincial_UMP_2026,5.27,15706,16.38,202.7,Moderate
+13,Sumatera Barat,13.04,Kabupaten Tanah Datar,Kabupaten,Zona 2,3182955,Provincial_UMP_2026,5.27,15706,16.38,202.7,Moderate
+13,Sumatera Barat,13.05,Kabupaten Padang Pariaman,Kabupaten,Zona 2,3182955,Provincial_UMP_2026,5.27,15706,16.38,202.7,Moderate
+13,Sumatera Barat,13.06,Kabupaten Agam,Kabupaten,Zona 2,3182955,Provincial_UMP_2026,5.27,15706,16.38,202.7,Moderate
+13,Sumatera Barat,13.07,Kabupaten Lima Puluh Kota,Kabupaten,Zona 2,3182955,Provincial_UMP_2026,5.27,15706,16.38,202.7,Moderate
+13,Sumatera Barat,13.08,Kabupaten Pasaman,Kabupaten,Zona 2,3182955,Provincial_UMP_2026,5.27,15706,16.38,202.7,Moderate
+13,Sumatera Barat,13.09,Kabupaten Kepulauan Mentawai,Kabupaten,Zona 2,3182955,Provincial_UMP_2026,5.27,15706,16.38,202.7,Moderate
+13,Sumatera Barat,13.10,Kabupaten Dharmasraya,Kabupaten,Zona 2,3182955,Provincial_UMP_2026,5.27,15706,16.38,202.7,Moderate
+13,Sumatera Barat,13.11,Kabupaten Solok Selatan,Kabupaten,Zona 2,3182955,Provincial_UMP_2026,5.27,15706,16.38,202.7,Moderate
+13,Sumatera Barat,13.12,Kabupaten Pasaman Barat,Kabupaten,Zona 2,3182955,Provincial_UMP_2026,5.27,15706,16.38,202.7,Moderate
+13,Sumatera Barat,13.71,Kota Padang,Kota,Zona 2,3182955,Provincial_UMP_2026,5.27,15706,16.38,202.7,Moderate
+13,Sumatera Barat,13.72,Kota Solok,Kota,Zona 2,3182955,Provincial_UMP_2026,5.27,15706,16.38,202.7,Moderate
+13,Sumatera Barat,13.73,Kota Sawahlunto,Kota,Zona 2,3182955,Provincial_UMP_2026,5.27,15706,16.38,202.7,Moderate
+13,Sumatera Barat,13.74,Kota Padang Panjang,Kota,Zona 2,3182955,Provincial_UMP_2026,5.27,15706,16.38,202.7,Moderate
+13,Sumatera Barat,13.75,Kota Bukittinggi,Kota,Zona 2,3182955,Provincial_UMP_2026,5.27,15706,16.38,202.7,Moderate
+13,Sumatera Barat,13.76,Kota Payakumbuh,Kota,Zona 2,3182955,Provincial_UMP_2026,5.27,15706,16.38,202.7,Moderate
+13,Sumatera Barat,13.77,Kota Pariaman,Kota,Zona 2,3182955,Provincial_UMP_2026,5.27,15706,16.38,202.7,Moderate
+14,Riau,14.01,Kabupaten Kampar,Kabupaten,Zona 2,3780495,Provincial_UMP_2026,6.19,15706,13.79,240.7,Moderate
+14,Riau,14.02,Kabupaten Indragiri Hulu,Kabupaten,Zona 2,3780495,Provincial_UMP_2026,6.19,15706,13.79,240.7,Moderate
+14,Riau,14.03,Kabupaten Bengkalis,Kabupaten,Zona 2,3780495,Provincial_UMP_2026,6.19,15706,13.79,240.7,Moderate
+14,Riau,14.04,Kabupaten Indragiri Hilir,Kabupaten,Zona 2,3780495,Provincial_UMP_2026,6.19,15706,13.79,240.7,Moderate
+14,Riau,14.05,Kabupaten Pelalawan,Kabupaten,Zona 2,3780495,Provincial_UMP_2026,6.19,15706,13.79,240.7,Moderate
+14,Riau,14.06,Kabupaten Rokan Hulu,Kabupaten,Zona 2,3780495,Provincial_UMP_2026,6.19,15706,13.79,240.7,Moderate
+14,Riau,14.07,Kabupaten Rokan Hilir,Kabupaten,Zona 2,3780495,Provincial_UMP_2026,6.19,15706,13.79,240.7,Moderate
+14,Riau,14.08,Kabupaten Siak,Kabupaten,Zona 2,3780495,Provincial_UMP_2026,6.19,15706,13.79,240.7,Moderate
+14,Riau,14.09,Kabupaten Kuantan Singingi,Kabupaten,Zona 2,3780495,Provincial_UMP_2026,6.19,15706,13.79,240.7,Moderate
+14,Riau,14.10,Kabupaten Kepulauan Meranti,Kabupaten,Zona 2,3780495,Provincial_UMP_2026,6.19,15706,13.79,240.7,Moderate
+14,Riau,14.71,Kota Pekanbaru,Kota,Zona 2,3780495,Provincial_UMP_2026,6.19,15706,13.79,240.7,Moderate
+14,Riau,14.72,Kota Dumai,Kota,Zona 2,3780495,Provincial_UMP_2026,6.19,15706,13.79,240.7,Moderate
+15,Jambi,15.01,Kabupaten Kerinci,Kabupaten,Zona 2,3471497,Provincial_UMP_2026,6.67,15706,15.02,221.0,Moderate
+15,Jambi,15.02,Kabupaten Merangin,Kabupaten,Zona 2,3471497,Provincial_UMP_2026,6.67,15706,15.02,221.0,Moderate
+15,Jambi,15.03,Kabupaten Sarolangun,Kabupaten,Zona 2,3471497,Provincial_UMP_2026,6.67,15706,15.02,221.0,Moderate
+15,Jambi,15.04,Kabupaten Batanghari,Kabupaten,Zona 2,3471497,Provincial_UMP_2026,6.67,15706,15.02,221.0,Moderate
+15,Jambi,15.05,Kabupaten Muaro Jambi,Kabupaten,Zona 2,3471497,Provincial_UMP_2026,6.67,15706,15.02,221.0,Moderate
+15,Jambi,15.06,Kabupaten Tanjung Jabung Barat,Kabupaten,Zona 2,3471497,Provincial_UMP_2026,6.67,15706,15.02,221.0,Moderate
+15,Jambi,15.07,Kabupaten Tanjung Jabung Timur,Kabupaten,Zona 2,3471497,Provincial_UMP_2026,6.67,15706,15.02,221.0,Moderate
+15,Jambi,15.08,Kabupaten Bungo,Kabupaten,Zona 2,3471497,Provincial_UMP_2026,6.67,15706,15.02,221.0,Moderate
+15,Jambi,15.09,Kabupaten Tebo,Kabupaten,Zona 2,3471497,Provincial_UMP_2026,6.67,15706,15.02,221.0,Moderate
+15,Jambi,15.71,Kota Jambi,Kota,Zona 2,3471497,Provincial_UMP_2026,6.67,15706,15.02,221.0,Moderate
+15,Jambi,15.72,Kota Sungai Penuh,Kota,Zona 2,3471497,Provincial_UMP_2026,6.67,15706,15.02,221.0,Moderate
+16,Sumatera Selatan,16.01,Kabupaten Ogan Komering Ulu,Kabupaten,Zona 1,3942963,Provincial_UMP_2026,9.5,15706,13.22,251.0,Moderate
+16,Sumatera Selatan,16.02,Kabupaten Ogan Komering Ilir,Kabupaten,Zona 1,3942963,Provincial_UMP_2026,9.5,15706,13.22,251.0,Moderate
+16,Sumatera Selatan,16.03,Kabupaten Muara Enim,Kabupaten,Zona 1,3942963,Provincial_UMP_2026,9.5,15706,13.22,251.0,Moderate
+16,Sumatera Selatan,16.04,Kabupaten Lahat,Kabupaten,Zona 1,3942963,Provincial_UMP_2026,9.5,15706,13.22,251.0,Moderate
+16,Sumatera Selatan,16.05,Kabupaten Musi Rawas,Kabupaten,Zona 1,3942963,Provincial_UMP_2026,9.5,15706,13.22,251.0,Moderate
+16,Sumatera Selatan,16.06,Kabupaten Musi Banyuasin,Kabupaten,Zona 1,3942963,Provincial_UMP_2026,9.5,15706,13.22,251.0,Moderate
+16,Sumatera Selatan,16.07,Kabupaten Banyuasin,Kabupaten,Zona 1,3942963,Provincial_UMP_2026,9.5,15706,13.22,251.0,Moderate
+16,Sumatera Selatan,16.08,Kabupaten Ogan Komering Ulu Timur,Kabupaten,Zona 1,3942963,Provincial_UMP_2026,9.5,15706,13.22,251.0,Moderate
+16,Sumatera Selatan,16.09,Kabupaten Ogan Komering Ulu Selatan,Kabupaten,Zona 1,3942963,Provincial_UMP_2026,9.5,15706,13.22,251.0,Moderate
+16,Sumatera Selatan,16.10,Kabupaten Ogan Ilir,Kabupaten,Zona 1,3942963,Provincial_UMP_2026,9.5,15706,13.22,251.0,Moderate
+16,Sumatera Selatan,16.11,Kabupaten Empat Lawang,Kabupaten,Zona 1,3942963,Provincial_UMP_2026,9.5,15706,13.22,251.0,Moderate
+16,Sumatera Selatan,16.12,Kabupaten Penukal Abab Lematang Ilir,Kabupaten,Zona 1,3942963,Provincial_UMP_2026,9.5,15706,13.22,251.0,Moderate
+16,Sumatera Selatan,16.13,Kabupaten Musi Rawas Utara,Kabupaten,Zona 1,3942963,Provincial_UMP_2026,9.5,15706,13.22,251.0,Moderate
+16,Sumatera Selatan,16.71,Kota Palembang,Kota,Zona 1,3942963,Provincial_UMP_2026,9.5,15706,13.22,251.0,Moderate
+16,Sumatera Selatan,16.72,Kota Pagar Alam,Kota,Zona 1,3942963,Provincial_UMP_2026,9.5,15706,13.22,251.0,Moderate
+16,Sumatera Selatan,16.73,Kota Lubuk Linggau,Kota,Zona 1,3942963,Provincial_UMP_2026,9.5,15706,13.22,251.0,Moderate
+16,Sumatera Selatan,16.74,Kota Prabumulih,Kota,Zona 1,3942963,Provincial_UMP_2026,9.5,15706,13.22,251.0,Moderate
+17,Bengkulu,17.01,Kabupaten Bengkulu Selatan,Kabupaten,Zona 2,2827250,Provincial_UMP_2026,11.83,15706,18.44,180.0,High
+17,Bengkulu,17.02,Kabupaten Rejang Lebong,Kabupaten,Zona 2,2827250,Provincial_UMP_2026,11.83,15706,18.44,180.0,High
+17,Bengkulu,17.03,Kabupaten Bengkulu Utara,Kabupaten,Zona 2,2827250,Provincial_UMP_2026,11.83,15706,18.44,180.0,High
+17,Bengkulu,17.04,Kabupaten Kaur,Kabupaten,Zona 2,2827250,Provincial_UMP_2026,11.83,15706,18.44,180.0,High
+17,Bengkulu,17.05,Kabupaten Seluma,Kabupaten,Zona 2,2827250,Provincial_UMP_2026,11.83,15706,18.44,180.0,High
+17,Bengkulu,17.06,Kabupaten Mukomuko,Kabupaten,Zona 2,2827250,Provincial_UMP_2026,11.83,15706,18.44,180.0,High
+17,Bengkulu,17.07,Kabupaten Lebong,Kabupaten,Zona 2,2827250,Provincial_UMP_2026,11.83,15706,18.44,180.0,High
+17,Bengkulu,17.08,Kabupaten Kepahiang,Kabupaten,Zona 2,2827250,Provincial_UMP_2026,11.83,15706,18.44,180.0,High
+17,Bengkulu,17.09,Kabupaten Bengkulu Tengah,Kabupaten,Zona 2,2827250,Provincial_UMP_2026,11.83,15706,18.44,180.0,High
+17,Bengkulu,17.71,Kota Bengkulu,Kota,Zona 2,2827250,Provincial_UMP_2026,11.83,15706,18.44,180.0,High
+18,Lampung,18.01,Kabupaten Lampung Selatan,Kabupaten,Zona 1,3047734,Provincial_UMP_2026,9.31,15706,17.11,194.0,High
+18,Lampung,18.02,Kabupaten Lampung Tengah,Kabupaten,Zona 1,3047734,Provincial_UMP_2026,9.31,15706,17.11,194.0,High
+18,Lampung,18.03,Kabupaten Lampung Utara,Kabupaten,Zona 1,3047734,Provincial_UMP_2026,9.31,15706,17.11,194.0,High
+18,Lampung,18.04,Kabupaten Lampung Barat,Kabupaten,Zona 1,3047734,Provincial_UMP_2026,9.31,15706,17.11,194.0,High
+18,Lampung,18.05,Kabupaten Tulang Bawang,Kabupaten,Zona 1,3047734,Provincial_UMP_2026,9.31,15706,17.11,194.0,High
+18,Lampung,18.06,Kabupaten Tanggamus,Kabupaten,Zona 1,3047734,Provincial_UMP_2026,9.31,15706,17.11,194.0,High
+18,Lampung,18.07,Kabupaten Lampung Timur,Kabupaten,Zona 1,3047734,Provincial_UMP_2026,9.31,15706,17.11,194.0,High
+18,Lampung,18.08,Kabupaten Way Kanan,Kabupaten,Zona 1,3047734,Provincial_UMP_2026,9.31,15706,17.11,194.0,High
+18,Lampung,18.09,Kabupaten Pesawaran,Kabupaten,Zona 1,3047734,Provincial_UMP_2026,9.31,15706,17.11,194.0,High
+18,Lampung,18.10,Kabupaten Pringsewu,Kabupaten,Zona 1,3047734,Provincial_UMP_2026,9.31,15706,17.11,194.0,High
+18,Lampung,18.11,Kabupaten Mesuji,Kabupaten,Zona 1,3047734,Provincial_UMP_2026,9.31,15706,17.11,194.0,High
+18,Lampung,18.12,Kabupaten Tulang Bawang Barat,Kabupaten,Zona 1,3047734,Provincial_UMP_2026,9.31,15706,17.11,194.0,High
+18,Lampung,18.13,Kabupaten Pesisir Barat,Kabupaten,Zona 1,3047734,Provincial_UMP_2026,9.31,15706,17.11,194.0,High
+18,Lampung,18.71,Kota Bandar Lampung,Kota,Zona 1,3047734,Provincial_UMP_2026,9.31,15706,17.11,194.0,High
+18,Lampung,18.72,Kota Metro,Kota,Zona 1,3047734,Provincial_UMP_2026,9.31,15706,17.11,194.0,High
+19,Kep. Bangka Belitung,19.01,Kabupaten Bangka,Kabupaten,Zona 2,4035000,Provincial_UMP_2026,4.75,15706,12.92,256.9,Moderate
+19,Kep. Bangka Belitung,19.02,Kabupaten Belitung,Kabupaten,Zona 2,4035000,Provincial_UMP_2026,4.75,15706,12.92,256.9,Moderate
+19,Kep. Bangka Belitung,19.03,Kabupaten Bangka Selatan,Kabupaten,Zona 2,4035000,Provincial_UMP_2026,4.75,15706,12.92,256.9,Moderate
+19,Kep. Bangka Belitung,19.04,Kabupaten Bangka Tengah,Kabupaten,Zona 2,4035000,Provincial_UMP_2026,4.75,15706,12.92,256.9,Moderate
+19,Kep. Bangka Belitung,19.05,Kabupaten Bangka Barat,Kabupaten,Zona 2,4035000,Provincial_UMP_2026,4.75,15706,12.92,256.9,Moderate
+19,Kep. Bangka Belitung,19.06,Kabupaten Belitung Timur,Kabupaten,Zona 2,4035000,Provincial_UMP_2026,4.75,15706,12.92,256.9,Moderate
+19,Kep. Bangka Belitung,19.71,Kota Pangkal Pinang,Kota,Zona 2,4035000,Provincial_UMP_2026,4.75,15706,12.92,256.9,Moderate
+21,Kepulauan Riau,21.01,Kabupaten Bintan,Kabupaten,Zona 2,3879520,Provincial_UMP_2026,4.09,15706,13.44,247.0,Moderate
+21,Kepulauan Riau,21.02,Kabupaten Karimun,Kabupaten,Zona 2,3879520,Provincial_UMP_2026,4.09,15706,13.44,247.0,Moderate
+21,Kepulauan Riau,21.03,Kabupaten Natuna,Kabupaten,Zona 2,3879520,Provincial_UMP_2026,4.09,15706,13.44,247.0,Moderate
+21,Kepulauan Riau,21.04,Kabupaten Lingga,Kabupaten,Zona 2,3879520,Provincial_UMP_2026,4.09,15706,13.44,247.0,Moderate
+21,Kepulauan Riau,21.05,Kabupaten Kepulauan Anambas,Kabupaten,Zona 2,3879520,Provincial_UMP_2026,4.09,15706,13.44,247.0,Moderate
+21,Kepulauan Riau,21.71,Kota Batam,Kota,Zona 2,3879520,Provincial_UMP_2026,4.09,15706,13.44,247.0,Moderate
+21,Kepulauan Riau,21.72,Kota Tanjung Pinang,Kota,Zona 2,3879520,Provincial_UMP_2026,4.09,15706,13.44,247.0,Moderate
+31,DKI Jakarta,31.01,Kabupaten Administrasi Kepulauan Seribu,Kabupaten,Zona 1,5729876,Provincial_UMP_2026,3.96,15706,9.1,364.8,Moderate
+31,DKI Jakarta,31.71,Kota Administrasi Jakarta Pusat,Kota,Zona 1,5729876,Provincial_UMP_2026,3.96,15706,9.1,364.8,Moderate
+31,DKI Jakarta,31.72,Kota Administrasi Jakarta Utara ,Kota,Zona 1,5729876,Provincial_UMP_2026,3.96,15706,9.1,364.8,Moderate
+31,DKI Jakarta,31.73,Kota Administrasi Jakarta Barat,Kota,Zona 1,5729876,Provincial_UMP_2026,3.96,15706,9.1,364.8,Moderate
+31,DKI Jakarta,31.74,Kota Administrasi Jakarta Selatan,Kota,Zona 1,5729876,Provincial_UMP_2026,3.96,15706,9.1,364.8,Moderate
+31,DKI Jakarta,31.75,Kota Administrasi Jakarta Timur,Kota,Zona 1,5729876,Provincial_UMP_2026,3.96,15706,9.1,364.8,Moderate
+32,Jawa Barat,32.01,Kabupaten Bogor,Kabupaten,Zona 1,5161769,District_UMK_2026,6.54,15706,10.1,328.6,Moderate
+32,Jawa Barat,32.02,Kabupaten Sukabumi,Kabupaten,Zona 1,3831926,District_UMK_2026,6.54,15706,13.61,244.0,High
+32,Jawa Barat,32.03,Kabupaten Cianjur,Kabupaten,Zona 1,3316191,District_UMK_2026,6.54,15706,15.72,211.1,High
+32,Jawa Barat,32.04,Kabupaten Bandung,Kabupaten,Zona 1,3972202,District_UMK_2026,6.54,15706,13.13,252.9,High
+32,Jawa Barat,32.05,Kabupaten Garut,Kabupaten,Zona 1,2472227,District_UMK_2026,6.54,15706,21.09,157.4,High
+32,Jawa Barat,32.06,Kabupaten Tasikmalaya,Kabupaten,Zona 1,2871874,District_UMK_2026,6.54,15706,18.16,182.9,High
+32,Jawa Barat,32.07,Kabupaten Ciamis,Kabupaten,Zona 1,2373644,District_UMK_2026,6.54,15706,21.97,151.1,High
+32,Jawa Barat,32.08,Kabupaten Kuningan,Kabupaten,Zona 1,2369380,District_UMK_2026,6.54,15706,22.01,150.9,High
+32,Jawa Barat,32.09,Kabupaten Cirebon,Kabupaten,Zona 1,2880798,District_UMK_2026,6.54,15706,18.1,183.4,High
+32,Jawa Barat,32.10,Kabupaten Majalengka,Kabupaten,Zona 1,2595368,District_UMK_2026,6.54,15706,20.09,165.2,High
+32,Jawa Barat,32.11,Kabupaten Sumedang,Kabupaten,Zona 1,3949856,District_UMK_2026,6.54,15706,13.2,251.5,High
+32,Jawa Barat,32.12,Kabupaten Indramayu,Kabupaten,Zona 1,2910254,District_UMK_2026,6.54,15706,17.92,185.3,High
+32,Jawa Barat,32.13,Kabupaten Subang,Kabupaten,Zona 1,3737482,District_UMK_2026,6.54,15706,13.95,238.0,High
+32,Jawa Barat,32.14,Kabupaten Purwakarta,Kabupaten,Zona 1,5052856,District_UMK_2026,6.54,15706,10.32,321.7,Moderate
+32,Jawa Barat,32.15,Kabupaten Karawang,Kabupaten,Zona 1,5886853,District_UMK_2026,6.54,15706,8.86,374.8,Moderate
+32,Jawa Barat,32.16,Kabupaten Bekasi,Kabupaten,Zona 1,5938885,District_UMK_2026,6.54,15706,8.78,378.1,Moderate
+32,Jawa Barat,32.17,Kabupaten Bandung Barat,Kabupaten,Zona 1,3984711,District_UMK_2026,6.54,15706,13.09,253.7,High
+32,Jawa Barat,32.18,Kabupaten Pangandaran,Kabupaten,Zona 1,2351250,District_UMK_2026,6.54,15706,22.18,149.7,High
+32,Jawa Barat,32.71,Kota Bogor,Kota,Zona 1,5437203,District_UMK_2026,6.54,15706,9.59,346.2,Moderate
+32,Jawa Barat,32.72,Kota Sukabumi,Kota,Zona 1,3192807,District_UMK_2026,6.54,15706,16.33,203.3,High
+32,Jawa Barat,32.73,Kota Bandung,Kota,Zona 1,4737678,District_UMK_2026,6.54,15706,11.01,301.6,Moderate
+32,Jawa Barat,32.74,Kota Cirebon,Kota,Zona 1,2878646,District_UMK_2026,6.54,15706,18.11,183.3,High
+32,Jawa Barat,32.75,Kota Bekasi,Kota,Zona 1,5999443,District_UMK_2026,6.54,15706,8.69,382.0,Moderate
+32,Jawa Barat,32.76,Kota Depok,Kota,Zona 1,5522662,District_UMK_2026,6.54,15706,9.44,351.6,Moderate
+32,Jawa Barat,32.77,Kota Cimahi,Kota,Zona 1,4090568,District_UMK_2026,6.54,15706,12.75,260.4,High
+32,Jawa Barat,32.78,Kota Tasikmalaya,Kota,Zona 1,2980336,District_UMK_2026,6.54,15706,17.5,189.8,High
+32,Jawa Barat,32.79,Kota Banjar,Kota,Zona 1,2361241,District_UMK_2026,6.54,15706,22.08,150.3,High
+33,Jawa Tengah,33.01,Kabupaten Cilacap,Kabupaten,Zona 1,2773184,District_UMK_2026,9.21,15706,18.8,176.6,High
+33,Jawa Tengah,33.02,Kabupaten Banyumas,Kabupaten,Zona 1,2474598,District_UMK_2026,9.21,15706,21.07,157.6,High
+33,Jawa Tengah,33.03,Kabupaten Purbalingga,Kabupaten,Zona 1,2474721,District_UMK_2026,9.21,15706,21.07,157.6,High
+33,Jawa Tengah,33.04,Kabupaten Banjarnegara,Kabupaten,Zona 1,2327813,District_UMK_2026,9.21,15706,22.4,148.2,High
+33,Jawa Tengah,33.05,Kabupaten Kebumen,Kabupaten,Zona 1,2400000,District_UMK_2026,9.21,15706,21.73,152.8,High
+33,Jawa Tengah,33.06,Kabupaten Purworejo,Kabupaten,Zona 1,2401961,District_UMK_2026,9.21,15706,21.71,152.9,High
+33,Jawa Tengah,33.07,Kabupaten Wonosobo,Kabupaten,Zona 1,2455038,District_UMK_2026,9.21,15706,21.24,156.3,High
+33,Jawa Tengah,33.08,Kabupaten Magelang,Kabupaten,Zona 1,2607790,District_UMK_2026,9.21,15706,20.0,166.0,High
+33,Jawa Tengah,33.09,Kabupaten Boyolali,Kabupaten,Zona 1,2537949,District_UMK_2026,9.21,15706,20.55,161.6,High
+33,Jawa Tengah,33.10,Kabupaten Klaten,Kabupaten,Zona 1,2538691,District_UMK_2026,9.21,15706,20.54,161.6,High
+33,Jawa Tengah,33.11,Kabupaten Sukoharjo,Kabupaten,Zona 1,2500000,District_UMK_2026,9.21,15706,20.86,159.2,High
+33,Jawa Tengah,33.12,Kabupaten Wonogiri,Kabupaten,Zona 1,2335126,District_UMK_2026,9.21,15706,22.33,148.7,High
+33,Jawa Tengah,33.13,Kabupaten Karanganyar,Kabupaten,Zona 1,2592154,District_UMK_2026,9.21,15706,20.12,165.0,High
+33,Jawa Tengah,33.14,Kabupaten Sragen,Kabupaten,Zona 1,2337700,District_UMK_2026,9.21,15706,22.31,148.8,High
+33,Jawa Tengah,33.15,Kabupaten Grobogan,Kabupaten,Zona 1,2399186,District_UMK_2026,9.21,15706,21.73,152.8,High
+33,Jawa Tengah,33.16,Kabupaten Blora,Kabupaten,Zona 1,2345695,District_UMK_2026,9.21,15706,22.23,149.4,High
+33,Jawa Tengah,33.17,Kabupaten Rembang,Kabupaten,Zona 1,2386305,District_UMK_2026,9.21,15706,21.85,151.9,High
+33,Jawa Tengah,33.18,Kabupaten Pati,Kabupaten,Zona 1,2485000,District_UMK_2026,9.21,15706,20.98,158.2,High
+33,Jawa Tengah,33.19,Kabupaten Kudus,Kabupaten,Zona 1,2818585,District_UMK_2026,9.21,15706,18.5,179.5,High
+33,Jawa Tengah,33.20,Kabupaten Jepara,Kabupaten,Zona 1,2756501,District_UMK_2026,9.21,15706,18.92,175.5,High
+33,Jawa Tengah,33.21,Kabupaten Demak,Kabupaten,Zona 1,3122805,District_UMK_2026,9.21,15706,16.7,198.8,High
+33,Jawa Tengah,33.22,Kabupaten Semarang,Kabupaten,Zona 1,2940088,District_UMK_2026,9.21,15706,17.74,187.2,High
+33,Jawa Tengah,33.23,Kabupaten Temanggung,Kabupaten,Zona 1,2397000,District_UMK_2026,9.21,15706,21.75,152.6,High
+33,Jawa Tengah,33.24,Kabupaten Kendal,Kabupaten,Zona 1,2992994,District_UMK_2026,9.21,15706,17.42,190.6,High
+33,Jawa Tengah,33.25,Kabupaten Batang,Kabupaten,Zona 1,2708520,District_UMK_2026,9.21,15706,19.25,172.5,High
+33,Jawa Tengah,33.26,Kabupaten Pekalongan,Kabupaten,Zona 1,2633700,District_UMK_2026,9.21,15706,19.8,167.7,High
+33,Jawa Tengah,33.27,Kabupaten Pemalang,Kabupaten,Zona 1,2433254,District_UMK_2026,9.21,15706,21.43,154.9,High
+33,Jawa Tengah,33.28,Kabupaten Tegal,Kabupaten,Zona 1,2484162,District_UMK_2026,9.21,15706,20.99,158.2,High
+33,Jawa Tengah,33.29,Kabupaten Brebes,Kabupaten,Zona 1,2400350,District_UMK_2026,9.21,15706,21.72,152.8,High
+33,Jawa Tengah,33.71,Kota Magelang,Kota,Zona 1,2429285,District_UMK_2026,9.21,15706,21.46,154.7,High
+33,Jawa Tengah,33.72,Kota Surakarta,Kota,Zona 1,2570000,District_UMK_2026,9.21,15706,20.29,163.6,High
+33,Jawa Tengah,33.73,Kota Salatiga,Kota,Zona 1,2698273,District_UMK_2026,9.21,15706,19.32,171.8,High
+33,Jawa Tengah,33.74,Kota Semarang,Kota,Zona 1,3701709,District_UMK_2026,9.21,15706,14.09,235.7,High
+33,Jawa Tengah,33.75,Kota Pekalongan,Kota,Zona 1,2700926,District_UMK_2026,9.21,15706,19.31,172.0,High
+33,Jawa Tengah,33.76,Kota Tegal,Kota,Zona 1,2526510,District_UMK_2026,9.21,15706,20.64,160.9,High
+34,DI Yogyakarta,34.01,Kabupaten Kulon Progo,Kabupaten,Zona 1,2504520,District_UMK_2026,9.7,15706,20.82,159.5,High
+34,DI Yogyakarta,34.02,Kabupaten Bantul,Kabupaten,Zona 1,2509001,District_UMK_2026,9.7,15706,20.78,159.7,High
+34,DI Yogyakarta,34.03,Kabupaten Gunungkidul,Kabupaten,Zona 1,2468378,District_UMK_2026,9.7,15706,21.12,157.2,High
+34,DI Yogyakarta,34.04,Kabupaten Sleman,Kabupaten,Zona 1,2624387,District_UMK_2026,9.7,15706,19.87,167.1,High
+34,DI Yogyakarta,34.71,Kota Yogyakarta,Kota,Zona 1,2827593,District_UMK_2026,9.7,15706,18.44,180.0,High
+35,Jawa Timur,35.01,Kabupaten Pacitan,Kabupaten,Zona 1,2514892,District_UMK_2026,9.06,15706,20.73,160.1,High
+35,Jawa Timur,35.02,Kabupaten Ponorogo,Kabupaten,Zona 1,2549876,District_UMK_2026,9.06,15706,20.45,162.4,High
+35,Jawa Timur,35.03,Kabupaten Trenggalek,Kabupaten,Zona 1,2530313,District_UMK_2026,9.06,15706,20.61,161.1,High
+35,Jawa Timur,35.04,Kabupaten Tulungagung,Kabupaten,Zona 1,2628190,District_UMK_2026,9.06,15706,19.84,167.3,High
+35,Jawa Timur,35.05,Kabupaten Blitar,Kabupaten,Zona 1,2567744,District_UMK_2026,9.06,15706,20.31,163.5,High
+35,Jawa Timur,35.06,Kabupaten Kediri,Kabupaten,Zona 1,2651603,District_UMK_2026,9.06,15706,19.67,168.8,High
+35,Jawa Timur,35.07,Kabupaten Malang,Kabupaten,Zona 1,3802862,District_UMK_2026,9.06,15706,13.71,242.1,High
+35,Jawa Timur,35.08,Kabupaten Lumajang,Kabupaten,Zona 1,2578320,District_UMK_2026,9.06,15706,20.22,164.2,High
+35,Jawa Timur,35.09,Kabupaten Jember,Kabupaten,Zona 1,3012197,District_UMK_2026,9.06,15706,17.31,191.8,High
+35,Jawa Timur,35.10,Kabupaten Banyuwangi,Kabupaten,Zona 1,2989145,District_UMK_2026,9.06,15706,17.44,190.3,High
+35,Jawa Timur,35.11,Kabupaten Bondowoso,Kabupaten,Zona 1,2496886,District_UMK_2026,9.06,15706,20.88,159.0,High
+35,Jawa Timur,35.12,Kabupaten Situbondo,Kabupaten,Zona 1,2483960,District_UMK_2026,9.06,15706,20.99,158.2,High
+35,Jawa Timur,35.13,Kabupaten Probolinggo,Kabupaten,Zona 1,3164526,District_UMK_2026,9.06,15706,16.48,201.5,High
+35,Jawa Timur,35.14,Kabupaten Pasuruan,Kabupaten,Zona 1,5187681,District_UMK_2026,9.06,15706,10.05,330.3,Moderate
+35,Jawa Timur,35.15,Kabupaten Sidoarjo,Kabupaten,Zona 1,5191541,District_UMK_2026,9.06,15706,10.04,330.5,Moderate
+35,Jawa Timur,35.16,Kabupaten Mojokerto,Kabupaten,Zona 1,5176101,District_UMK_2026,9.06,15706,10.07,329.6,Moderate
+35,Jawa Timur,35.17,Kabupaten Jombang,Kabupaten,Zona 1,3320770,District_UMK_2026,9.06,15706,15.7,211.4,High
+35,Jawa Timur,35.18,Kabupaten Nganjuk,Kabupaten,Zona 1,2564627,District_UMK_2026,9.06,15706,20.33,163.3,High
+35,Jawa Timur,35.19,Kabupaten Madiun,Kabupaten,Zona 1,2553221,District_UMK_2026,9.06,15706,20.42,162.6,High
+35,Jawa Timur,35.20,Kabupaten Magetan,Kabupaten,Zona 1,2553866,District_UMK_2026,9.06,15706,20.42,162.6,High
+35,Jawa Timur,35.21,Kabupaten Ngawi,Kabupaten,Zona 1,2556815,District_UMK_2026,9.06,15706,20.39,162.8,High
+35,Jawa Timur,35.22,Kabupaten Bojonegoro,Kabupaten,Zona 1,2685983,District_UMK_2026,9.06,15706,19.41,171.0,High
+35,Jawa Timur,35.23,Kabupaten Tuban,Kabupaten,Zona 1,3229092,District_UMK_2026,9.06,15706,16.15,205.6,High
+35,Jawa Timur,35.24,Kabupaten Lamongan,Kabupaten,Zona 1,3196328,District_UMK_2026,9.06,15706,16.31,203.5,High
+35,Jawa Timur,35.25,Kabupaten Gresik,Kabupaten,Zona 1,5195401,District_UMK_2026,9.06,15706,10.04,330.8,Moderate
+35,Jawa Timur,35.26,Kabupaten Bangkalan,Kabupaten,Zona 1,2550274,District_UMK_2026,9.06,15706,20.45,162.4,High
+35,Jawa Timur,35.27,Kabupaten Sampang,Kabupaten,Zona 1,2484443,District_UMK_2026,9.06,15706,20.99,158.2,High
+35,Jawa Timur,35.28,Kabupaten Pamekasan,Kabupaten,Zona 1,2528004,District_UMK_2026,9.06,15706,20.63,161.0,High
+35,Jawa Timur,35.29,Kabupaten Sumenep,Kabupaten,Zona 1,2553688,District_UMK_2026,9.06,15706,20.42,162.6,High
+35,Jawa Timur,35.71,Kota Kediri,Kota,Zona 1,2742806,District_UMK_2026,9.06,15706,19.01,174.6,High
+35,Jawa Timur,35.72,Kota Blitar,Kota,Zona 1,2639518,District_UMK_2026,9.06,15706,19.76,168.1,High
+35,Jawa Timur,35.73,Kota Malang,Kota,Zona 1,3736101,District_UMK_2026,9.06,15706,13.96,237.9,High
+35,Jawa Timur,35.74,Kota Probolinggo,Kota,Zona 1,3045172,District_UMK_2026,9.06,15706,17.12,193.9,High
+35,Jawa Timur,35.75,Kota Pasuruan,Kota,Zona 1,3555301,District_UMK_2026,9.06,15706,14.67,226.4,High
+35,Jawa Timur,35.76,Kota Mojokerto,Kota,Zona 1,3208556,District_UMK_2026,9.06,15706,16.25,204.3,High
+35,Jawa Timur,35.77,Kota Madiun,Kota,Zona 1,2588794,District_UMK_2026,9.06,15706,20.14,164.8,High
+35,Jawa Timur,35.78,Kota Surabaya,Kota,Zona 1,5288796,District_UMK_2026,9.06,15706,9.86,336.7,Moderate
+35,Jawa Timur,35.79,Kota Batu,Kota,Zona 1,3562484,District_UMK_2026,9.06,15706,14.64,226.8,High
+36,Banten,36.01,Kabupaten Pandeglang,Kabupaten,Zona 1,3360078,District_UMK_2026,5.38,15706,15.52,213.9,Moderate
+36,Banten,36.02,Kabupaten Lebak,Kabupaten,Zona 1,3330011,District_UMK_2026,5.38,15706,15.66,212.0,Moderate
+36,Banten,36.03,Kabupaten Tangerang,Kabupaten,Zona 1,5210377,District_UMK_2026,5.38,15706,10.01,331.7,Moderate
+36,Banten,36.04,Kabupaten Serang,Kabupaten,Zona 1,5178521,District_UMK_2026,5.38,15706,10.07,329.7,Moderate
+36,Banten,36.71,Kota Tangerang,Kota,Zona 1,5399406,District_UMK_2026,5.38,15706,9.66,343.8,Moderate
+36,Banten,36.72,Kota Cilegon,Kota,Zona 1,5469923,District_UMK_2026,5.38,15706,9.53,348.3,Moderate
+36,Banten,36.73,Kota Serang,Kota,Zona 1,4665928,District_UMK_2026,5.38,15706,11.18,297.1,Moderate
+36,Banten,36.74,Kota Tangerang Selatan,Kota,Zona 1,5247870,District_UMK_2026,5.38,15706,9.94,334.1,Moderate
+51,Bali,51.01,Kabupaten Jembrana,Kabupaten,Zona 1,3207459,Provincial_UMP_2026,3.44,15706,16.26,204.2,Moderate
+51,Bali,51.02,Kabupaten Tabanan,Kabupaten,Zona 1,3207459,Provincial_UMP_2026,3.44,15706,16.26,204.2,Moderate
+51,Bali,51.03,Kabupaten Badung,Kabupaten,Zona 1,3207459,Provincial_UMP_2026,3.44,15706,16.26,204.2,Moderate
+51,Bali,51.04,Kabupaten Gianyar,Kabupaten,Zona 1,3207459,Provincial_UMP_2026,3.44,15706,16.26,204.2,Moderate
+51,Bali,51.05,Kabupaten Klungkung,Kabupaten,Zona 1,3207459,Provincial_UMP_2026,3.44,15706,16.26,204.2,Moderate
+51,Bali,51.06,Kabupaten Bangli,Kabupaten,Zona 1,3207459,Provincial_UMP_2026,3.44,15706,16.26,204.2,Moderate
+51,Bali,51.07,Kabupaten Karangasem,Kabupaten,Zona 1,3207459,Provincial_UMP_2026,3.44,15706,16.26,204.2,Moderate
+51,Bali,51.08,Kabupaten Buleleng,Kabupaten,Zona 1,3207459,Provincial_UMP_2026,3.44,15706,16.26,204.2,Moderate
+51,Bali,51.71,Kota Denpasar,Kota,Zona 1,3207459,Provincial_UMP_2026,3.44,15706,16.26,204.2,Moderate
+52,Nusa Tenggara Barat,52.01,Kabupaten Lombok Barat,Kabupaten,Zona 1,2673861,Provincial_UMP_2026,11.17,15706,19.5,170.2,High
+52,Nusa Tenggara Barat,52.02,Kabupaten Lombok Tengah,Kabupaten,Zona 1,2673861,Provincial_UMP_2026,11.17,15706,19.5,170.2,High
+52,Nusa Tenggara Barat,52.03,Kabupaten Lombok Timur,Kabupaten,Zona 1,2673861,Provincial_UMP_2026,11.17,15706,19.5,170.2,High
+52,Nusa Tenggara Barat,52.04,Kabupaten Sumbawa,Kabupaten,Zona 1,2673861,Provincial_UMP_2026,11.17,15706,19.5,170.2,High
+52,Nusa Tenggara Barat,52.05,Kabupaten Dompu,Kabupaten,Zona 1,2673861,Provincial_UMP_2026,11.17,15706,19.5,170.2,High
+52,Nusa Tenggara Barat,52.06,Kabupaten Bima,Kabupaten,Zona 1,2673861,Provincial_UMP_2026,11.17,15706,19.5,170.2,High
+52,Nusa Tenggara Barat,52.07,Kabupaten Sumbawa Barat,Kabupaten,Zona 1,2673861,Provincial_UMP_2026,11.17,15706,19.5,170.2,High
+52,Nusa Tenggara Barat,52.08,Kabupaten Lombok Utara,Kabupaten,Zona 1,2673861,Provincial_UMP_2026,11.17,15706,19.5,170.2,High
+52,Nusa Tenggara Barat,52.71,Kota Mataram,Kota,Zona 1,2673861,Provincial_UMP_2026,11.17,15706,19.5,170.2,High
+52,Nusa Tenggara Barat,52.72,Kota Bima,Kota,Zona 1,2673861,Provincial_UMP_2026,11.17,15706,19.5,170.2,High
+53,Nusa Tenggara Timur,53.01,Kabupaten Kupang,Kabupaten,Zona 2,2455898,Provincial_UMP_2026,17.52,15706,21.23,156.4,Critical
+53,Nusa Tenggara Timur,53.02,Kabupaten Timor Tengah Selatan,Kabupaten,Zona 2,2455898,Provincial_UMP_2026,17.52,15706,21.23,156.4,Critical
+53,Nusa Tenggara Timur,53.03,Kabupaten Timor Tengah Utara,Kabupaten,Zona 2,2455898,Provincial_UMP_2026,17.52,15706,21.23,156.4,Critical
+53,Nusa Tenggara Timur,53.04,Kabupaten Belu,Kabupaten,Zona 2,2455898,Provincial_UMP_2026,17.52,15706,21.23,156.4,Critical
+53,Nusa Tenggara Timur,53.05,Kabupaten Alor,Kabupaten,Zona 2,2455898,Provincial_UMP_2026,17.52,15706,21.23,156.4,Critical
+53,Nusa Tenggara Timur,53.06,Kabupaten Flores Timur,Kabupaten,Zona 2,2455898,Provincial_UMP_2026,17.52,15706,21.23,156.4,Critical
+53,Nusa Tenggara Timur,53.07,Kabupaten Sikka,Kabupaten,Zona 2,2455898,Provincial_UMP_2026,17.52,15706,21.23,156.4,Critical
+53,Nusa Tenggara Timur,53.08,Kabupaten Ende,Kabupaten,Zona 2,2455898,Provincial_UMP_2026,17.52,15706,21.23,156.4,Critical
+53,Nusa Tenggara Timur,53.09,Kabupaten Ngada,Kabupaten,Zona 2,2455898,Provincial_UMP_2026,17.52,15706,21.23,156.4,Critical
+53,Nusa Tenggara Timur,53.10,Kabupaten Manggarai,Kabupaten,Zona 2,2455898,Provincial_UMP_2026,17.52,15706,21.23,156.4,Critical
+53,Nusa Tenggara Timur,53.11,Kabupaten Sumba Timur,Kabupaten,Zona 2,2455898,Provincial_UMP_2026,17.52,15706,21.23,156.4,Critical
+53,Nusa Tenggara Timur,53.12,Kabupaten Sumba Barat,Kabupaten,Zona 2,2455898,Provincial_UMP_2026,17.52,15706,21.23,156.4,Critical
+53,Nusa Tenggara Timur,53.13,Kabupaten Lembata,Kabupaten,Zona 2,2455898,Provincial_UMP_2026,17.52,15706,21.23,156.4,Critical
+53,Nusa Tenggara Timur,53.14,Kabupaten Rote Ndao,Kabupaten,Zona 2,2455898,Provincial_UMP_2026,17.52,15706,21.23,156.4,Critical
+53,Nusa Tenggara Timur,53.15,Kabupaten Manggarai Barat,Kabupaten,Zona 2,2455898,Provincial_UMP_2026,17.52,15706,21.23,156.4,Critical
+53,Nusa Tenggara Timur,53.16,Kabupaten Nagekeo,Kabupaten,Zona 2,2455898,Provincial_UMP_2026,17.52,15706,21.23,156.4,Critical
+53,Nusa Tenggara Timur,53.17,Kabupaten Sumba Tengah,Kabupaten,Zona 2,2455898,Provincial_UMP_2026,17.52,15706,21.23,156.4,Critical
+53,Nusa Tenggara Timur,53.18,Kabupaten Sumba Barat Daya,Kabupaten,Zona 2,2455898,Provincial_UMP_2026,17.52,15706,21.23,156.4,Critical
+53,Nusa Tenggara Timur,53.19,Kabupaten Manggarai Timur,Kabupaten,Zona 2,2455898,Provincial_UMP_2026,17.52,15706,21.23,156.4,Critical
+53,Nusa Tenggara Timur,53.20,Kabupaten Sabu Raijua,Kabupaten,Zona 2,2455898,Provincial_UMP_2026,17.52,15706,21.23,156.4,Critical
+53,Nusa Tenggara Timur,53.21,Kabupaten Malaka,Kabupaten,Zona 2,2455898,Provincial_UMP_2026,17.52,15706,21.23,156.4,Critical
+53,Nusa Tenggara Timur,53.71,Kota Kupang,Kota,Zona 2,2455898,Provincial_UMP_2026,17.52,15706,21.23,156.4,Critical
+61,Kalimantan Barat,61.01,Kabupaten Sambas,Kabupaten,Zona 2,3054552,Provincial_UMP_2026,5.78,15706,17.07,194.5,Moderate
+61,Kalimantan Barat,61.02,Kabupaten Mempawah,Kabupaten,Zona 2,3054552,Provincial_UMP_2026,5.78,15706,17.07,194.5,Moderate
+61,Kalimantan Barat,61.03,Kabupaten Sanggau,Kabupaten,Zona 2,3054552,Provincial_UMP_2026,5.78,15706,17.07,194.5,Moderate
+61,Kalimantan Barat,61.04,Kabupaten Ketapang,Kabupaten,Zona 2,3054552,Provincial_UMP_2026,5.78,15706,17.07,194.5,Moderate
+61,Kalimantan Barat,61.05,Kabupaten Sintang,Kabupaten,Zona 2,3054552,Provincial_UMP_2026,5.78,15706,17.07,194.5,Moderate
+61,Kalimantan Barat,61.06,Kabupaten Kapuas Hulu,Kabupaten,Zona 2,3054552,Provincial_UMP_2026,5.78,15706,17.07,194.5,Moderate
+61,Kalimantan Barat,61.07,Kabupaten Bengkayang,Kabupaten,Zona 2,3054552,Provincial_UMP_2026,5.78,15706,17.07,194.5,Moderate
+61,Kalimantan Barat,61.08,Kabupaten Landak,Kabupaten,Zona 2,3054552,Provincial_UMP_2026,5.78,15706,17.07,194.5,Moderate
+61,Kalimantan Barat,61.09,Kabupaten Sekadau,Kabupaten,Zona 2,3054552,Provincial_UMP_2026,5.78,15706,17.07,194.5,Moderate
+61,Kalimantan Barat,61.10,Kabupaten Melawi,Kabupaten,Zona 2,3054552,Provincial_UMP_2026,5.78,15706,17.07,194.5,Moderate
+61,Kalimantan Barat,61.11,Kabupaten Kayong Utara,Kabupaten,Zona 2,3054552,Provincial_UMP_2026,5.78,15706,17.07,194.5,Moderate
+61,Kalimantan Barat,61.12,Kabupaten Kubu Raya,Kabupaten,Zona 2,3054552,Provincial_UMP_2026,5.78,15706,17.07,194.5,Moderate
+61,Kalimantan Barat,61.71,Kota Pontianak,Kota,Zona 2,3054552,Provincial_UMP_2026,5.78,15706,17.07,194.5,Moderate
+61,Kalimantan Barat,61.72,Kota Singkawang,Kota,Zona 2,3054552,Provincial_UMP_2026,5.78,15706,17.07,194.5,Moderate
+62,Kalimantan Tengah,62.01,Kabupaten Kotawaringin Barat,Kabupaten,Zona 2,3686138,Provincial_UMP_2026,5.09,15706,14.15,234.7,Moderate
+62,Kalimantan Tengah,62.02,Kabupaten Kotawaringin Timur,Kabupaten,Zona 2,3686138,Provincial_UMP_2026,5.09,15706,14.15,234.7,Moderate
+62,Kalimantan Tengah,62.03,Kabupaten Kapuas,Kabupaten,Zona 2,3686138,Provincial_UMP_2026,5.09,15706,14.15,234.7,Moderate
+62,Kalimantan Tengah,62.04,Kabupaten Barito Selatan,Kabupaten,Zona 2,3686138,Provincial_UMP_2026,5.09,15706,14.15,234.7,Moderate
+62,Kalimantan Tengah,62.05,Kabupaten Barito Utara,Kabupaten,Zona 2,3686138,Provincial_UMP_2026,5.09,15706,14.15,234.7,Moderate
+62,Kalimantan Tengah,62.06,Kabupaten Katingan,Kabupaten,Zona 2,3686138,Provincial_UMP_2026,5.09,15706,14.15,234.7,Moderate
+62,Kalimantan Tengah,62.07,Kabupaten Seruyan,Kabupaten,Zona 2,3686138,Provincial_UMP_2026,5.09,15706,14.15,234.7,Moderate
+62,Kalimantan Tengah,62.08,Kabupaten Sukamara,Kabupaten,Zona 2,3686138,Provincial_UMP_2026,5.09,15706,14.15,234.7,Moderate
+62,Kalimantan Tengah,62.09,Kabupaten Lamandau,Kabupaten,Zona 2,3686138,Provincial_UMP_2026,5.09,15706,14.15,234.7,Moderate
+62,Kalimantan Tengah,62.10,Kabupaten Gunung Mas,Kabupaten,Zona 2,3686138,Provincial_UMP_2026,5.09,15706,14.15,234.7,Moderate
+62,Kalimantan Tengah,62.11,Kabupaten Pulang Pisau,Kabupaten,Zona 2,3686138,Provincial_UMP_2026,5.09,15706,14.15,234.7,Moderate
+62,Kalimantan Tengah,62.12,Kabupaten Murung Raya,Kabupaten,Zona 2,3686138,Provincial_UMP_2026,5.09,15706,14.15,234.7,Moderate
+62,Kalimantan Tengah,62.13,Kabupaten Barito Timur,Kabupaten,Zona 2,3686138,Provincial_UMP_2026,5.09,15706,14.15,234.7,Moderate
+62,Kalimantan Tengah,62.71,Kota Palangkaraya,Kota,Zona 2,3686138,Provincial_UMP_2026,5.09,15706,14.15,234.7,Moderate
+63,Kalimantan Selatan,63.01,Kabupaten Tanah Laut,Kabupaten,Zona 2,3725000,Provincial_UMP_2026,3.63,15706,14.0,237.2,Moderate
+63,Kalimantan Selatan,63.02,Kabupaten Kotabaru,Kabupaten,Zona 2,3725000,Provincial_UMP_2026,3.63,15706,14.0,237.2,Moderate
+63,Kalimantan Selatan,63.03,Kabupaten Banjar,Kabupaten,Zona 2,3725000,Provincial_UMP_2026,3.63,15706,14.0,237.2,Moderate
+63,Kalimantan Selatan,63.04,Kabupaten Barito Kuala,Kabupaten,Zona 2,3725000,Provincial_UMP_2026,3.63,15706,14.0,237.2,Moderate
+63,Kalimantan Selatan,63.05,Kabupaten Tapin,Kabupaten,Zona 2,3725000,Provincial_UMP_2026,3.63,15706,14.0,237.2,Moderate
+63,Kalimantan Selatan,63.06,Kabupaten Hulu Sungai Selatan,Kabupaten,Zona 2,3725000,Provincial_UMP_2026,3.63,15706,14.0,237.2,Moderate
+63,Kalimantan Selatan,63.07,Kabupaten Hulu Sungai Tengah,Kabupaten,Zona 2,3725000,Provincial_UMP_2026,3.63,15706,14.0,237.2,Moderate
+63,Kalimantan Selatan,63.08,Kabupaten Hulu Sungai Utara,Kabupaten,Zona 2,3725000,Provincial_UMP_2026,3.63,15706,14.0,237.2,Moderate
+63,Kalimantan Selatan,63.09,Kabupaten Tabalong,Kabupaten,Zona 2,3725000,Provincial_UMP_2026,3.63,15706,14.0,237.2,Moderate
+63,Kalimantan Selatan,63.10,Kabupaten Tanah Bumbu,Kabupaten,Zona 2,3725000,Provincial_UMP_2026,3.63,15706,14.0,237.2,Moderate
+63,Kalimantan Selatan,63.11,Kabupaten Balangan,Kabupaten,Zona 2,3725000,Provincial_UMP_2026,3.63,15706,14.0,237.2,Moderate
+63,Kalimantan Selatan,63.71,Kota Banjarmasin,Kota,Zona 2,3725000,Provincial_UMP_2026,3.63,15706,14.0,237.2,Moderate
+63,Kalimantan Selatan,63.72,Kota Banjarbaru,Kota,Zona 2,3725000,Provincial_UMP_2026,3.63,15706,14.0,237.2,Moderate
+64,Kalimantan Timur,64.01,Kabupaten Paser,Kabupaten,Zona 2,3762431,Provincial_UMP_2026,5.14,15706,13.86,239.6,Moderate
+64,Kalimantan Timur,64.02,Kabupaten Kutai Kartanegara,Kabupaten,Zona 2,3762431,Provincial_UMP_2026,5.14,15706,13.86,239.6,Moderate
+64,Kalimantan Timur,64.03,Kabupaten Berau,Kabupaten,Zona 2,3762431,Provincial_UMP_2026,5.14,15706,13.86,239.6,Moderate
+64,Kalimantan Timur,64.07,Kabupaten Kutai Barat,Kabupaten,Zona 2,3762431,Provincial_UMP_2026,5.14,15706,13.86,239.6,Moderate
+64,Kalimantan Timur,64.08,Kabupaten Kutai Timur,Kabupaten,Zona 2,3762431,Provincial_UMP_2026,5.14,15706,13.86,239.6,Moderate
+64,Kalimantan Timur,64.09,Kabupaten Penajam Paser Utara,Kabupaten,Zona 2,3762431,Provincial_UMP_2026,5.14,15706,13.86,239.6,Moderate
+64,Kalimantan Timur,64.11,Kabupaten Mahakam Ulu,Kabupaten,Zona 2,3762431,Provincial_UMP_2026,5.14,15706,13.86,239.6,Moderate
+64,Kalimantan Timur,64.71,Kota Balikpapan,Kota,Zona 2,3762431,Provincial_UMP_2026,5.14,15706,13.86,239.6,Moderate
+64,Kalimantan Timur,64.72,Kota Samarinda,Kota,Zona 2,3762431,Provincial_UMP_2026,5.14,15706,13.86,239.6,Moderate
+64,Kalimantan Timur,64.74,Kota Bontang,Kota,Zona 2,3762431,Provincial_UMP_2026,5.14,15706,13.86,239.6,Moderate
+65,Kalimantan Utara,65.01,Kabupaten Bulungan,Kabupaten,Zona 2,3775243,Provincial_UMP_2026,5.18,15706,13.81,240.4,Moderate
+65,Kalimantan Utara,65.02,Kabupaten Malinau,Kabupaten,Zona 2,3775243,Provincial_UMP_2026,5.18,15706,13.81,240.4,Moderate
+65,Kalimantan Utara,65.03,Kabupaten Nunukan,Kabupaten,Zona 2,3775243,Provincial_UMP_2026,5.18,15706,13.81,240.4,Moderate
+65,Kalimantan Utara,65.04,Kabupaten Tana Tidung,Kabupaten,Zona 2,3775243,Provincial_UMP_2026,5.18,15706,13.81,240.4,Moderate
+65,Kalimantan Utara,65.71,Kota Tarakan,Kota,Zona 2,3775243,Provincial_UMP_2026,5.18,15706,13.81,240.4,Moderate
+71,Sulawesi Utara,71.01,Kabupaten Bolaang Mongondow,Kabupaten,Zona 1,4002630,Provincial_UMP_2026,6.32,15706,13.03,254.8,Moderate
+71,Sulawesi Utara,71.02,Kabupaten Minahasa,Kabupaten,Zona 1,4002630,Provincial_UMP_2026,6.32,15706,13.03,254.8,Moderate
+71,Sulawesi Utara,71.03,Kabupaten Kepulauan Sangihe,Kabupaten,Zona 1,4002630,Provincial_UMP_2026,6.32,15706,13.03,254.8,Moderate
+71,Sulawesi Utara,71.04,Kabupaten Kepulauan Talaud,Kabupaten,Zona 1,4002630,Provincial_UMP_2026,6.32,15706,13.03,254.8,Moderate
+71,Sulawesi Utara,71.05,Kabupaten Minahasa Selatan,Kabupaten,Zona 1,4002630,Provincial_UMP_2026,6.32,15706,13.03,254.8,Moderate
+71,Sulawesi Utara,71.06,Kabupaten Minahasa Utara,Kabupaten,Zona 1,4002630,Provincial_UMP_2026,6.32,15706,13.03,254.8,Moderate
+71,Sulawesi Utara,71.07,Kabupaten Minahasa Tenggara,Kabupaten,Zona 1,4002630,Provincial_UMP_2026,6.32,15706,13.03,254.8,Moderate
+71,Sulawesi Utara,71.08,Kabupaten Bolaang Mongondow Utara,Kabupaten,Zona 1,4002630,Provincial_UMP_2026,6.32,15706,13.03,254.8,Moderate
+71,Sulawesi Utara,71.09,Kabupaten Kep. Siau Tagulandang Biaro,Kabupaten,Zona 1,4002630,Provincial_UMP_2026,6.32,15706,13.03,254.8,Moderate
+71,Sulawesi Utara,71.10,Kabupaten Bolaang Mongondow Timur,Kabupaten,Zona 1,4002630,Provincial_UMP_2026,6.32,15706,13.03,254.8,Moderate
+71,Sulawesi Utara,71.11,Kabupaten Bolaang Mongondow Selatan,Kabupaten,Zona 1,4002630,Provincial_UMP_2026,6.32,15706,13.03,254.8,Moderate
+71,Sulawesi Utara,71.71,Kota Manado,Kota,Zona 1,4002630,Provincial_UMP_2026,6.32,15706,13.03,254.8,Moderate
+71,Sulawesi Utara,71.72,Kota Bitung,Kota,Zona 1,4002630,Provincial_UMP_2026,6.32,15706,13.03,254.8,Moderate
+71,Sulawesi Utara,71.73,Kota Tomohon,Kota,Zona 1,4002630,Provincial_UMP_2026,6.32,15706,13.03,254.8,Moderate
+71,Sulawesi Utara,71.74,Kota Kotamobagu,Kota,Zona 1,4002630,Provincial_UMP_2026,6.32,15706,13.03,254.8,Moderate
+72,Sulawesi Tengah,72.01,Kabupaten Banggai,Kabupaten,Zona 1,3179565,Provincial_UMP_2026,10.46,18200,19.0,174.7,High
+72,Sulawesi Tengah,72.02,Kabupaten Poso,Kabupaten,Zona 1,3179565,Provincial_UMP_2026,10.46,18200,19.0,174.7,High
+72,Sulawesi Tengah,72.03,Kabupaten Donggala,Kabupaten,Zona 1,3179565,Provincial_UMP_2026,10.46,18200,19.0,174.7,High
+72,Sulawesi Tengah,72.04,Kabupaten Toli-Toli,Kabupaten,Zona 1,3179565,Provincial_UMP_2026,10.46,18200,19.0,174.7,High
+72,Sulawesi Tengah,72.05,Kabupaten Buol,Kabupaten,Zona 1,3179565,Provincial_UMP_2026,10.46,18200,19.0,174.7,High
+72,Sulawesi Tengah,72.06,Kabupaten Morowali,Kabupaten,Zona 1,3179565,Provincial_UMP_2026,10.46,18200,19.0,174.7,High
+72,Sulawesi Tengah,72.07,Kabupaten Banggai Kepulauan,Kabupaten,Zona 1,3179565,Provincial_UMP_2026,10.46,18200,19.0,174.7,High
+72,Sulawesi Tengah,72.08,Kabupaten Parigi Moutong,Kabupaten,Zona 1,3179565,Provincial_UMP_2026,10.46,18200,19.0,174.7,High
+72,Sulawesi Tengah,72.09,Kabupaten Tojo Una Una,Kabupaten,Zona 1,3179565,Provincial_UMP_2026,10.46,18200,19.0,174.7,High
+72,Sulawesi Tengah,72.10,Kabupaten Sigi,Kabupaten,Zona 1,3179565,Provincial_UMP_2026,10.46,18200,19.0,174.7,High
+72,Sulawesi Tengah,72.11,Kabupaten Banggai Laut,Kabupaten,Zona 1,3179565,Provincial_UMP_2026,10.46,18200,19.0,174.7,High
+72,Sulawesi Tengah,72.12,Kabupaten Morowali Utara,Kabupaten,Zona 1,3179565,Provincial_UMP_2026,10.46,18200,19.0,174.7,High
+72,Sulawesi Tengah,72.71,Kota Palu,Kota,Zona 1,3179565,Provincial_UMP_2026,10.46,18200,19.0,174.7,High
+73,Sulawesi Selatan,73.01,Kabupaten Kepulauan Selayar,Kabupaten,Zona 1,3921088,Provincial_UMP_2026,7.24,15706,13.3,249.7,Moderate
+73,Sulawesi Selatan,73.02,Kabupaten Bulukumba,Kabupaten,Zona 1,3921088,Provincial_UMP_2026,7.24,15706,13.3,249.7,Moderate
+73,Sulawesi Selatan,73.03,Kabupaten Bantaeng,Kabupaten,Zona 1,3921088,Provincial_UMP_2026,7.24,15706,13.3,249.7,Moderate
+73,Sulawesi Selatan,73.04,Kabupaten Jeneponto,Kabupaten,Zona 1,3921088,Provincial_UMP_2026,7.24,15706,13.3,249.7,Moderate
+73,Sulawesi Selatan,73.05,Kabupaten Takalar,Kabupaten,Zona 1,3921088,Provincial_UMP_2026,7.24,15706,13.3,249.7,Moderate
+73,Sulawesi Selatan,73.06,Kabupaten Gowa,Kabupaten,Zona 1,3921088,Provincial_UMP_2026,7.24,15706,13.3,249.7,Moderate
+73,Sulawesi Selatan,73.07,Kabupaten Sinjai,Kabupaten,Zona 1,3921088,Provincial_UMP_2026,7.24,15706,13.3,249.7,Moderate
+73,Sulawesi Selatan,73.08,Kabupaten Bone,Kabupaten,Zona 1,3921088,Provincial_UMP_2026,7.24,15706,13.3,249.7,Moderate
+73,Sulawesi Selatan,73.09,Kabupaten Maros,Kabupaten,Zona 1,3921088,Provincial_UMP_2026,7.24,15706,13.3,249.7,Moderate
+73,Sulawesi Selatan,73.10,Kabupaten Pangkajene dan Kepulauan,Kabupaten,Zona 1,3921088,Provincial_UMP_2026,7.24,15706,13.3,249.7,Moderate
+73,Sulawesi Selatan,73.11,Kabupaten Barru,Kabupaten,Zona 1,3921088,Provincial_UMP_2026,7.24,15706,13.3,249.7,Moderate
+73,Sulawesi Selatan,73.12,Kabupaten Soppeng,Kabupaten,Zona 1,3921088,Provincial_UMP_2026,7.24,15706,13.3,249.7,Moderate
+73,Sulawesi Selatan,73.13,Kabupaten Wajo,Kabupaten,Zona 1,3921088,Provincial_UMP_2026,7.24,15706,13.3,249.7,Moderate
+73,Sulawesi Selatan,73.14,Kabupaten Sidenreng Rappang,Kabupaten,Zona 1,3921088,Provincial_UMP_2026,7.24,15706,13.3,249.7,Moderate
+73,Sulawesi Selatan,73.15,Kabupaten Pinrang,Kabupaten,Zona 1,3921088,Provincial_UMP_2026,7.24,15706,13.3,249.7,Moderate
+73,Sulawesi Selatan,73.16,Kabupaten Enrekang,Kabupaten,Zona 1,3921088,Provincial_UMP_2026,7.24,15706,13.3,249.7,Moderate
+73,Sulawesi Selatan,73.17,Kabupaten Luwu,Kabupaten,Zona 1,3921088,Provincial_UMP_2026,7.24,15706,13.3,249.7,Moderate
+73,Sulawesi Selatan,73.18,Kabupaten Tana Toraja,Kabupaten,Zona 1,3921088,Provincial_UMP_2026,7.24,15706,13.3,249.7,Moderate
+73,Sulawesi Selatan,73.22,Kabupaten Luwu Utara,Kabupaten,Zona 1,3921088,Provincial_UMP_2026,7.24,15706,13.3,249.7,Moderate
+73,Sulawesi Selatan,73.24,Kabupaten Luwu Timur,Kabupaten,Zona 1,3921088,Provincial_UMP_2026,7.24,15706,13.3,249.7,Moderate
+73,Sulawesi Selatan,73.26,Kabupaten Toraja Utara,Kabupaten,Zona 1,3921088,Provincial_UMP_2026,7.24,15706,13.3,249.7,Moderate
+73,Sulawesi Selatan,73.71,Kota Makassar,Kota,Zona 1,3921088,Provincial_UMP_2026,7.24,15706,13.3,249.7,Moderate
+73,Sulawesi Selatan,73.72,Kota Parepare,Kota,Zona 1,3921088,Provincial_UMP_2026,7.24,15706,13.3,249.7,Moderate
+73,Sulawesi Selatan,73.73,Kota Palopo,Kota,Zona 1,3921088,Provincial_UMP_2026,7.24,15706,13.3,249.7,Moderate
+74,Sulawesi Tenggara,74.01,Kabupaten Kolaka,Kabupaten,Zona 1,3306496,Provincial_UMP_2026,10.02,15706,15.77,210.5,High
+74,Sulawesi Tenggara,74.02,Kabupaten Konawe,Kabupaten,Zona 1,3306496,Provincial_UMP_2026,10.02,15706,15.77,210.5,High
+74,Sulawesi Tenggara,74.03,Kabupaten Muna,Kabupaten,Zona 1,3306496,Provincial_UMP_2026,10.02,15706,15.77,210.5,High
+74,Sulawesi Tenggara,74.04,Kabupaten Buton,Kabupaten,Zona 1,3306496,Provincial_UMP_2026,10.02,15706,15.77,210.5,High
+74,Sulawesi Tenggara,74.05,Kabupaten Konawe Selatan,Kabupaten,Zona 1,3306496,Provincial_UMP_2026,10.02,15706,15.77,210.5,High
+74,Sulawesi Tenggara,74.06,Kabupaten Bombana,Kabupaten,Zona 1,3306496,Provincial_UMP_2026,10.02,15706,15.77,210.5,High
+74,Sulawesi Tenggara,74.07,Kabupaten Wakatobi,Kabupaten,Zona 1,3306496,Provincial_UMP_2026,10.02,15706,15.77,210.5,High
+74,Sulawesi Tenggara,74.08,Kabupaten Kolaka Utara,Kabupaten,Zona 1,3306496,Provincial_UMP_2026,10.02,15706,15.77,210.5,High
+74,Sulawesi Tenggara,74.09,Kabupaten Konawe Utara,Kabupaten,Zona 1,3306496,Provincial_UMP_2026,10.02,15706,15.77,210.5,High
+74,Sulawesi Tenggara,74.10,Kabupaten Buton Utara,Kabupaten,Zona 1,3306496,Provincial_UMP_2026,10.02,15706,15.77,210.5,High
+74,Sulawesi Tenggara,74.11,Kabupaten Kolaka Timur,Kabupaten,Zona 1,3306496,Provincial_UMP_2026,10.02,15706,15.77,210.5,High
+74,Sulawesi Tenggara,74.12,Kabupaten Konawe Kepulauan,Kabupaten,Zona 1,3306496,Provincial_UMP_2026,10.02,15706,15.77,210.5,High
+74,Sulawesi Tenggara,74.13,Kabupaten Muna Barat,Kabupaten,Zona 1,3306496,Provincial_UMP_2026,10.02,15706,15.77,210.5,High
+74,Sulawesi Tenggara,74.14,Kabupaten Buton Tengah,Kabupaten,Zona 1,3306496,Provincial_UMP_2026,10.02,15706,15.77,210.5,High
+74,Sulawesi Tenggara,74.15,Kabupaten Buton Selatan,Kabupaten,Zona 1,3306496,Provincial_UMP_2026,10.02,15706,15.77,210.5,High
+74,Sulawesi Tenggara,74.71,Kota Kendari,Kota,Zona 1,3306496,Provincial_UMP_2026,10.02,15706,15.77,210.5,High
+74,Sulawesi Tenggara,74.72,Kota Bau Bau,Kota,Zona 1,3306496,Provincial_UMP_2026,10.02,15706,15.77,210.5,High
+75,Gorontalo,75.01,Kabupaten Gorontalo,Kabupaten,Zona 1,3405144,Provincial_UMP_2026,12.16,15706,15.31,216.8,High
+75,Gorontalo,75.02,Kabupaten Boalemo,Kabupaten,Zona 1,3405144,Provincial_UMP_2026,12.16,15706,15.31,216.8,High
+75,Gorontalo,75.03,Kabupaten Bone Bolango,Kabupaten,Zona 1,3405144,Provincial_UMP_2026,12.16,15706,15.31,216.8,High
+75,Gorontalo,75.04,Kabupaten Pohuwato,Kabupaten,Zona 1,3405144,Provincial_UMP_2026,12.16,15706,15.31,216.8,High
+75,Gorontalo,75.05,Kabupaten Gorontalo Utara,Kabupaten,Zona 1,3405144,Provincial_UMP_2026,12.16,15706,15.31,216.8,High
+75,Gorontalo,75.71,Kota Gorontalo,Kota,Zona 1,3405144,Provincial_UMP_2026,12.16,15706,15.31,216.8,High
+76,Sulawesi Barat,76.01,Kabupaten Pasangkayu,Kabupaten,Zona 1,3315934,Provincial_UMP_2026,10.0,15706,15.73,211.1,High
+76,Sulawesi Barat,76.02,Kabupaten Mamuju,Kabupaten,Zona 1,3315934,Provincial_UMP_2026,10.0,15706,15.73,211.1,High
+76,Sulawesi Barat,76.03,Kabupaten Mamasa,Kabupaten,Zona 1,3315934,Provincial_UMP_2026,10.0,15706,15.73,211.1,High
+76,Sulawesi Barat,76.04,Kabupaten Polewali Mandar,Kabupaten,Zona 1,3315934,Provincial_UMP_2026,10.0,15706,15.73,211.1,High
+76,Sulawesi Barat,76.05,Kabupaten Majene,Kabupaten,Zona 1,3315934,Provincial_UMP_2026,10.0,15706,15.73,211.1,High
+76,Sulawesi Barat,76.06,Kabupaten Mamuju Tengah,Kabupaten,Zona 1,3315934,Provincial_UMP_2026,10.0,15706,15.73,211.1,High
+81,Maluku,81.01,Kabupaten Maluku Tengah,Kabupaten,Zona 3,3334490,Provincial_UMP_2026,14.91,17100,17.03,195.0,Critical
+81,Maluku,81.02,Kabupaten Maluku Tenggara,Kabupaten,Zona 3,3334490,Provincial_UMP_2026,14.91,17100,17.03,195.0,Critical
+81,Maluku,81.03,Kabupaten Kepulauan Tanimbar,Kabupaten,Zona 3,3334490,Provincial_UMP_2026,14.91,17100,17.03,195.0,Critical
+81,Maluku,81.04,Kabupaten Buru,Kabupaten,Zona 3,3334490,Provincial_UMP_2026,14.91,17100,17.03,195.0,Critical
+81,Maluku,81.05,Kabupaten Seram Bagian Timur,Kabupaten,Zona 3,3334490,Provincial_UMP_2026,14.91,17100,17.03,195.0,Critical
+81,Maluku,81.06,Kabupaten Seram Bagian Barat,Kabupaten,Zona 3,3334490,Provincial_UMP_2026,14.91,17100,17.03,195.0,Critical
+81,Maluku,81.07,Kabupaten Kepulauan Aru,Kabupaten,Zona 3,3334490,Provincial_UMP_2026,14.91,17100,17.03,195.0,Critical
+81,Maluku,81.08,Kabupaten Maluku Barat Daya,Kabupaten,Zona 3,3334490,Provincial_UMP_2026,14.91,17100,17.03,195.0,Critical
+81,Maluku,81.09,Kabupaten Buru Selatan,Kabupaten,Zona 3,3334490,Provincial_UMP_2026,14.91,17100,17.03,195.0,Critical
+81,Maluku,81.71,Kota Ambon,Kota,Zona 3,3334490,Provincial_UMP_2026,14.91,17100,17.03,195.0,Critical
+81,Maluku,81.72,Kota Tual,Kota,Zona 3,3334490,Provincial_UMP_2026,14.91,17100,17.03,195.0,Critical
+82,Maluku Utara,82.01,Kabupaten Halmahera Barat,Kabupaten,Zona 3,3510240,Provincial_UMP_2026,5.79,15706,14.85,223.5,High
+82,Maluku Utara,82.02,Kabupaten Halmahera Tengah,Kabupaten,Zona 3,3510240,Provincial_UMP_2026,5.79,15706,14.85,223.5,High
+82,Maluku Utara,82.03,Kabupaten Halmahera Utara,Kabupaten,Zona 3,3510240,Provincial_UMP_2026,5.79,15706,14.85,223.5,High
+82,Maluku Utara,82.04,Kabupaten Halmahera Selatan,Kabupaten,Zona 3,3510240,Provincial_UMP_2026,5.79,15706,14.85,223.5,High
+82,Maluku Utara,82.05,Kabupaten Kepulauan Sula,Kabupaten,Zona 3,3510240,Provincial_UMP_2026,5.79,15706,14.85,223.5,High
+82,Maluku Utara,82.06,Kabupaten Halmahera Timur,Kabupaten,Zona 3,3510240,Provincial_UMP_2026,5.79,15706,14.85,223.5,High
+82,Maluku Utara,82.07,Kabupaten Pulau Morotai,Kabupaten,Zona 3,3510240,Provincial_UMP_2026,5.79,15706,14.85,223.5,High
+82,Maluku Utara,82.08,Kabupaten Pulau Taliabu,Kabupaten,Zona 3,3510240,Provincial_UMP_2026,5.79,15706,14.85,223.5,High
+82,Maluku Utara,82.71,Kota Ternate,Kota,Zona 3,3510240,Provincial_UMP_2026,5.79,15706,14.85,223.5,High
+82,Maluku Utara,82.72,Kota Tidore Kepulauan,Kota,Zona 3,3510240,Provincial_UMP_2026,5.79,15706,14.85,223.5,High
+91,Papua,91.03,Kabupaten Jayapura,Kabupaten,Zona 3,4436283,Provincial_UMP_2026,18.39,19650,14.71,225.8,Critical
+91,Papua,91.05,Kabupaten Kepulauan Yapen,Kabupaten,Zona 3,4436283,Provincial_UMP_2026,18.39,19650,14.71,225.8,Critical
+91,Papua,91.06,Kabupaten Biak Numfor,Kabupaten,Zona 3,4436283,Provincial_UMP_2026,18.39,19650,14.71,225.8,Critical
+91,Papua,91.10,Kabupaten Sarmi,Kabupaten,Zona 3,4436283,Provincial_UMP_2026,18.39,19650,14.71,225.8,Critical
+91,Papua,91.11,Kabupaten Keerom,Kabupaten,Zona 3,4436283,Provincial_UMP_2026,18.39,19650,14.71,225.8,Critical
+91,Papua,91.15,Kabupaten Waropen,Kabupaten,Zona 3,4436283,Provincial_UMP_2026,18.39,19650,14.71,225.8,Critical
+91,Papua,91.19,Kabupaten Supiori,Kabupaten,Zona 3,4436283,Provincial_UMP_2026,18.39,19650,14.71,225.8,Critical
+91,Papua,91.20,Kabupaten Mamberamo Raya,Kabupaten,Zona 3,4436283,Provincial_UMP_2026,18.39,19650,14.71,225.8,Critical
+91,Papua,91.71,Kota Jayapura,Kota,Zona 3,4436283,Provincial_UMP_2026,18.39,19650,14.71,225.8,Critical
+92,Papua Barat,92.02,Kabupaten Manokwari,Kabupaten,Zona 3,3841000,Provincial_UMP_2026,18.68,17750,15.34,216.4,Critical
+92,Papua Barat,92.03,Kabupaten Fak Fak,Kabupaten,Zona 3,3841000,Provincial_UMP_2026,18.68,17750,15.34,216.4,Critical
+92,Papua Barat,92.06,Kabupaten Teluk Bintuni,Kabupaten,Zona 3,3841000,Provincial_UMP_2026,18.68,17750,15.34,216.4,Critical
+92,Papua Barat,92.07,Kabupaten Teluk Wondama,Kabupaten,Zona 3,3841000,Provincial_UMP_2026,18.68,17750,15.34,216.4,Critical
+92,Papua Barat,92.08,Kabupaten Kaimana,Kabupaten,Zona 3,3841000,Provincial_UMP_2026,18.68,17750,15.34,216.4,Critical
+92,Papua Barat,92.11,Kabupaten Manokwari Selatan,Kabupaten,Zona 3,3841000,Provincial_UMP_2026,18.68,17750,15.34,216.4,Critical
+92,Papua Barat,92.12,Kabupaten Pegunungan Arfak,Kabupaten,Zona 3,3841000,Provincial_UMP_2026,18.68,17750,15.34,216.4,Critical
+93,Papua Selatan,93.01,Kabupaten Merauke,Kabupaten,Zona 3,4508100,Provincial_UMP_2026,18.54,15706,11.57,287.0,Critical
+93,Papua Selatan,93.02,Kabupaten Boven Digoel,Kabupaten,Zona 3,4508100,Provincial_UMP_2026,18.54,15706,11.57,287.0,Critical
+93,Papua Selatan,93.03,Kabupaten Mappi,Kabupaten,Zona 3,4508100,Provincial_UMP_2026,18.54,15706,11.57,287.0,Critical
+93,Papua Selatan,93.04,Kabupaten Asmat,Kabupaten,Zona 3,4508100,Provincial_UMP_2026,18.54,15706,11.57,287.0,Critical
+94,Papua Tengah,94.01,Kabupaten Nabire,Kabupaten,Zona 3,4285848,Provincial_UMP_2026,30.41,15706,12.17,272.9,Critical
+94,Papua Tengah,94.02,Kabupaten Puncak Jaya,Kabupaten,Zona 3,4285848,Provincial_UMP_2026,30.41,15706,12.17,272.9,Critical
+94,Papua Tengah,94.03,Kabupaten Paniai,Kabupaten,Zona 3,4285848,Provincial_UMP_2026,30.41,15706,12.17,272.9,Critical
+94,Papua Tengah,94.04,Kabupaten Mimika,Kabupaten,Zona 3,4285848,Provincial_UMP_2026,30.41,15706,12.17,272.9,Critical
+94,Papua Tengah,94.05,Kabupaten Puncak,Kabupaten,Zona 3,4285848,Provincial_UMP_2026,30.41,15706,12.17,272.9,Critical
+94,Papua Tengah,94.06,Kabupaten Dogiyai,Kabupaten,Zona 3,4285848,Provincial_UMP_2026,30.41,15706,12.17,272.9,Critical
+94,Papua Tengah,94.07,Kabupaten Intan Jaya,Kabupaten,Zona 3,4285848,Provincial_UMP_2026,30.41,15706,12.17,272.9,Critical
+94,Papua Tengah,94.08,Kabupaten Deiyai,Kabupaten,Zona 3,4285848,Provincial_UMP_2026,30.41,15706,12.17,272.9,Critical
+95,Papua Pegunungan,95.01,Kabupaten Jayawijaya,Kabupaten,Zona 3,4508714,Provincial_UMP_2026,26.34,45000,33.14,100.2,Critical
+95,Papua Pegunungan,95.02,Kabupaten Pegunungan Bintang,Kabupaten,Zona 3,4508714,Provincial_UMP_2026,26.34,45000,33.14,100.2,Critical
+95,Papua Pegunungan,95.03,Kabupaten Yahukimo,Kabupaten,Zona 3,4508714,Provincial_UMP_2026,26.34,45000,33.14,100.2,Critical
+95,Papua Pegunungan,95.04,Kabupaten Tolikara,Kabupaten,Zona 3,4508714,Provincial_UMP_2026,26.34,45000,33.14,100.2,Critical
+95,Papua Pegunungan,95.05,Kabupaten Mamberamo Tengah,Kabupaten,Zona 3,4508714,Provincial_UMP_2026,26.34,45000,33.14,100.2,Critical
+95,Papua Pegunungan,95.06,Kabupaten Yalimo,Kabupaten,Zona 3,4508714,Provincial_UMP_2026,26.34,45000,33.14,100.2,Critical
+95,Papua Pegunungan,95.07,Kabupaten Lanny Jaya,Kabupaten,Zona 3,4508714,Provincial_UMP_2026,26.34,45000,33.14,100.2,Critical
+95,Papua Pegunungan,95.08,Kabupaten Nduga,Kabupaten,Zona 3,4508714,Provincial_UMP_2026,26.34,45000,33.14,100.2,Critical
+96,Papua Barat Daya,96.01,Kabupaten Sorong,Kabupaten,Zona 3,3766000,Provincial_UMP_2026,16.49,15706,13.85,239.8,Critical
+96,Papua Barat Daya,96.02,Kabupaten Sorong Selatan,Kabupaten,Zona 3,3766000,Provincial_UMP_2026,16.49,15706,13.85,239.8,Critical
+96,Papua Barat Daya,96.03,Kabupaten Raja Ampat,Kabupaten,Zona 3,3766000,Provincial_UMP_2026,16.49,15706,13.85,239.8,Critical
+96,Papua Barat Daya,96.04,Kabupaten Tambrauw,Kabupaten,Zona 3,3766000,Provincial_UMP_2026,16.49,15706,13.85,239.8,Critical
+96,Papua Barat Daya,96.05,Kabupaten Maybrat,Kabupaten,Zona 3,3766000,Provincial_UMP_2026,16.49,15706,13.85,239.8,Critical
+96,Papua Barat Daya,96.71,Kota Sorong,Kota,Zona 3,3766000,Provincial_UMP_2026,16.49,15706,13.85,239.8,Critical
