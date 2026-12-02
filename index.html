@@ -234,6 +234,22 @@
         </div>
       </div>
 
+      <!-- Province-vs-Province Equity Comparator -->
+      <div class="bg-white rounded-xl border border-slate-200 p-5 shadow-sm">
+        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 mb-4">
+          <div>
+            <h2 class="text-base font-semibold text-slate-900">Province-vs-Province Equity Comparator (38 Provinces)</h2>
+            <p class="text-xs text-slate-500">Compare statutory UMP, poverty rate, and real rice purchasing power between any two provinces</p>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <select id="comp-a" class="rounded-lg border border-slate-300 px-2.5 py-1.5 text-xs bg-white font-medium"></select>
+            <span class="self-center text-xs text-slate-400 font-semibold">vs.</span>
+            <select id="comp-b" class="rounded-lg border border-slate-300 px-2.5 py-1.5 text-xs bg-white font-medium"></select>
+          </div>
+        </div>
+        <div id="comp-grid" class="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs"></div>
+      </div>
+
       <!-- Chart 2 -->
       <div class="bg-white rounded-xl border border-slate-200 p-5 shadow-sm">
         <h2 class="text-base font-semibold text-slate-900">Real Staple Wage: Monthly UMP Rice Purchasing Capacity (kg/month)</h2>
@@ -855,9 +871,65 @@
     }
     [simBpnt, simFreight, simWage].forEach(el => el.addEventListener("input", updateSimulator));
 
+
+    // Province-vs-Province Comparator
+    const compA = document.getElementById("comp-a");
+    const compB = document.getElementById("comp-b");
+    const compGrid = document.getElementById("comp-grid");
+
+    function initComparator() {
+      const sorted = [...PROVINCES].sort((a, b) => a.prov.localeCompare(b.prov));
+      const opts = sorted.map(p => `<option value="${p.prov}">${p.prov}</option>`).join("");
+      compA.innerHTML = opts;
+      compB.innerHTML = opts;
+      compA.value = "Papua Pegunungan";
+      compB.value = "DKI Jakarta";
+      renderComparator();
+    }
+
+    function renderComparator() {
+      const a = PROVINCES.find(p => p.prov === compA.value) || PROVINCES[0];
+      const b = PROVINCES.find(p => p.prov === compB.value) || PROVINCES[1];
+      const capDiff = (a.capKg - b.capKg).toFixed(1);
+      const ratioDiff = (a.ratio - b.ratio).toFixed(1);
+      const povDiff = (a.pov - b.pov).toFixed(2);
+      compGrid.innerHTML = `
+        <div class="p-3.5 rounded-lg bg-slate-50 border border-slate-200">
+          <div class="font-bold text-slate-900">${a.prov} (${a.zone})</div>
+          <div class="mt-2 space-y-1">
+            <div class="flex justify-between"><span>UMP 2026:</span><strong class="tabular-nums">${fmtRp(a.ump)}</strong></div>
+            <div class="flex justify-between"><span>Poverty Mar 2026:</span><strong class="tabular-nums">${a.pov.toFixed(2)}%</strong></div>
+            <div class="flex justify-between"><span>Benchmark Rice:</span><strong class="tabular-nums">${fmtRp(a.bench)}/kg</strong></div>
+            <div class="flex justify-between"><span>4P Afford. Ratio:</span><strong class="tabular-nums text-rose-700">${a.ratio.toFixed(1)}%</strong></div>
+            <div class="flex justify-between"><span>UMP Capacity:</span><strong class="tabular-nums">${a.capKg.toFixed(1)} kg/mo</strong></div>
+          </div>
+        </div>
+        <div class="p-3.5 rounded-lg bg-teal-50/70 border border-teal-200 flex flex-col justify-center text-center">
+          <div class="text-[11px] font-semibold uppercase tracking-wide text-teal-800">Structural Equity Gap (A − B)</div>
+          <div class="mt-2 space-y-1.5">
+            <div><span class="text-slate-600">Poverty Gap:</span> <strong class="tabular-nums text-slate-900">${povDiff > 0 ? "+" : ""}${povDiff} pp</strong></div>
+            <div><span class="text-slate-600">Affordability Gap:</span> <strong class="tabular-nums text-slate-900">${ratioDiff > 0 ? "+" : ""}${ratioDiff} pp</strong></div>
+            <div><span class="text-slate-600">Purchasing Power Gap:</span> <strong class="tabular-nums text-slate-900">${capDiff > 0 ? "+" : ""}${capDiff} kg/mo</strong></div>
+          </div>
+        </div>
+        <div class="p-3.5 rounded-lg bg-slate-50 border border-slate-200">
+          <div class="font-bold text-slate-900">${b.prov} (${b.zone})</div>
+          <div class="mt-2 space-y-1">
+            <div class="flex justify-between"><span>UMP 2026:</span><strong class="tabular-nums">${fmtRp(b.ump)}</strong></div>
+            <div class="flex justify-between"><span>Poverty Mar 2026:</span><strong class="tabular-nums">${b.pov.toFixed(2)}%</strong></div>
+            <div class="flex justify-between"><span>Benchmark Rice:</span><strong class="tabular-nums">${fmtRp(b.bench)}/kg</strong></div>
+            <div class="flex justify-between"><span>4P Afford. Ratio:</span><strong class="tabular-nums text-teal-700">${b.ratio.toFixed(1)}%</strong></div>
+            <div class="flex justify-between"><span>UMP Capacity:</span><strong class="tabular-nums">${b.capKg.toFixed(1)} kg/mo</strong></div>
+          </div>
+        </div>
+      `;
+    }
+    [compA, compB].forEach(el => el.addEventListener("change", renderComparator));
+
     window.addEventListener("DOMContentLoaded", () => {
       updateCalc();
       renderTable();
+      initComparator();
       renderLevel(1);
       updateSimulator();
       initCharts();
