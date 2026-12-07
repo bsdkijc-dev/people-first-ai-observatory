@@ -1,6 +1,6 @@
 # PEOPLE FIRST AI — Automated Early Warning Bulletin
 
-**Generated:** 2026-12-02 04:28 UTC  
+**Generated:** 2026-12-07 09:18 UTC  
 **Coverage:** 38 Provinces | **Critical Tier:** 8 | **High-Squeeze Tier:** 13
 
 ## Top 5 Most Squeezed Provinces (4-Person Household Rice Affordability Ratio vs. UMP 2026)
